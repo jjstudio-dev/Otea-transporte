@@ -1,0 +1,16 @@
+id: cems-rapid
+name: Copernicus EMS Rapid Mapping
+version: 0.1.0
+category: hazards
+description: >
+  Activaciones del servicio de cartografía rápida de emergencias de Copernicus (inundaciones, incendios,
+  terremotos, tormentas, volcanes) en todo el mundo, con su estado y enlace al visor de productos. Cada hora.
+provides:
+  connectors: [activations]
+  routes: false
+requires: { network: internet }
+permissions: { allowed_hosts: [rapidmapping.emergency.copernicus.eu] }
+offline: cached
+attribution: "© European Union, Copernicus Emergency Management Service"
+freshness:
+  activations: { fresh: 7200, stale: 43200 }

@@ -1,0 +1,7 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Captura real del 21-10-2026: Hintertux (1500 y 3250 m, con nieve) y Sierra Nevada (2100 y 3300 m, sin nieve),
+# 4 puntos en una sola petición. Solo casa con peticiones que llevan `elevation` (las del plugin open-meteo, no).
+routes:
+  - { host: api.open-meteo.com, path: /v1/forecast, query: { elevation: null },
+      fixture: forecast_hintertux_sierranevada_2026-10-21.json, shift: true }

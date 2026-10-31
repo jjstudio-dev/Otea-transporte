@@ -1,0 +1,7 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Extracto real de de421.bsp (NASA/JPL) para 2026–2027, cortado con `python -m jplephem excerpt`:
+# con él el plugin funciona igual en dev-replay sin descargar los 17 MB.
+routes:
+  - { host: ssd.jpl.nasa.gov, path: /ftp/eph/planets/bsp/de421.bsp, fixture: de421_extracto_2026_2027.bsp,
+      content_type: application/octet-stream }

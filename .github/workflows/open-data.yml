@@ -1,0 +1,100 @@
+# Datos abiertos de la edición Pages (docs/ops/pages.md). Una vez al día:
+# - rama data: CSV.gz por ciudad y año (histórico) y por día (reciente), solo los ficheros que cambian;
+# - Release «predicciones-AAAA-MM»: las predicciones emitidas ayer (crecen demasiado para git);
+# - los lunes, la base SQLite completa en la Release «base».
+# Antes de publicar nada, tools/privacy_check.py busca lugares excluidos y valores de keys.
+name: Datos abiertos
+
+on:
+  schedule:
+    - cron: "25 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: otea-pages                   # no a la vez que la ingesta: lee la misma base
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DB: ${{ github.workspace }}/.otea/data/dash.sqlite3
+      GH_TOKEN: ${{ github.token }}
+      OTEA_PRIVACY: ${{ secrets.OTEA_PRIVACY }}
+      DT_SECRET_AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+      - uses: actions/cache/restore@v4
+        id: db
+        with:
+          path: .otea/data
+          key: otea-db-${{ github.run_id }}
+          restore-keys: otea-db-
+      - if: steps.db.outputs.cache-matched-key == ''
+        run: |
+          echo "No hay base en la caché: el workflow Pages aún no ha corrido."
+          exit 1
+
+      - name: Rama data
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            git worktree add .otea/datos origin/data
+          else
+            git worktree add --detach .otea/datos
+            git -C .otea/datos checkout --orphan data
+            git -C .otea/datos rm -rfq .
+          fi
+      - name: Exportar
+        run: python tools/open_data.py export --db "$DB" --out .otea/datos
+      - name: Privacidad y keys
+        run: python tools/privacy_check.py .otea/datos
+      - name: Publicar en la rama data
+        working-directory: .otea/datos
+        run: |
+          git config user.name "otea-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -qm "Datos del $(date -u +%F)"
+          git push origin HEAD:data
+
+      - name: Predicciones de ayer en la Release del mes
+        run: |
+          day=$(date -u -d yesterday +%F); tag="predicciones-${day:0:7}"
+          python tools/open_data.py export-forecasts --db "$DB" --out .otea/pred --day "$day"
+          python tools/privacy_check.py .otea/pred
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Predicciones ${day:0:7}" \
+            --notes "Predicciones emitidas cada día (CSV.gz, UTC, unidades SI). Esquema en datapackage.json de la rama data." --latest=false
+          if ls .otea/pred/*.csv.gz >/dev/null 2>&1; then gh release upload "$tag" .otea/pred/*.csv.gz --clobber; fi
+
+      - name: Base completa (lunes)
+        run: |
+          [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || exit 0
+          python - <<'EOF'
+          import contextlib, gzip, os, shutil, sqlite3
+          src = os.environ["DB"]
+          with contextlib.closing(sqlite3.connect(f"file:{src}?mode=ro", uri=True)) as a, \
+               contextlib.closing(sqlite3.connect(".otea/otea.sqlite3")) as b:
+              a.backup(b)
+          with contextlib.closing(sqlite3.connect(".otea/otea.sqlite3")) as b:
+              b.execute("DELETE FROM api_keys"); b.execute("DELETE FROM kv WHERE key LIKE 'keys:%' OR key = 'prefs'")
+              b.commit(); b.execute("VACUUM")
+              os.makedirs(".otea/volcado", exist_ok=True)       # en texto, para que privacy_check la revise
+              with open(".otea/volcado/otea.sql", "w", encoding="utf-8") as f:
+                  for line in b.iterdump():
+                      f.write(line + "\n")
+          with open(".otea/otea.sqlite3", "rb") as f, gzip.open(".otea/otea.sqlite3.gz", "wb") as g:
+              shutil.copyfileobj(f, g)
+          EOF
+          python tools/privacy_check.py .otea/volcado
+          gh release view base >/dev/null 2>&1 || gh release create base --title "Base SQLite" \
+            --notes "Copia semanal de la base de la edición Pages (sin keys ni preferencias)." --latest=false
+          gh release upload base .otea/otea.sqlite3.gz --clobber

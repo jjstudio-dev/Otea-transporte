@@ -1,0 +1,127 @@
+/* Mapa (V1 y V2): composición de . El mapa es el protagonista; el panel de capas se pliega, la ficha va a
+   la derecha (abajo en el móvil) y las herramientas de navegación quedan juntas en una esquina sin tapar la
+   atribución. La V2 ajusta colores y posiciones en /v2/suite.css (.suite-map) y aquí, con body.suite-map. */
+html, body { height: 100%; overflow: hidden; background: #0b0e12; }
+#view3d, #view2d { position: absolute; inset: 0; }
+.hidden { display: none !important; }
+.mpanel { position: absolute; z-index: 10; background: rgba(16, 20, 26, .9); color: #e6e8eb; border: 1px solid rgba(255,255,255,.12);
+  border-radius: 10px; padding: 12px; backdrop-filter: blur(6px); font-size: 13px; }
+.mpanel h1 { font-size: 15px; margin: 0; }
+.mpanel h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #94a0ad; margin: 12px 0 4px; }
+.mpanel a { color: #4cc2ff; }
+.mpanel input, .mpanel select, .mpanel button { background: #0006; color: #e6e8eb; border-color: rgba(255,255,255,.15); padding: 3px 8px; }
+.mpanel :focus-visible, #mapTools button:focus-visible, #mapTools a:focus-visible { outline: 2px solid #4cc2ff; outline-offset: 2px; }
+#controls { top: 12px; left: 12px; width: 300px; max-height: calc(100% - 40px); overflow: auto; }
+#info { top: 12px; right: 12px; width: 300px; max-height: calc(100% - 40px); overflow: auto; }
+.mhead { display: flex; align-items: center; gap: 8px; }
+.mhead h1, .mhead h3 { flex: 1; }
+.mhead h3 { margin: 0; }
+.mclose { border: 0 !important; background: transparent !important; font-size: 16px; line-height: 1; cursor: pointer; }
+#panelToggle { font-size: 12px; cursor: pointer; }
+#panelToggle::after { content: " ▾"; }
+#controls.folded #panelToggle::after { content: " ▸"; }
+#controls.folded { overflow: hidden; width: auto; }
+#controls.folded #controlsBody { display: none; }
+#controlsBody { margin-top: 8px; }
+.lyr { display: flex; gap: 6px; align-items: center; padding: 2px 0; } .lyr label { flex: 1; cursor: pointer; }
+.lyr select { max-width: 120px; font-size: 12px; }
+.mgroup { margin: 4px 0; }
+.mgroup > summary { cursor: pointer; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #94a0ad; padding: 6px 0 4px; list-style: none; }
+.mgroup > summary::-webkit-details-marker { display: none; }
+.mgroup > summary::before { content: "▸ "; }
+.mgroup[open] > summary::before { content: "▾ "; }
+.mgroup > summary .n { float: right; font-variant-numeric: tabular-nums; opacity: .85; }
+.seg { display: flex; border: 1px solid rgba(255,255,255,.15); border-radius: 8px; overflow: hidden; }
+.seg button { flex: 1; border: 0; border-radius: 0; background: transparent; padding: 6px 4px; cursor: pointer; }
+.seg button.on { background: #4cc2ff; color: #002233; font-weight: 600; }
+.seg button:disabled { opacity: .45; cursor: not-allowed; }
+#profileNote, .mnote { display: block; margin-top: 4px; color: #94a0ad; }
+#qualityNote button { font-size: 11px; padding: 1px 6px; margin-left: 4px; cursor: pointer; }
+.cov { color: #94a0ad; font-size: 11px; }
+.cov.off { color: #f2b34c; }
+/* Fecha de la foto del mapa base, arriba a la derecha, junto al panel de detalle (en el móvil, debajo de la hora del mapa) */
+#imageryNote { position: absolute; z-index: 10; top: 46px; right: 324px; max-width: min(46%, 420px); padding: 4px 10px; border-radius: 12px;
+  background: rgba(16, 20, 26, .88); color: #e6e8eb; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  pointer-events: none; backdrop-filter: blur(6px); }
+#yearSeg[hidden] { display: none; }
+#imageryNote.old { color: #ffd479; }
+body.suite-map #imageryNote { top: 126px; background: rgba(26, 43, 35, .9); color: #eef3e7; border: 1px solid #d8e6c92e; }
+body.suite-map #imageryNote.old { color: #ffd479; }
+[data-theme=light] body.suite-map #imageryNote { background: rgba(239, 245, 231, .92); color: #2a402b; border-color: #afc2a77a; }
+[data-theme=light] body.suite-map #imageryNote.old { color: #8a5a00; }
+@media (max-width: 760px) { #imageryNote { right: 12px; top: 46px; max-width: calc(100% - 24px); } body.suite-map #imageryNote { top: 92px; } }
+#attrib { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); font-size: 11px; color: #94a0ad;
+  background: #000a; padding: 2px 8px; border-radius: 6px; z-index: 10; max-width: 90%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cesium-viewer-bottom { display: none; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; } .kv dt { color: #94a0ad; } .kv dd { margin: 0; text-align: right; }
+/* Herramientas de navegación: Mundo, Mi zona y Norte, abajo a la derecha y encima de la atribución */
+#mapTools { position: absolute; z-index: 11; right: 12px; bottom: 34px; display: flex; flex-direction: column; gap: 6px; }
+#mapTools button, #mapTools a { min-width: 44px; min-height: 36px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255,255,255,.18);
+  background: rgba(16, 20, 26, .9); color: #e6e8eb; font-size: 12px; cursor: pointer; backdrop-filter: blur(6px); }
+#mapTools a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+#mapTools button:hover, #mapTools a:hover { background: rgba(40, 48, 58, .95); }
+#goNorth .needle { display: inline-block; transition: transform .2s; }
+@media (prefers-reduced-motion: reduce) { #goNorth .needle { transition: none; } }
+/* Ficha sin nada seleccionado: en escritorio, una pista; en el móvil no ocupa sitio */
+#info.empty .mclose { visibility: hidden; }
+@media (max-width: 760px) {
+  #controls { width: calc(100% - 24px); max-height: 40%; }
+  #controls.folded { right: auto; width: auto; }
+  #info { top: auto; bottom: 28px; left: 12px; right: 12px; width: auto; max-height: 40%; border-radius: 16px 16px 10px 10px; }
+  #info.empty { display: none; }
+  #mapTools { flex-direction: row; bottom: 30px; }
+  body.info-open #mapTools { display: none; }
+}
+/* V2 */
+body.suite-map #mapTools { right: 20px; bottom: 44px; }
+body.suite-map #mapTools button { background: rgba(26, 43, 35, .9); border-color: #d8e6c92e; color: #eef3e7; border-radius: 14px; }
+body.suite-map #mapTools button:hover { background: rgba(44, 66, 52, .95); }
+body.suite-map .mgroup > summary { color: #adbeaa; font-size: 10px; letter-spacing: 1px; }
+body.suite-map #profileNote, body.suite-map .mnote, body.suite-map .cov { color: #b3c3ad; }
+body.suite-map .cov.off { color: #f2c46d; }
+body.suite-map .mpanel :focus-visible, body.suite-map #mapTools button:focus-visible { outline-color: #cdddba; }
+body.suite-map #controls.folded { padding: 14px 18px; width: auto; }
+[data-theme=light] body.suite-map #mapTools button { background: rgba(239, 245, 231, .92); color: #2a402b; border-color: #afc2a77a; }
+[data-theme=light] body.suite-map #profileNote, [data-theme=light] body.suite-map .mnote, [data-theme=light] body.suite-map .cov { color: #56724f; }
+[data-theme=light] body.suite-map .cov.off { color: #8a5a00; }
+@media (max-width: 760px) {
+  body.suite-map #controls.folded { right: auto; }
+  body.suite-map #info { max-height: 40%; }
+  body.suite-map #mapTools { right: 12px; bottom: 40px; }
+}
+.wind-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+/* Hora del mapa (pasado y predicción), siempre a la vista; en el móvil, arriba a la derecha junto al panel plegado */
+#timeChip { position: absolute; z-index: 10; top: 12px; left: 50%; transform: translateX(-50%); max-width: min(60%, 640px);
+  padding: 5px 12px; border-radius: 14px; background: rgba(16, 20, 26, .88); color: #e6e8eb; font-size: 12px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; backdrop-filter: blur(6px); }
+body.suite-map #timeChip { top: 92px; background: rgba(26, 43, 35, .9); color: #eef3e7; border: 1px solid #d8e6c92e; }
+[data-theme=light] body.suite-map #timeChip { background: rgba(239, 245, 231, .92); color: #2a402b; border-color: #afc2a77a; }
+@media (max-width: 760px) {
+  #timeChip { left: auto; right: 12px; transform: none; max-width: calc(100% - 230px); white-space: normal; font-size: 11px; }
+  body.suite-map #timeChip { top: 117px; }
+}
+
+/* Barra de acceso rápido: lo más vistoso o usado, a un clic. Abajo y centrada, con desplazamiento si no cabe */
+#quickBar { position: absolute; z-index: 11; left: 50%; bottom: 44px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px;
+  max-width: calc(100% - 340px); overflow-x: auto; scrollbar-width: none; border-radius: 18px; border: 1px solid rgba(255,255,255,.14);
+  background: rgba(16, 20, 26, .88); backdrop-filter: blur(10px); box-shadow: 0 8px 28px #0004; }
+#quickBar::-webkit-scrollbar { display: none; }
+#quickBar button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; flex: none; min-width: 58px;
+  padding: 7px 8px 5px; border: 1px solid transparent; border-radius: 13px; background: transparent; color: #b8c2cc; font-size: 10px;
+  line-height: 1.1; cursor: pointer; transition: background .15s, color .15s; }
+#quickBar button:hover { background: rgba(255,255,255,.09); color: #fff; }
+#quickBar button[aria-pressed="true"] { background: #4cc2ff; color: #002233; font-weight: 600; }
+#quickBar button:focus-visible { outline: 2px solid #4cc2ff; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { #quickBar button { transition: none; } }
+@media (max-width: 760px) {
+  #quickBar { bottom: 78px; max-width: calc(100% - 24px); }
+  #quickBar button { min-width: 50px; }
+  body.info-open #quickBar { display: none; }
+}
+body.suite-map #quickBar { background: rgba(26, 43, 35, .9); border-color: #d8e6c92e; bottom: 44px; }
+body.suite-map #quickBar button { color: #c9d6c4; }
+body.suite-map #quickBar button:hover { background: #ffffff14; color: #fff; }
+body.suite-map #quickBar button[aria-pressed="true"] { background: #cdddba; color: #243729; }
+[data-theme=light] body.suite-map #quickBar { background: rgba(239, 245, 231, .92); }
+[data-theme=light] body.suite-map #quickBar button { color: #3b5238; }
+[data-theme=light] body.suite-map #quickBar button[aria-pressed="true"] { background: #486738; color: #fff; }

@@ -1,0 +1,5432 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-21T01:47:57Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4250872921,
+  "lat": 39.3909066,
+  "lon": -0.3302924,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Retén de Bomberos del Saler"
+  }
+},
+{
+  "type": "node",
+  "id": 2265760833,
+  "lat": 39.4574562,
+  "lon": -0.4511771,
+  "tags": {
+    "amenity": "fire_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3688177547,
+  "lat": 39.4674296,
+  "lon": -0.4276794,
+  "tags": {
+    "addr:city": "Xirivella",
+    "addr:housenumber": "21",
+    "addr:postcode": "46950",
+    "addr:street": "Calle de Ramón Muntaner",
+    "amenity": "police",
+    "check_date": "2024-08-06",
+    "name": "Policía Local"
+  }
+},
+{
+  "type": "node",
+  "id": 106332574,
+  "lat": 39.4532840,
+  "lon": -0.4031130,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 1542427855,
+  "lat": 39.4556158,
+  "lon": -0.4044433,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 1542427860,
+  "lat": 39.4557934,
+  "lon": -0.4017246,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Contell"
+  }
+},
+{
+  "type": "node",
+  "id": 1189715651,
+  "lat": 39.4544606,
+  "lon": -0.3940109,
+  "tags": {
+    "addr:housenumber": "42",
+    "addr:postcode": "46017",
+    "addr:street": "Carrer de Juan de Garay",
+    "amenity": "pharmacy",
+    "check_date": "2026-08-10",
+    "check_date:opening_hours": "2026-08-10",
+    "dispensing": "yes",
+    "email": "contacto@example.org",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Francisco Solana Vives",
+    "opening_hours": "Mo-Fr 09:00-13:30, 17:00-20:00",
+    "phone": "+34 963 784885",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 7031748276,
+  "lat": 39.4517429,
+  "lon": -0.3932904,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 11047071021,
+  "lat": 39.4669763,
+  "lon": -0.4106885,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Monzó",
+    "phone": "+34 963591380"
+  }
+},
+{
+  "type": "node",
+  "id": 14127700661,
+  "lat": 39.4662840,
+  "lon": -0.4078401,
+  "tags": {
+    "addr:city": "Valencia",
+    "addr:housenumber": "16",
+    "addr:postcode": "46014",
+    "addr:street": "Carrer de la Mare de Déu de la Fontsanta",
+    "amenity": "pharmacy",
+    "contact:instagram": "https://www.instagram.com/farmaciafuensanta24h/",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Fuensanta",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 107381596,
+  "lat": 39.4567931,
+  "lon": -0.4042512,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BP",
+    "brand:website": "https://www.bp.com",
+    "brand:wikidata": "Q152057",
+    "brand:wikipedia": "es:BP",
+    "name": "BP"
+  }
+},
+{
+  "type": "node",
+  "id": 287004372,
+  "lat": 39.4562134,
+  "lon": -0.4051867,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Galp",
+    "brand:website": "https://galp.com",
+    "brand:wikidata": "Q1492739",
+    "brand:wikipedia": "es:Galp",
+    "name": "Galp",
+    "operator": "Galp",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2008-08-11"
+  }
+},
+{
+  "type": "node",
+  "id": 287004380,
+  "lat": 39.4592094,
+  "lon": -0.4037593,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "48",
+    "addr:street": "Avinguda de les Tres Creus",
+    "amenity": "fuel",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Gasexpress",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 287004388,
+  "lat": 39.4607164,
+  "lon": -0.4000077,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "70",
+    "addr:postcode": "46014",
+    "addr:street": "Calle del Archiduque Carlos",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "node",
+  "id": 1189714087,
+  "lat": 39.4595060,
+  "lon": -0.4004963,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 6210161285,
+  "lat": 39.4579519,
+  "lon": -0.4016130,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7472366409,
+  "lat": 39.4625493,
+  "lon": -0.3968559,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 12356979001,
+  "lat": 39.4689899,
+  "lon": -0.3965182,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmacia Nou Moles"
+  }
+},
+{
+  "type": "node",
+  "id": 12382325016,
+  "lat": 39.4658437,
+  "lon": -0.3942375,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7010652269,
+  "lat": 39.4473640,
+  "lon": -0.3886084,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Ortiz Sahuquillo",
+    "opening_hours": "Mo-Fr 09:00-14:00,17:00-20:30; Sa 09:00-13:30",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1189714437,
+  "lat": 39.4525017,
+  "lon": -0.3889406,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Malonda-Subirats C.B.",
+    "opening_hours": "Mo-Fr 09:00-13:30,16:30-20:00; Sa 09:30-13:30",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1189716002,
+  "lat": 39.4542750,
+  "lon": -0.3919898,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Ldo. Juan Miguel Folgado Bisbal",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 7025383395,
+  "lat": 39.4515108,
+  "lon": -0.3899750,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7025996334,
+  "lat": 39.4500635,
+  "lon": -0.3927480,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7051238235,
+  "lat": 39.4541773,
+  "lon": -0.3893327,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7058374178,
+  "lat": 39.4554824,
+  "lon": -0.3870988,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7043223343,
+  "lat": 39.4518081,
+  "lon": -0.3866154,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7053006880,
+  "lat": 39.4526920,
+  "lon": -0.3848026,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7108906875,
+  "lat": 39.4550679,
+  "lon": -0.3830053,
+  "tags": {
+    "amenity": "pharmacy",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4663354322,
+  "lat": 39.4472502,
+  "lon": -0.3795411,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "33",
+    "addr:postcode": "46026",
+    "addr:street": "Carrer de l'Illa Formentera",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Marvisan C.B."
+  }
+},
+{
+  "type": "node",
+  "id": 4663518768,
+  "lat": 39.4491539,
+  "lon": -0.3793036,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "33",
+    "addr:postcode": "46026",
+    "addr:street": "Carrer de l'Illa Cabrera",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Colom Marí",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-21:00; Sa 09:00-13:30",
+    "phone": "+34 963 33 01 46"
+  }
+},
+{
+  "type": "node",
+  "id": 9422831549,
+  "lat": 39.4457791,
+  "lon": -0.3753392,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Une"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754683,
+  "lat": 39.4437051,
+  "lon": -0.3737152,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre A"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754684,
+  "lat": 39.4432599,
+  "lon": -0.3763196,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre F"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754685,
+  "lat": 39.4433074,
+  "lon": -0.3768240,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre G"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754686,
+  "lat": 39.4431874,
+  "lon": -0.3753031,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre D"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754687,
+  "lat": 39.4437383,
+  "lon": -0.3741792,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre B"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754688,
+  "lat": 39.4432225,
+  "lon": -0.3758046,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre E"
+  }
+},
+{
+  "type": "node",
+  "id": 14300754689,
+  "lat": 39.4438025,
+  "lon": -0.3747049,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Torre C"
+  }
+},
+{
+  "type": "node",
+  "id": 10303502670,
+  "lat": 39.4473329,
+  "lon": -0.3712352,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 106914705,
+  "lat": 39.4543131,
+  "lon": -0.3766905,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "72",
+    "addr:postcode": "46006",
+    "addr:street": "Carrer de la Pianista Empar Iturbi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Vidal Simeón",
+    "phone": "+34 647 45 20 41",
+    "website": "http://www.vidalfarma.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4596482391,
+  "lat": 39.4551935,
+  "lon": -0.3781436,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Rosa Ballester"
+  }
+},
+{
+  "type": "node",
+  "id": 7056787076,
+  "lat": 39.4506165,
+  "lon": -0.3743340,
+  "tags": {
+    "description": "El desfibrilador solo está accesible cuando el campo de fútbol está abierto.",
+    "emergency": "defibrillator",
+    "indoor": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10085791836,
+  "lat": 39.4544343,
+  "lon": -0.3795339,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmacia Orti"
+  }
+},
+{
+  "type": "node",
+  "id": 10184693424,
+  "lat": 39.4551417,
+  "lon": -0.3735764,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "name": "Farmacia Velázquez Luján"
+  }
+},
+{
+  "type": "node",
+  "id": 107394279,
+  "lat": 39.4534251,
+  "lon": -0.3716590,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "76",
+    "addr:postcode": "46013",
+    "addr:street": "Carrera de la Fonteta de Sant Lluís",
+    "amenity": "pharmacy",
+    "level": "0"
+  }
+},
+{
+  "type": "node",
+  "id": 108539099,
+  "lat": 39.4522707,
+  "lon": -0.3720970,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 9735255307,
+  "lat": 39.4547189,
+  "lon": -0.3685332,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "35",
+    "addr:postcode": "46013",
+    "addr:street": "Avinguda de la Plata",
+    "amenity": "pharmacy",
+    "contact:whatsapp": "+34 722549153",
+    "dispensing": "yes",
+    "email": "contacto@example.org",
+    "name": "Farmacia Elvira Oliver",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:30; Sa 09:00-14:00; Jun,Jul,Sep: Mo-Fr 09:00-14:00,17:00-21:00; Aug: Mo-Th 09:00-13:30,17:00-20:00; Fr 09:00-14:00; PH off",
+    "phone": "+34 963342434",
+    "website": "https://www.farmaciaelviraoliver.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9735255308,
+  "lat": 39.4557336,
+  "lon": -0.3716630,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "38",
+    "addr:postcode": "46006",
+    "addr:street": "Carrera de la Fonteta de Sant Lluís",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "name": "Farmacia M. García Monreal"
+  }
+},
+{
+  "type": "node",
+  "id": 116137697,
+  "lat": 39.4574659,
+  "lon": -0.3925277,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 1235699545,
+  "lat": 39.4609532,
+  "lon": -0.3914403,
+  "tags": {
+    "addr:housename": "Farmacia Tormo Falcó",
+    "addr:housenumber": "136",
+    "addr:postcode": "46007",
+    "addr:street": "Calle de Cuenca",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Tormo Falco"
+  }
+},
+{
+  "type": "node",
+  "id": 4111832605,
+  "lat": 39.4581332,
+  "lon": -0.3905208,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "Franco Tormo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Marcilla",
+    "phone": "+34 963782726"
+  }
+},
+{
+  "type": "node",
+  "id": 7226687699,
+  "lat": 39.4589328,
+  "lon": -0.3885548,
+  "tags": {
+    "addr:housenumber": "9",
+    "addr:postcode": "46007",
+    "addr:street": "Avinguda de Gaspar Aguilar",
+    "amenity": "pharmacy",
+    "check_date": "2026-07-18",
+    "name": "Farmacia Mercado Jesús"
+  }
+},
+{
+  "type": "node",
+  "id": 14023329502,
+  "lat": 39.4567671,
+  "lon": -0.3903299,
+  "tags": {
+    "addr:housenumber": "32",
+    "addr:postcode": "46007",
+    "addr:street": "Avinguda de Gaspar Aguilar",
+    "amenity": "pharmacy",
+    "check_date": "2026-07-18",
+    "check_date:opening_hours": "2026-07-18",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Metro Patraix",
+    "opening_hours": "Mo-Fr 09:00-14:00, 17:00-21:00; Sa 09:00-14:00",
+    "phone": "+34963771420"
+  }
+},
+{
+  "type": "node",
+  "id": 7229695331,
+  "lat": 39.4578282,
+  "lon": -0.3859764,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmàcia La Raïosa",
+    "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7246872479,
+  "lat": 39.4600480,
+  "lon": -0.3848751,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 11373873620,
+  "lat": 39.4601537,
+  "lon": -0.3812947,
+  "tags": {
+    "access": "yes",
+    "defibrillator:location": "Vestibulo",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "panoramax": "11731457-8ff4-4e78-a0be-f1a8e77ba0ee",
+    "survey:date": "2023-11-24",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14296802870,
+  "lat": 39.4593798,
+  "lon": -0.3846118,
+  "tags": {
+    "access": "yes",
+    "defibrillator:location": "En el acceso al metro, detrás de los torniquetes",
+    "defibrillator:location:en": "In the subway entrance, beyond the ticket barriers",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "layer": "-1",
+    "level": "-1"
+  }
+},
+{
+  "type": "node",
+  "id": 123789779,
+  "lat": 39.4681850,
+  "lon": -0.3879556,
+  "tags": {
+    "amenity": "police",
+    "name": "Comisaría de Policía Nacional del distrito de Abastos",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4952470127,
+  "lat": 39.4662180,
+  "lon": -0.3868480,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Cuenca"
+  }
+},
+{
+  "type": "node",
+  "id": 5044808327,
+  "lat": 39.4667234,
+  "lon": -0.3896458,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6093170455,
+  "lat": 39.4642715,
+  "lon": -0.3923442,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6093170456,
+  "lat": 39.4643969,
+  "lon": -0.3894467,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6093170457,
+  "lat": 39.4661902,
+  "lon": -0.3924409,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7000715541,
+  "lat": 39.4626365,
+  "lon": -0.3916613,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 3882420485,
+  "lat": 39.4647211,
+  "lon": -0.3814973,
+  "tags": {
+    "addr:housenumber": "107",
+    "addr:postcode": "46007",
+    "addr:street": "Carrer de Sant Vicent Màrtir",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia 24 horas Plaza de España",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4875990652,
+  "lat": 39.4640164,
+  "lon": -0.3864154,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ldo Luis Amigó"
+  }
+},
+{
+  "type": "node",
+  "id": 4907454325,
+  "lat": 39.4675291,
+  "lon": -0.3804716,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Ferrer Lázaro"
+  }
+},
+{
+  "type": "node",
+  "id": 6439787528,
+  "lat": 39.4683691,
+  "lon": -0.3850419,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Alicia Casañ"
+  }
+},
+{
+  "type": "node",
+  "id": 6439787529,
+  "lat": 39.4674291,
+  "lon": -0.3841811,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Blanes Feijoo"
+  }
+},
+{
+  "type": "node",
+  "id": 6459021781,
+  "lat": 39.4665223,
+  "lon": -0.3819278,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7246953334,
+  "lat": 39.4640405,
+  "lon": -0.3832927,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 2288358270,
+  "lat": 39.4608702,
+  "lon": -0.3765714,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia"
+  }
+},
+{
+  "type": "node",
+  "id": 7501884857,
+  "lat": 39.4595610,
+  "lon": -0.3738487,
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:housenumber": "62",
+    "addr:postcode": "46006",
+    "addr:street": "Carrer de Sueca",
+    "amenity": "pharmacy",
+    "entrance": "yes",
+    "name": "Farmacia Sueca (Lda MªDolores Tomás Vallés)",
+    "opening_hours": "Mo-Sa 08:30-21:30",
+    "phone": "+34963333620"
+  }
+},
+{
+  "type": "node",
+  "id": 9422393233,
+  "lat": 39.4559852,
+  "lon": -0.3755591,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Avinguda d'Ausiàs March",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ausiás March 4"
+  }
+},
+{
+  "type": "node",
+  "id": 10184693423,
+  "lat": 39.4585134,
+  "lon": -0.3744378,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "name": "Farmacia Álvarez",
+    "opening_hours": "Mo-Fr 08:45-14:00,16:30-20:45; Sa 09:30-14:00,17:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10184693425,
+  "lat": 39.4568320,
+  "lon": -0.3739076,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "10",
+    "addr:postcode": "46006",
+    "addr:street": "Carrer de Rubén Vela",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "level": "0",
+    "name": "Farmacia Bosch"
+  }
+},
+{
+  "type": "node",
+  "id": 1341008634,
+  "lat": 39.4564876,
+  "lon": -0.3677367,
+  "tags": {
+    "amenity": "police",
+    "name": "Policia Nacional. Brigada Provincial de Seguretat Ciutadana",
+    "name:ca": "Policia Nacional. Brigada Provincial de Seguretat Ciutadana",
+    "name:es": "Policía Nacional. Brigada Provincial de Seguridad Ciudadana"
+  }
+},
+{
+  "type": "node",
+  "id": 1699218027,
+  "lat": 39.4571957,
+  "lon": -0.3725937,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "12",
+    "addr:postcode": "46006",
+    "addr:street": "Carrer del Pare Vicent",
+    "amenity": "pharmacy",
+    "name": "Lda. María Teresa Saus Bernabé",
+    "phone": "+34 963730110"
+  }
+},
+{
+  "type": "node",
+  "id": 1783289888,
+  "lat": 39.4612447,
+  "lon": -0.3686515,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Concha Espejo Cervello"
+  }
+},
+{
+  "type": "node",
+  "id": 7502848235,
+  "lat": 39.4617018,
+  "lon": -0.3707228,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Sorni"
+  }
+},
+{
+  "type": "node",
+  "id": 10184693422,
+  "lat": 39.4587012,
+  "lon": -0.3692050,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "name": "Farmacia Julián Albelda Oliver"
+  }
+},
+{
+  "type": "node",
+  "id": 13977159801,
+  "lat": 39.4609974,
+  "lon": -0.3731556,
+  "tags": {
+    "addr:housenumber": "62",
+    "addr:postcode": "46006",
+    "addr:street": "Carrer de Cadis",
+    "amenity": "pharmacy",
+    "name": "Farmacia L' Antiga de Russafa",
+    "opening_hours": "Mo-Sa 09:00-21:30; Su 10:00-14:00",
+    "phone": "+34 963 41 44 18",
+    "website": "https://farmacialantiga.es/"
+  }
+},
+{
+  "type": "node",
+  "id": 2475527976,
+  "lat": 39.4679869,
+  "lon": -0.3797513,
+  "tags": {
+    "addr:housenumber": "2",
+    "alt_website": "www.boixcosmetics.com",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Boix & Boix Cosmetics",
+    "phone": "+34 963528985",
+    "website": "https://farmaciaboix.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5141694158,
+  "lat": 39.4680780,
+  "lon": -0.3759661,
+  "tags": {
+    "addr:postcode": "46002",
+    "amenity": "pharmacy",
+    "check_date": "2026-09-07",
+    "check_date:opening_hours": "2026-09-07",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ribera",
+    "opening_hours": "Mo-Sa 08:30-21:30; Su 10:00-21:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6459021782,
+  "lat": 39.4666279,
+  "lon": -0.3796345,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2023-04-28",
+    "healthcare": "pharmacy",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7194171381,
+  "lat": 39.4664083,
+  "lon": -0.3747107,
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46004",
+    "addr:street": "Carrer de Russafa",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7476893828,
+  "lat": 39.4625801,
+  "lon": -0.3736947,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Castel Aznar CB"
+  }
+},
+{
+  "type": "node",
+  "id": 7500595956,
+  "lat": 39.4629397,
+  "lon": -0.3759830,
+  "tags": {
+    "amenity": "pharmacy",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 11366993632,
+  "lat": 39.4669474,
+  "lon": -0.3774455,
+  "tags": {
+    "access": "private",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "survey:date": "2023-11-21",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13398127389,
+  "lat": 39.4684763,
+  "lon": -0.3790126,
+  "tags": {
+    "emergency": "defibrillator",
+    "indoor": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2508211126,
+  "lat": 39.4689358,
+  "lon": -0.3720290,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-03-31",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Colón",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6424943265,
+  "lat": 39.4651718,
+  "lon": -0.3703468,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Cerdá"
+  }
+},
+{
+  "type": "node",
+  "id": 7195620339,
+  "lat": 39.4676726,
+  "lon": -0.3679265,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-10-07",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "name": "Farmacia Gran Via",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 7477069807,
+  "lat": 39.4640311,
+  "lon": -0.3700119,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Reino de Valencia"
+  }
+},
+{
+  "type": "node",
+  "id": 7487266013,
+  "lat": 39.4639303,
+  "lon": -0.3729748,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7503506127,
+  "lat": 39.4648450,
+  "lon": -0.3721511,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 10314775571,
+  "lat": 39.4664539,
+  "lon": -0.3715503,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmacia Gran Via Pizarro"
+  }
+},
+{
+  "type": "node",
+  "id": 11805207535,
+  "lat": 39.4687393,
+  "lon": -0.3706641,
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:housenumber": "12",
+    "addr:postcode": "46004",
+    "addr:street": "Carrer d'Isabel la Catòlica",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital IMED Colón",
+    "operator": "IMED",
+    "operator:type": "private",
+    "phone": "+34 963 00 30 02",
+    "website": "https://www.imedhospitales.com/es/valencia-colon/"
+  }
+},
+{
+  "type": "node",
+  "id": 12241984378,
+  "lat": 39.4687537,
+  "lon": -0.3676916,
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:postcode": "46004",
+    "amenity": "pharmacy",
+    "check_date": "2025-06-13",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Mercado Colon",
+    "opening_hours": "Mo-Sa 08:30-21:30; Su 11:00-21:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 4581020599,
+  "lat": 39.4714900,
+  "lon": -0.4125713,
+  "tags": {
+    "addr:city": "Mislata",
+    "addr:housenumber": "11",
+    "addr:postcode": "46920",
+    "addr:street": "Carrer de Sant Francesc d'Asís",
+    "amenity": "police",
+    "name": "Comisaría Policía Nacional",
+    "operator": "Policía Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 11368328891,
+  "lat": 39.4707544,
+  "lon": -0.4063604,
+  "tags": {
+    "access": "yes",
+    "defibrillator:location": "Vestíbulo",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "opening_hours": "We-Th 04:30-15:00",
+    "panoramax": "e48f418f-7632-478a-8fe9-5b9fdc714aa2"
+  }
+},
+{
+  "type": "node",
+  "id": 14178150089,
+  "lat": 39.4716865,
+  "lon": -0.4099021,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Carmen Rovira"
+  }
+},
+{
+  "type": "node",
+  "id": 1560588581,
+  "lat": 39.4786708,
+  "lon": -0.4154277,
+  "tags": {
+    "addr:city": "Mislata",
+    "addr:housenumber": "4",
+    "addr:postcode": "46920",
+    "addr:street": "Avinguda de Buenos Aires",
+    "alt_name": "Policía Municipal de Mislata",
+    "amenity": "police",
+    "check_date": "2024-12-30",
+    "name": "Central Policia Local Mislata",
+    "operator": "Ajuntament de Mislata",
+    "phone": "+34 963833333"
+  }
+},
+{
+  "type": "node",
+  "id": 5044811322,
+  "lat": 39.4697196,
+  "lon": -0.4029508,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Ortopedia",
+    "name:es": "Ortopedia"
+  }
+},
+{
+  "type": "node",
+  "id": 6093170458,
+  "lat": 39.4708721,
+  "lon": -0.4017244,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 9378942317,
+  "lat": 39.4733487,
+  "lon": -0.4001079,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "49",
+    "addr:postcode": "46018",
+    "addr:street": "Carrer de la Democràcia",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "López Bernal"
+  }
+},
+{
+  "type": "node",
+  "id": 12880595110,
+  "lat": 39.4755724,
+  "lon": -0.4039066,
+  "tags": {
+    "addr:postcode": "46015",
+    "amenity": "fuel",
+    "check_date": "2025-06-02",
+    "name": "Carrefour",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "self_service": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2932115230,
+  "lat": 39.4727429,
+  "lon": -0.3939359,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 2932115231,
+  "lat": 39.4704897,
+  "lon": -0.3942262,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7013453824,
+  "lat": 39.4715214,
+  "lon": -0.3992000,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Abadía",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:00; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7013462447,
+  "lat": 39.4738654,
+  "lon": -0.3971803,
+  "tags": {
+    "amenity": "pharmacy",
+    "name:signed": "no",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7013462449,
+  "lat": 39.4716280,
+  "lon": -0.3973222,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 287004386,
+  "lat": 39.4786927,
+  "lon": -0.4011860,
+  "tags": {
+    "addr:housenumber": "44",
+    "addr:street": "Calle del Valle de la Ballestera",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "compressed_air": "yes",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "node",
+  "id": 1563717340,
+  "lat": 39.4813424,
+  "lon": -0.4025829,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 1563717352,
+  "lat": 39.4787422,
+  "lon": -0.4021538,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6616940239,
+  "lat": 39.4767233,
+  "lon": -0.4046699,
+  "tags": {
+    "addr:postcode": "46015",
+    "amenity": "pharmacy",
+    "check_date": "2026-09-29",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Cruz de Campanar",
+    "opening_hours": "08:00-23:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1443922636,
+  "lat": 39.4795479,
+  "lon": -0.3935379,
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:postcode": "46009",
+    "addr:street": "Avenida de Campanar",
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Campanar 39",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1443922770,
+  "lat": 39.4790654,
+  "lon": -0.3980629,
+  "tags": {
+    "addr:housenumber": "37",
+    "addr:postcode": "46009",
+    "addr:street": "Avenida de Campanar",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Ana Serra",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1452393082,
+  "lat": 39.4786950,
+  "lon": -0.3956899,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:postcode": "46015",
+    "addr:street": "Calle del Marqués de San Juan",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Doctor F. Rius",
+    "opening_hours": "Mo-Fr 08:30-14:30,16:00-21:00; Sa 09:00-14:30",
+    "phone": "+34 963492080",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1563717336,
+  "lat": 39.4790652,
+  "lon": -0.3985060,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 3106905147,
+  "lat": 39.4760869,
+  "lon": -0.3984763,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "6",
+    "addr:postcode": "46015",
+    "addr:street": "Avinguda de Manuel de Falla",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Mª Soledad Yoldi Galar",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-21:00",
+    "phone": "+34 963 40 23 46",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4931028843,
+  "lat": 39.4790652,
+  "lon": -0.3992056,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "31",
+    "addr:postcode": "46015",
+    "addr:street": "Avinguda del Mestre Rodrigo",
+    "amenity": "fuel",
+    "brand": "BP",
+    "brand:website": "https://www.bp.com",
+    "brand:wikidata": "Q152057",
+    "brand:wikipedia": "es:BP",
+    "compressed_air": "yes",
+    "name": "BP",
+    "opening_hours": "24/7",
+    "phone": "+34 902 10 70 01"
+  }
+},
+{
+  "type": "node",
+  "id": 248923961,
+  "lat": 39.4844852,
+  "lon": -0.4009881,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 530282005,
+  "lat": 39.4843514,
+  "lon": -0.3989197,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2025-06-16",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 530289812,
+  "lat": 39.4857196,
+  "lon": -0.3968698,
+  "tags": {
+    "addr:postcode": "46015",
+    "amenity": "pharmacy",
+    "check_date": "2026-10-01",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5299082010,
+  "lat": 39.4872439,
+  "lon": -0.3933311,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "General Aviles",
+    "opening_hours": "Mo-Fr 09:00-14:00, 16:30-20:30; Sa 09:00-14:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1479104481,
+  "lat": 39.4917639,
+  "lon": -0.3963953,
+  "tags": {
+    "addr:postcode": "46015",
+    "amenity": "pharmacy",
+    "check_date": "2024-10-07",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Nou Mestalla",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1480123197,
+  "lat": 39.4909254,
+  "lon": -0.3943477,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 2932115232,
+  "lat": 39.4719028,
+  "lon": -0.3920107,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "2",
+    "addr:postcode": "46008",
+    "addr:street": "Carrer de Martí l’Humà",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:00; Sa 09:00-14:00",
+    "phone": "+34963855232"
+  }
+},
+{
+  "type": "node",
+  "id": 4239945999,
+  "lat": 39.4735151,
+  "lon": -0.3896469,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Vidal Tello"
+  }
+},
+{
+  "type": "node",
+  "id": 4239998889,
+  "lat": 39.4748610,
+  "lon": -0.3887261,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Hernandez Gimenez",
+    "opening_hours": "Mo-Su,PH 09:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4893671229,
+  "lat": 39.4693781,
+  "lon": -0.3894467,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6410093729,
+  "lat": 39.4713926,
+  "lon": -0.3890000,
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46008",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Miragall Farmacia"
+  }
+},
+{
+  "type": "node",
+  "id": 197384422,
+  "lat": 39.4736866,
+  "lon": -0.3836668,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "no",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 203671827,
+  "lat": 39.4727981,
+  "lon": -0.3808783,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2025-06-18",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Amparo Hortiguela"
+  }
+},
+{
+  "type": "node",
+  "id": 365242573,
+  "lat": 39.4709819,
+  "lon": -0.3825655,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Elena Roig Giménez"
+  }
+},
+{
+  "type": "node",
+  "id": 365242575,
+  "lat": 39.4705634,
+  "lon": -0.3848283,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Calabuig Reyes C.B."
+  }
+},
+{
+  "type": "node",
+  "id": 365519631,
+  "lat": 39.4708294,
+  "lon": -0.3832932,
+  "tags": {
+    "amenity": "police",
+    "name": "Oficina del NIF"
+  }
+},
+{
+  "type": "node",
+  "id": 3626097512,
+  "lat": 39.4755191,
+  "lon": -0.3848569,
+  "tags": {
+    "addr:housenumber": "66",
+    "addr:street": "Carrer Quart",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Bellver",
+    "name:ca": "Bellver",
+    "opening_hours": "Mo,Tu,Th,Fr 09:00-20:00; We 09:00-17:00; Sa 09:30-14:00; Su off"
+  }
+},
+{
+  "type": "node",
+  "id": 4816443922,
+  "lat": 39.4705629,
+  "lon": -0.3854992,
+  "tags": {
+    "amenity": "police",
+    "name": "Dirección General de la Policía Abastos",
+    "name:es": "Dirección General de la Policía Abastos"
+  }
+},
+{
+  "type": "node",
+  "id": 5353234922,
+  "lat": 39.4693295,
+  "lon": -0.3839163,
+  "tags": {
+    "amenity": "police",
+    "name": "Jefatura Superior de Policía Nacional de la Comunidad Valenciana"
+  }
+},
+{
+  "type": "node",
+  "id": 10720634685,
+  "lat": 39.4717795,
+  "lon": -0.3841421,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Trébol Farmacias",
+    "opening_hours": "Mo-Su,PH 08:30-21:30",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 475183424,
+  "lat": 39.4812236,
+  "lon": -0.3893795,
+  "tags": {
+    "amenity": "pharmacy",
+    "contact:email": "contacto@example.org",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ortopedia del Pilar",
+    "opening_hours": "24/7",
+    "phone": "+34 963480588",
+    "website": "https://farmaciadelpilar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3657800506,
+  "lat": 39.4711877,
+  "lon": -0.3764093,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-09-19",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4744203328,
+  "lat": 39.4702240,
+  "lon": -0.3795264,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-03-07",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5044808337,
+  "lat": 39.4697726,
+  "lon": -0.3739732,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2026-06-09",
+    "healthcare": "pharmacy",
+    "name": "Correos 14",
+    "name:es": "Ejarque",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5044810927,
+  "lat": 39.4708056,
+  "lon": -0.3769948,
+  "tags": {
+    "addr:postcode": "46002",
+    "amenity": "pharmacy",
+    "check_date": "2025-05-20",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ajuntament",
+    "name:es": "Farmacia Ajuntament",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5044811422,
+  "lat": 39.4692721,
+  "lon": -0.3771795,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5046886131,
+  "lat": 39.4726996,
+  "lon": -0.3773810,
+  "tags": {
+    "addr:postcode": "46001",
+    "amenity": "pharmacy",
+    "check_date": "2025-06-18",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Javier Llacer",
+    "name:es": "Javier Llacer"
+  }
+},
+{
+  "type": "node",
+  "id": 5046886132,
+  "lat": 39.4737966,
+  "lon": -0.3780432,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-10-02",
+    "healthcare": "pharmacy",
+    "name": "Plaza del Mercado",
+    "name:ca": "Plaça del Mercat",
+    "opening_hours": "Mo-Su 08:30-21:30",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6459021780,
+  "lat": 39.4725518,
+  "lon": -0.3795889,
+  "tags": {
+    "addr:postcode": "46001",
+    "amenity": "pharmacy",
+    "check_date": "2025-09-25",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Del Mercat",
+    "opening_hours": "Mo-Fr 08:30-15:00,16:30-20:30",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9316252452,
+  "lat": 39.4720402,
+  "lon": -0.3799158,
+  "tags": {
+    "addr:postcode": "46001",
+    "amenity": "pharmacy",
+    "check_date": "2026-09-23",
+    "contact:phone": "+34 963 91 79 56",
+    "contact:website": "https://farmaciabalkis.com/",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ortopedia Balkis",
+    "opening_hours": "Mo-Fr 08:30-20:30; Sa 09:00-13:30; Su off",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9316268503,
+  "lat": 39.4710882,
+  "lon": -0.3793607,
+  "tags": {
+    "addr:floor": "G",
+    "addr:postcode": "46001",
+    "amenity": "pharmacy",
+    "check_date": "2026-09-23",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Farmacia Avenida del oeste 33",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-21:00; Sa 09:00-14:00; Su off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9817842462,
+  "lat": 39.4754233,
+  "lon": -0.3737324,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2023-06-30",
+    "name": "Farmacia del Palau"
+  }
+},
+{
+  "type": "node",
+  "id": 9826077543,
+  "lat": 39.4712282,
+  "lon": -0.3740804,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2024-10-17",
+    "healthcare": "hospital",
+    "name": "Asisa"
+  }
+},
+{
+  "type": "node",
+  "id": 11366493310,
+  "lat": 39.4746716,
+  "lon": -0.3786977,
+  "tags": {
+    "access": "private",
+    "defibrillator:location": "Entrada",
+    "defibrillator:location:en": "Entrance",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "survey:date": "2023-11-21",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 11372932303,
+  "lat": 39.4742905,
+  "lon": -0.3767042,
+  "tags": {
+    "access": "private",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "survey:date": "2023-11-24",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12236165380,
+  "lat": 39.4738634,
+  "lon": -0.3764089,
+  "tags": {
+    "amenity": "pharmacy",
+    "brand": "Apotek",
+    "check_date": "2024-10-08",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Santa Catalina"
+  }
+},
+{
+  "type": "node",
+  "id": 2506470123,
+  "lat": 39.4716558,
+  "lon": -0.3686386,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 2506470179,
+  "lat": 39.4716537,
+  "lon": -0.3683758,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Guadalupe Llatas",
+    "opening_hours": "Su-Fr 09:00-14:00,17:00-20:30"
+  }
+},
+{
+  "type": "node",
+  "id": 9826120977,
+  "lat": 39.4736830,
+  "lon": -0.3723945,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2025-05-20",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su,PH off",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 11371590188,
+  "lat": 39.4717368,
+  "lon": -0.3726843,
+  "tags": {
+    "access": "yes",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "panoramax": "59094bab-131a-416b-ba41-8a38a0dfb661",
+    "survey:date": "2023-11-23",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12242042628,
+  "lat": 39.4700012,
+  "lon": -0.3699768,
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:postcode": "46004",
+    "amenity": "pharmacy",
+    "check_date": "2024-10-10",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Jorge Juan",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12850952151,
+  "lat": 39.4717137,
+  "lon": -0.3711283,
+  "tags": {
+    "addr:floor": "G",
+    "amenity": "pharmacy",
+    "check_date": "2025-05-20",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Farmacia Baviera",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2700282750,
+  "lat": 39.4799180,
+  "lon": -0.3772665,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Blanquerias",
+    "name:es": "Место автобуса",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3412612490,
+  "lat": 39.4767018,
+  "lon": -0.3749390,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "8",
+    "addr:postcode": "46003",
+    "addr:street": "Plaça de la Virgen",
+    "amenity": "pharmacy",
+    "check_date": "2025-05-05",
+    "healthcare": "pharmacy",
+    "name": "Reyes Chamero",
+    "phone": "+34963916821"
+  }
+},
+{
+  "type": "node",
+  "id": 3412612903,
+  "lat": 39.4787417,
+  "lon": -0.3763602,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "33",
+    "addr:postcode": "46003",
+    "addr:street": "Carrer dels Serrans",
+    "amenity": "pharmacy",
+    "check_date": "2024-04-01",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Blanch",
+    "phone": "+34963914016",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11366699478,
+  "lat": 39.4777155,
+  "lon": -0.3793623,
+  "tags": {
+    "access": "private",
+    "defibrillator:location": "Entrada",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "survey:date": "2023-11-21",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11373141543,
+  "lat": 39.4775882,
+  "lon": -0.3752471,
+  "tags": {
+    "access": "private",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "panoramax": "a16230e4-6aba-4829-994f-19abc02de7d0",
+    "survey:date": "2023-11-24",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1219207660,
+  "lat": 39.4812881,
+  "lon": -0.3723149,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "María Herrero Mascarós",
+    "opening_hours": "Mo-Fr 09:00-13:30,17:00-20:00; Sa 09:00-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 3699314152,
+  "lat": 39.4818302,
+  "lon": -0.3705312,
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:city:es": "Valencia",
+    "addr:housenumber": "26",
+    "addr:postcode": "46010",
+    "addr:street": "Carrer d'Major",
+    "addr:street:ca": "Carrer d'Major",
+    "addr:street:es": "Calle de Mayor",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Interapothek",
+    "opening_hours": "Mo-Fr 08:30-22:00; Sa, Su 09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5299081998,
+  "lat": 39.4874668,
+  "lon": -0.3898940,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "Avinguda de Campanar",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Campanar 7",
+    "name:ca": "Campanar 7",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-13:30",
+    "outdoor_seating": "no",
+    "phone": "+34 963 49 49 59"
+  }
+},
+{
+  "type": "node",
+  "id": 3105343389,
+  "lat": 39.4826914,
+  "lon": -0.3847637,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "phone": "+34 963493352"
+  }
+},
+{
+  "type": "node",
+  "id": 14003645572,
+  "lat": 39.4842668,
+  "lon": -0.3819701,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "2",
+    "addr:postcode": "46009",
+    "addr:street": "Carrer del Periodista Llorente",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "email": "contacto@example.org",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Honrubia",
+    "note": "Número de oficina de farmacia: V-767-F\nNº de colegiado/a 4687",
+    "opening_hours": "Mo-Fr 08:00-14:00, 16:30-20:00; Sa 09:00-14:00; Jul-Aug Mo-Fr 08:30-14:00, 17:00-20:00; Jul-Aug Sa 09:00-14:00",
+    "operator": "Maria Jose Honrubia Alujer",
+    "phone": "+34 963 49 04 29",
+    "ref:vatin": "29165354C",
+    "website": "https://www.farmaciahonrubiafmas.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14003645577,
+  "lat": 39.4831241,
+  "lon": -0.3805914,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "17",
+    "addr:postcode": "46009",
+    "addr:street": "Carrer del Pla de la Saïdia",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Isabel Vicent",
+    "opening_hours": "Mo-Fr 08:30-13:30, 17:00-20:00; Sa 09:00-13:30",
+    "operator": "Isabel Vicent",
+    "phone": "+34 963 493 626"
+  }
+},
+{
+  "type": "node",
+  "id": 14189398401,
+  "lat": 39.4855385,
+  "lon": -0.3842762,
+  "tags": {
+    "addr:housenumber": "9",
+    "addr:postcode": "46009",
+    "addr:street": "Carrer de Reus",
+    "amenity": "pharmacy",
+    "name": "Reus Farmacia",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14205477201,
+  "lat": 39.4851269,
+  "lon": -0.3861566,
+  "tags": {
+    "addr:housenumber": "34",
+    "addr:postcode": "46009",
+    "addr:street": "Carrer del Pare Ferris",
+    "amenity": "pharmacy",
+    "name": "Farmacia",
+    "opening_hours": "Mo-Fr 09:00-14:00, 17:00-20:30; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 3600744746,
+  "lat": 39.4933622,
+  "lon": -0.3925264,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6444763099,
+  "lat": 39.4906299,
+  "lon": -0.3853702,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Vicente Ripoll Sanchís",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 6444763104,
+  "lat": 39.4920435,
+  "lon": -0.3843738,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Benicalap Sur"
+  }
+},
+{
+  "type": "node",
+  "id": 7297238080,
+  "lat": 39.4915110,
+  "lon": -0.3823213,
+  "tags": {
+    "addr:street": "Carrer de Félix del Río (activista veïnal)",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 7297238083,
+  "lat": 39.4936788,
+  "lon": -0.3831603,
+  "tags": {
+    "addr:street": "Avinguda de Joan XXIII",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 287004356,
+  "lat": 39.4830621,
+  "lon": -0.3784528,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Carrer del Pla de la Saïdia",
+    "amenity": "fuel",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_97": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Biomar Oil",
+    "opening_hours": "24/7",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "node",
+  "id": 5460586788,
+  "lat": 39.4846260,
+  "lon": -0.3748688,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Carman Amorós Navarro"
+  }
+},
+{
+  "type": "node",
+  "id": 4097816879,
+  "lat": 39.4867190,
+  "lon": -0.3683880,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5405903039,
+  "lat": 39.4870490,
+  "lon": -0.3727883,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7780652339,
+  "lat": 39.4850926,
+  "lon": -0.3731500,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 11932701744,
+  "lat": 39.4844768,
+  "lon": -0.3691445,
+  "tags": {
+    "addr:housenumber": "46",
+    "addr:street": "Carrer d'Major",
+    "amenity": "pharmacy",
+    "check_date": "2024-05-25",
+    "healthcare": "pharmacy",
+    "name": "Mayor 46"
+  }
+},
+{
+  "type": "node",
+  "id": 12324208447,
+  "lat": 39.4881883,
+  "lon": -0.3684243,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "67",
+    "addr:street": "Avinguda del Primat Reig",
+    "amenity": "pharmacy",
+    "contact:facebook": "https://www.facebook.com/farmaciaprimadoreig14/",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Primado Reig Alfahuir"
+  }
+},
+{
+  "type": "node",
+  "id": 14287605918,
+  "lat": 39.4850801,
+  "lon": -0.3727546,
+  "tags": {
+    "defibrillator:location": "en VivaGym",
+    "emergency": "defibrillator",
+    "indoor": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7297208940,
+  "lat": 39.4906577,
+  "lon": -0.3770275,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Bolinches Ferrandis",
+    "opening_hours": "Mo-Fr 08:30-14:00,16:00-20:30; Sa 09:30-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 7297215978,
+  "lat": 39.4936999,
+  "lon": -0.3784120,
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46019",
+    "addr:street": "Carrer d'Alcanyís",
+    "amenity": "pharmacy",
+    "delivery:covid19": "yes",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Esperanza Serna",
+    "opening_hours:covid19": "Mo-Fr 09:00-20:00",
+    "takeaway:covid19": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7297238081,
+  "lat": 39.4926946,
+  "lon": -0.3796788,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 567442974,
+  "lat": 39.4900630,
+  "lon": -0.3729610,
+  "tags": {
+    "amenity": "police"
+  }
+},
+{
+  "type": "node",
+  "id": 5405903038,
+  "lat": 39.4890595,
+  "lon": -0.3729374,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6337557629,
+  "lat": 39.4925624,
+  "lon": -0.3713437,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 3586043395,
+  "lat": 39.4538500,
+  "lon": -0.3610314,
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:postcode": "46013",
+    "addr:street": "Avinguda d'Amado Granell Mesado (Militar)",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Marcos Bohiges",
+    "name:es": "Marcos Bohiges",
+    "phone": "+34 961001430"
+  }
+},
+{
+  "type": "node",
+  "id": 12311528385,
+  "lat": 39.4557844,
+  "lon": -0.3659187,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 13721609504,
+  "lat": 39.4495826,
+  "lon": -0.3618421,
+  "tags": {
+    "addr:housenumber": "16",
+    "addr:postcode": "46013",
+    "addr:street": "Avinguda d'Antonio Ferrandis (Actor)",
+    "amenity": "pharmacy",
+    "check_date": "2026-04-10",
+    "check_date:opening_hours": "2026-04-10",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Arena Valencia",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00",
+    "phone": "+34 960 055 620",
+    "website": "https://www.farmaciaarenavalencia.es/"
+  }
+},
+{
+  "type": "node",
+  "id": 7153429679,
+  "lat": 39.4521495,
+  "lon": -0.3573553,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia El Saler",
+    "phone": "+34 963 35 35 82"
+  }
+},
+{
+  "type": "node",
+  "id": 7153429680,
+  "lat": 39.4553199,
+  "lon": -0.3591510,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmacia Casaudoumecq",
+    "phone": "+34 963 95 58 74"
+  }
+},
+{
+  "type": "node",
+  "id": 13614703059,
+  "lat": 39.4527616,
+  "lon": -0.3479005,
+  "tags": {
+    "emergency": "assembly_point"
+  }
+},
+{
+  "type": "node",
+  "id": 6419115566,
+  "lat": 39.4622702,
+  "lon": -0.3662078,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Gastaldi Rodrigo",
+    "opening_hours": "Mo-Sa 09:00-13:30,16:30-20:00, Sa 09:00-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 8702510878,
+  "lat": 39.4614065,
+  "lon": -0.3655561,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 8702510879,
+  "lat": 39.4620624,
+  "lon": -0.3640955,
+  "tags": {
+    "addr:postcode": "46006",
+    "amenity": "pharmacy",
+    "check_date": "2024-10-07",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10295107715,
+  "lat": 39.4568768,
+  "lon": -0.3657035,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:postcode": "46006",
+    "addr:street": "Plaza Pedagogo Pestalozzi",
+    "amenity": "pharmacy",
+    "check_date:opening_hours": "2025-02-14",
+    "email": "contacto@example.org",
+    "healthcare": "pharmacy",
+    "mobile": "+34644334712",
+    "name": "Farmacia Puchades",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+34963955965",
+    "website": "https://www.farmaciapuchades.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12311509906,
+  "lat": 39.4579493,
+  "lon": -0.3608485,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 12311509909,
+  "lat": 39.4583883,
+  "lon": -0.3632840,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2026-04-10",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Senyera"
+  }
+},
+{
+  "type": "node",
+  "id": 9439443617,
+  "lat": 39.4564013,
+  "lon": -0.3571619,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Farmacia Les Arts"
+  }
+},
+{
+  "type": "node",
+  "id": 6448607833,
+  "lat": 39.4659938,
+  "lon": -0.3643562,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Salamanca Borriana"
+  }
+},
+{
+  "type": "node",
+  "id": 7518147941,
+  "lat": 39.4654937,
+  "lon": -0.3668454,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2024-10-07",
+    "name": "Farmacia Diaz Pozo",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-14:00; Su off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7895144124,
+  "lat": 39.4636295,
+  "lon": -0.3638537,
+  "tags": {
+    "amenity": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 2932127225,
+  "lat": 39.4679179,
+  "lon": -0.3597990,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "8",
+    "addr:postcode": "46023",
+    "addr:street": "Avinguda del Port",
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Ruiz Aznar"
+  }
+},
+{
+  "type": "node",
+  "id": 4989782808,
+  "lat": 39.4671511,
+  "lon": -0.3562580,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "farmacia 24h"
+  }
+},
+{
+  "type": "node",
+  "id": 10233261217,
+  "lat": 39.4565485,
+  "lon": -0.3521638,
+  "tags": {
+    "check_date": "2022-12-02",
+    "emergency": "defibrillator",
+    "indoor": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10314636971,
+  "lat": 39.4597792,
+  "lon": -0.3511517,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Genovés"
+  }
+},
+{
+  "type": "node",
+  "id": 11964177170,
+  "lat": 39.4565789,
+  "lon": -0.3536578,
+  "tags": {
+    "defibrillator:location": "in the Entrance area",
+    "description": "El desfibril·lador està situat en el soterrani.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "layer": "-1"
+  }
+},
+{
+  "type": "node",
+  "id": 13319401877,
+  "lat": 39.4618631,
+  "lon": -0.3484371,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Serrano"
+  }
+},
+{
+  "type": "node",
+  "id": 875096971,
+  "lat": 39.4621479,
+  "lon": -0.3458490,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Gregorio",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1712713244,
+  "lat": 39.4587397,
+  "lon": -0.3462280,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 4738384313,
+  "lat": 39.4651856,
+  "lon": -0.3507310,
+  "tags": {
+    "addr:street": "Avinguda del Port",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clinica Dental Nord"
+  }
+},
+{
+  "type": "node",
+  "id": 4989821193,
+  "lat": 39.4656026,
+  "lon": -0.3509603,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 4989821200,
+  "lat": 39.4651927,
+  "lon": -0.3495693,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 4992278232,
+  "lat": 39.4657591,
+  "lon": -0.3527250,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5034090501,
+  "lat": 39.4660250,
+  "lon": -0.3508624,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "6",
+    "addr:postcode": "46021",
+    "addr:street": "Carrer del Doctor Manuel Candela",
+    "amenity": "pharmacy",
+    "contact:instagram": "farmaciacandela365",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Candela 365 días",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+34963304094",
+    "website": "https://farmaciacandela.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11047054322,
+  "lat": 39.4640456,
+  "lon": -0.3504338,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "7",
+    "addr:postcode": "46023",
+    "addr:street": "Carrer de Lebon",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Frasquet Valencia",
+    "operator": "Farmacia Frasquet Valencia",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+34 963304550",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3686352682,
+  "lat": 39.4625882,
+  "lon": -0.3428354,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Lds. Oliver, C.B."
+  }
+},
+{
+  "type": "node",
+  "id": 13289314287,
+  "lat": 39.4681285,
+  "lon": -0.3415322,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia LDA. PILAR VILLAR CIVERA"
+  }
+},
+{
+  "type": "node",
+  "id": 5971574752,
+  "lat": 39.4600950,
+  "lon": -0.3356670,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "centre",
+    "name": "Centro de Especialidades El Grao",
+    "opening_hours": "Mo, We-Fr 08:00-15:00, 08:00-18:30",
+    "phone": "+34 963469560",
+    "website": "http://clinicomalvarrosa.san.gva.es/centro-de-especialidades-el-grao"
+  }
+},
+{
+  "type": "node",
+  "id": 12234525473,
+  "lat": 39.4654709,
+  "lon": -0.3338668,
+  "tags": {
+    "addr:housenumber": "60",
+    "addr:street": "Ernesto Anastasio",
+    "amenity": "police",
+    "name": "Policia National",
+    "phone": "+34963712556",
+    "website": "https://www.policia.es"
+  }
+},
+{
+  "type": "node",
+  "id": 3889666653,
+  "lat": 39.4661335,
+  "lon": -0.3271186,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "12",
+    "addr:postcode": "46011",
+    "addr:street": "Carrer de Xulilla",
+    "amenity": "police",
+    "level": "0",
+    "name": "Comisaría de Distrito Valencia Marítimo",
+    "phone": "+34 963539726",
+    "source": "local knowledge",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 84977648,
+  "lat": 39.4735801,
+  "lon": -0.3637945,
+  "tags": {
+    "amenity": "police"
+  }
+},
+{
+  "type": "node",
+  "id": 90347288,
+  "lat": 39.4749557,
+  "lon": -0.3648781,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 14222215679,
+  "lat": 39.4744507,
+  "lon": -0.3552299,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Bélgica",
+    "opening_hours": "Mo-Fr 08:30-20:30; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 90348378,
+  "lat": 39.4779714,
+  "lon": -0.3631469,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5960058032,
+  "lat": 39.4806470,
+  "lon": -0.3572918,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 11181451718,
+  "lat": 39.4759403,
+  "lon": -0.3603690,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Durán"
+  }
+},
+{
+  "type": "node",
+  "id": 2506490502,
+  "lat": 39.4704199,
+  "lon": -0.3490105,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Palomares Cuéllar",
+    "opening_hours": "Mo-Fr 09:00-14:30,16:30-21:00; Sa 09:00-14:30",
+    "phone": "+34 963722565"
+  }
+},
+{
+  "type": "node",
+  "id": 6200952063,
+  "lat": 39.4748540,
+  "lon": -0.3490367,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Ramon Martínez y Gema Martínez",
+    "opening_hours": "Mo-Sa 08:30-14:00, Mo-Fr 16:30-21:00",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6520546740,
+  "lat": 39.4729152,
+  "lon": -0.3538794,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "79",
+    "addr:postcode": "46021",
+    "addr:street": "Avinguda del Cardenal Benlloch",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Concha Morales"
+  }
+},
+{
+  "type": "node",
+  "id": 9576574978,
+  "lat": 39.4749612,
+  "lon": -0.3528456,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "109",
+    "addr:postcode": "46021",
+    "addr:street": "Avinguda del Cardenal Benlloch",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia María Ibañez Nobell",
+    "opening_hours": "Mo-Fr 08:30-22:00; Sa 09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14222241915,
+  "lat": 39.4720125,
+  "lon": -0.3531855,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Andreu O.E.",
+    "opening_hours": "Mo-Fr 09:00-13:30,16:30-20:00; Sa 09:00-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 2334539956,
+  "lat": 39.4747650,
+  "lon": -0.3451702,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Esther Soriano",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2334540595,
+  "lat": 39.4733029,
+  "lon": -0.3473056,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Blasco Ibáñez",
+    "name:ca": "Blasco Ibáñez",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-14:00",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 2508922323,
+  "lat": 39.4734062,
+  "lon": -0.3442577,
+  "tags": {
+    "addr:housenumber": "113",
+    "addr:postcode": "46022",
+    "addr:street": "Avinguda de Blasco Ibáñez",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Sabina",
+    "name:ca": "Sabina",
+    "opening_hours": "Mo-Sa 09:00-21:30",
+    "phone": "+34 963 71 81 66",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6446344499,
+  "lat": 39.4694436,
+  "lon": -0.3431941,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "Carrer del Músic Ginés",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Casamayor"
+  }
+},
+{
+  "type": "node",
+  "id": 6446344503,
+  "lat": 39.4717540,
+  "lon": -0.3427325,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Elia Martínez Gimeno",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:30; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6473361744,
+  "lat": 39.4722319,
+  "lon": -0.3469257,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 8080673645,
+  "lat": 39.4712395,
+  "lon": -0.3443152,
+  "tags": {
+    "addr:street": "Explorador Andrés",
+    "amenity": "pharmacy",
+    "description": "En verano, abre por la tarde a las 17h.",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Carabal",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:30; Sa 09:00-14:00",
+    "website": "https://www.farmaciacarabal.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 318325871,
+  "lat": 39.4761924,
+  "lon": -0.3523943,
+  "tags": {
+    "addr:city": "València",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "compressed_air": "yes",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6459021777,
+  "lat": 39.4780714,
+  "lon": -0.3507337,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 14258188771,
+  "lat": 39.4819218,
+  "lon": -0.3446029,
+  "tags": {
+    "emergency": "assembly_point"
+  }
+},
+{
+  "type": "node",
+  "id": 343720566,
+  "lat": 39.4846601,
+  "lon": -0.3625616,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia 24 horas Benimaclet",
+    "opening_hours": "Mo-Su 00:00-24:00"
+  }
+},
+{
+  "type": "node",
+  "id": 3371552756,
+  "lat": 39.4885503,
+  "lon": -0.3660711,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "38",
+    "addr:postcode": "46020",
+    "addr:street": "Carrer d'Albocàsser",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Lda. Encarna Ibañez",
+    "opening_hours": "Mo-Fr 09:00-13:30,16:30-20:00; Sa 09:00-13:30"
+  }
+},
+{
+  "type": "node",
+  "id": 6003222161,
+  "lat": 39.4853299,
+  "lon": -0.3605317,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia San Petrillo"
+  }
+},
+{
+  "type": "node",
+  "id": 6960849847,
+  "lat": 39.4869295,
+  "lon": -0.3617770,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6970828646,
+  "lat": 39.4868661,
+  "lon": -0.3641816,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Altet",
+    "name:ca": "Altet",
+    "opening_hours": "Mo-Fr 08:45-21:00; Sa 09:00-14:00,16:30-20:30"
+  }
+},
+{
+  "type": "node",
+  "id": 6975847404,
+  "lat": 39.4862675,
+  "lon": -0.3657917,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7387389183,
+  "lat": 39.4822949,
+  "lon": -0.3634053,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 5744589621,
+  "lat": 39.4858694,
+  "lon": -0.3562958,
+  "tags": {
+    "addr:housenumber": "30",
+    "addr:street": "Carrer de l'Arquitecte Arnau",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmàcia Vicenta Segura",
+    "name:ca": "Farmàcia Vicenta Segura",
+    "opening_hours": "Mo-Fr 09:00-14:00,16:30-20:15; Sa 09:00-13:30; Su closed; PH closed",
+    "phone": "+34 963 60 12 22",
+    "website": "https://www.farmaciavicentasegura.es/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5960057995,
+  "lat": 39.4825519,
+  "lon": -0.3565997,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Federica roquet"
+  }
+},
+{
+  "type": "node",
+  "id": 6003299489,
+  "lat": 39.4863319,
+  "lon": -0.3590711,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6812000989,
+  "lat": 39.4848733,
+  "lon": -0.3582374,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6957007372,
+  "lat": 39.4884239,
+  "lon": -0.3603738,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6960175538,
+  "lat": 39.4832640,
+  "lon": -0.3587508,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 839488076,
+  "lat": 39.4894842,
+  "lon": -0.3609996,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "50",
+    "addr:street": "Carrer de Dolores Marqués",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "compressed_air": "yes",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-08-06"
+  }
+},
+{
+  "type": "node",
+  "id": 6329645167,
+  "lat": 39.4912944,
+  "lon": -0.3664137,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Orriols"
+  }
+},
+{
+  "type": "node",
+  "id": 839483541,
+  "lat": 39.4892853,
+  "lon": -0.3604198,
+  "tags": {
+    "addr:housenumber": "69",
+    "addr:street": "Calle de Emilio Baró",
+    "amenity": "fuel",
+    "brand": "Galp",
+    "brand:website": "https://galp.com",
+    "brand:wikidata": "Q1492739",
+    "brand:wikipedia": "es:Galp",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Galp",
+    "opening_hours": "24/7",
+    "operator": "Galp",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-08-06"
+  }
+},
+{
+  "type": "node",
+  "id": 6952501001,
+  "lat": 39.4888141,
+  "lon": -0.3575130,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 6958974639,
+  "lat": 39.4897041,
+  "lon": -0.3589752,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Pitarch"
+  }
+},
+{
+  "type": "node",
+  "id": 1967221415,
+  "lat": 39.4780550,
+  "lon": -0.3383822,
+  "tags": {
+    "emergency": "assembly_point",
+    "name": "Punt de trobada 9",
+    "name:ca": "Punt de trobada 9",
+    "name:es": "Punto de encuentro 9"
+  }
+},
+{
+  "type": "node",
+  "id": 10189181751,
+  "lat": 39.4785203,
+  "lon": -0.3400247,
+  "tags": {
+    "emergency": "assembly_point",
+    "name": "10",
+    "name:ca": "10"
+  }
+},
+{
+  "type": "node",
+  "id": 10189195360,
+  "lat": 39.4816773,
+  "lon": -0.3365268,
+  "tags": {
+    "emergency": "assembly_point",
+    "name": "6",
+    "name:ca": "6"
+  }
+},
+{
+  "type": "node",
+  "id": 5009559952,
+  "lat": 39.4752239,
+  "lon": -0.3253542,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "2",
+    "addr:postcode": "46011",
+    "addr:street": "Carrer d'Isabel de Villena",
+    "amenity": "hospital",
+    "contact:phone": "+34 96 192 54 00",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology;ophthalmology;plastic_surgery;surgery",
+    "name": "Hospital Malva-rosa",
+    "name:es": "Hospital Malvarrosa",
+    "operator": "Generalitat Valenciana",
+    "website": "http://clinicomalvarrosa.san.gva.es/ca/hospital-malvarrosa",
+    "wikidata": "Q64443013"
+  }
+},
+{
+  "type": "node",
+  "id": 10189176023,
+  "lat": 39.4822415,
+  "lon": -0.3384787,
+  "tags": {
+    "emergency": "assembly_point",
+    "name": "Punto de encuentro 5",
+    "name:es": "Punto de encuentro 5"
+  }
+},
+{
+  "type": "node",
+  "id": 10189242125,
+  "lat": 39.4826413,
+  "lon": -0.3404901,
+  "tags": {
+    "emergency": "assembly_point",
+    "name": "4",
+    "name:ca": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 7351230500,
+  "lat": 39.4960912,
+  "lon": -0.3790074,
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46019",
+    "addr:street": "Carrer del Pintor Jacomart",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Jacomart",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7437216659,
+  "lat": 39.4957952,
+  "lon": -0.3769631,
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46019",
+    "addr:street": "Carrer de l'Erudit Pagés",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7394370289,
+  "lat": 39.4967311,
+  "lon": -0.3725578,
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "4",
+    "addr:postcode": "46019",
+    "addr:street": "Carrer del Gravador Fabregat",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 540584961,
+  "lat": 39.5042249,
+  "lon": -0.3639149,
+  "tags": {
+    "amenity": "police",
+    "name": "Guardia Civil"
+  }
+},
+{
+  "type": "node",
+  "id": 2450630626,
+  "lat": 39.4994996,
+  "lon": -0.3451006,
+  "tags": {
+    "amenity": "police",
+    "name": "Central de emergencias"
+  }
+},
+{
+  "type": "way",
+  "id": 720572302,
+  "center": {
+    "lat": 39.4367096,
+    "lon": -0.4438554
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "description": "Parque de Bomberos Principal Zona 3 - 28301\nDotacion:\nBUP\nBNP\nAEA\nBFP\nUMJ\nUPC",
+    "name": "Parc de Bombers de Torrent",
+    "name:ca": "Parc de Bombers de Torrent",
+    "name:es": "Parque de Bomberos de Torrent",
+    "operator": "Consorci Provincial de Bombers de València",
+    "website": "https.//www.bombersdv.es"
+  }
+},
+{
+  "type": "way",
+  "id": 1075548224,
+  "center": {
+    "lat": 39.4009459,
+    "lon": -0.3927601
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "description": "Parque de Bomberos Auxiliar Zona 3 - 28303 Dotacion: BUP UMJ",
+    "name": "Parc de Bombers de Catarroja",
+    "name:ca": "Parc de Bombers de Catarroja",
+    "name:es": "Parque de Bomberos de Catarroja",
+    "operator": "Consorci Provincial de Bombers de València",
+    "website": "https://www.bombersdv.es"
+  }
+},
+{
+  "type": "way",
+  "id": 1454418950,
+  "center": {
+    "lat": 39.4335595,
+    "lon": -0.4102338
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Guardia Civil",
+    "operator": "Guardia Civil",
+    "operator:wikidata": "Q932821"
+  }
+},
+{
+  "type": "way",
+  "id": 142736208,
+  "center": {
+    "lat": 39.4434632,
+    "lon": -0.3761223
+  },
+  "tags": {
+    "alt_name": "Hospital Universitari i Politècnic La Fe de Valencia",
+    "alt_name:es": "Hospital Universitario y Politécnico La Fe de Valencia",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Universitari i Politècnic La Fe",
+    "name:ca": "Hospital Universitari i Politècnic La Fe",
+    "name:es": "Hospital Universitario y Politécnico La Fe",
+    "short_name": "Hospital La Fe",
+    "wikidata": "Q11926108",
+    "wikipedia": "ca:Hospital Universitari i Politècnic La Fe"
+  }
+},
+{
+  "type": "way",
+  "id": 1051780173,
+  "center": {
+    "lat": 39.4936095,
+    "lon": -0.4808697
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "fire_station",
+    "building:levels": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 119558935,
+  "center": {
+    "lat": 39.4856514,
+    "lon": -0.4526179
+  },
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-09-23",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital de Manises",
+    "name:ca": "Hospital de Manises",
+    "name:es": "Hospital de Manises",
+    "website": "https://manises.san.gva.es",
+    "wikidata": "Q21065593"
+  }
+},
+{
+  "type": "way",
+  "id": 220053912,
+  "center": {
+    "lat": 39.4807973,
+    "lon": -0.4256849
+  },
+  "tags": {
+    "alt_name": "Antic Hospital Militar",
+    "amenity": "hospital",
+    "check_date": "2026-08-02",
+    "healthcare": "hospital",
+    "healthcare:speciality": "palliative;neurology",
+    "image": "https://csmq.san.gva.es/documents/4053383/179889948/genero03.jpg/c7140acb-042c-4a13-560d-83dd8b7f0e32?version=1.0&t=1780644062697",
+    "name": "Complex Sanitari de Mislata - Quart",
+    "name:ca": "Complex Sanitari de Mislata - Quart",
+    "old_name": "Hospital Militar",
+    "operator": "Generalitat Valenciana",
+    "operator:type": "public",
+    "operator:wikidata": "Q2477285",
+    "source": "https://csmq.san.gva.es/ca/inicio-p",
+    "website": "https://csmq.san.gva.es"
+  }
+},
+{
+  "type": "way",
+  "id": 464155092,
+  "center": {
+    "lat": 39.5136511,
+    "lon": -0.4612568
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "description": "Parque de Bomberos Principal Zona 2 - 28201\nDotacion:\nBUP\nBNP\nBFP\nAEA\nUMJ\nUPC",
+    "name": "Parc de Bombers de Paterna",
+    "name:ca": "Parc de Bombers de Paterna",
+    "name:es": "Parque de Bomberos de Paterna",
+    "operator": "Consorci Provincial de Bombers de València",
+    "website": "https.//www.bombersdv.es"
+  }
+},
+{
+  "type": "way",
+  "id": 149673033,
+  "center": {
+    "lat": 39.4532478,
+    "lon": -0.3943501
+  },
+  "tags": {
+    "addr:housenumber": "90",
+    "addr:street": "Avinguda de Gaspar Aguilar",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Universitari Doctor Peset",
+    "name:ca": "Hospital Universitari Doctor Peset",
+    "name:etymology:wikidata": "Q10996436",
+    "wikidata": "Q10996436",
+    "wikipedia": "ca:Hospital Doctor Peset"
+  }
+},
+{
+  "type": "way",
+  "id": 1185676051,
+  "center": {
+    "lat": 39.4557883,
+    "lon": -0.3972600
+  },
+  "tags": {
+    "addr:housenumber": "40",
+    "addr:street": "Carrer de Campos Crespo",
+    "amenity": "fuel",
+    "brand": "Plenergy",
+    "brand:-2024": "Plenoil",
+    "brand:wikidata": "Q127497985",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Plenergy València I",
+    "name:ca": "Plenergy València I",
+    "name:es": "Plenergy Valencia I",
+    "opening_hours": "24/7",
+    "self_service": "yes",
+    "source": "https://plenergy.es/estacion/plenoil-valencia-I"
+  }
+},
+{
+  "type": "way",
+  "id": 167171796,
+  "center": {
+    "lat": 39.4536913,
+    "lon": -0.4026152
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Policia Local Districte de Patraix",
+    "name:ca": "Policia Local Districte de Patraix",
+    "name:es": "Policía Local Distrito de Patraix",
+    "operator": "Policía Local",
+    "operator:wikidata": "Q1507792"
+  }
+},
+{
+  "type": "way",
+  "id": 1416292350,
+  "center": {
+    "lat": 39.4504169,
+    "lon": -0.3947001
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Q8",
+    "brand:wikidata": "Q4119207",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Q8"
+  }
+},
+{
+  "type": "way",
+  "id": 1162912976,
+  "center": {
+    "lat": 39.4602138,
+    "lon": -0.4111631
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "6",
+    "addr:postcode": "46014",
+    "addr:street": "Carrer dels Gremis",
+    "amenity": "police",
+    "branch": "Extranjería",
+    "building": "yes",
+    "name": "Policía Nacional",
+    "note": "Expedición TIE (Tarjetas). Régimen general y familiares de extranjeros comunitarios",
+    "official_name": "Comisaría de Valencia Patraix",
+    "opening_hours": "Mo-Th 09:00-14:15,18:00-19:45; Fr 09:00-14:15",
+    "operator": "Cuerpo Nacional de Policía",
+    "operator:en": "National Police Corps",
+    "operator:es": "Cuerpo Nacional de Policía",
+    "operator:short": "CNP",
+    "operator:wikidata": "Q1143194",
+    "phone": "+34963136106"
+  }
+},
+{
+  "type": "way",
+  "id": 143261369,
+  "center": {
+    "lat": 39.4683778,
+    "lon": -0.4083670
+  },
+  "tags": {
+    "addr:street": "Avenida de las Tres Cruces",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital General Universitari",
+    "name:ca": "Hospital General Universitari",
+    "name:es": "Hospital General Universitario",
+    "name:etymology:wikidata": "Q5555028",
+    "phone": "+34 963131800",
+    "wikidata": "Q5555028",
+    "wikipedia": "es:Hospital General Universitario (Valencia)"
+  }
+},
+{
+  "type": "way",
+  "id": 1159691238,
+  "center": {
+    "lat": 39.4628442,
+    "lon": -0.4065794
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "fuel:GTL_diesel": "yes",
+    "fuel:adblue": "yes",
+    "fuel:autogas": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 360277173,
+  "center": {
+    "lat": 39.4569781,
+    "lon": -0.4012554
+  },
+  "tags": {
+    "addr:housenumber": "109",
+    "addr:street": "Avinguda de les Tres Creus",
+    "amenity": "fuel",
+    "brand": "Moeve",
+    "brand:-2024": "Cepsa",
+    "brand:wikidata": "Q608819",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Estación de Servicio Moeve Bulevar Sur",
+    "opening_hours": "Mo-Fr 07:00-15:00",
+    "phone": "+34 963582137",
+    "source": "https://www.moeve.es/es/cerca-de-ti/gasolineras/valencia/valencia-bulevar-sur"
+  }
+},
+{
+  "type": "way",
+  "id": 916293106,
+  "center": {
+    "lat": 39.4594473,
+    "lon": -0.4050800
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BP",
+    "brand:wikidata": "Q152057",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "BP"
+  }
+},
+{
+  "type": "way",
+  "id": 1467348261,
+  "center": {
+    "lat": 39.4571286,
+    "lon": -0.3947214
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46007",
+    "addr:street": "Carrer de Pius XI",
+    "amenity": "fuel",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Gasexpress",
+    "self_service": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 542621758,
+  "center": {
+    "lat": 39.4676470,
+    "lon": -0.3985886
+  },
+  "tags": {
+    "addr:housenumber": "37",
+    "addr:street": "Avinguda del Cid",
+    "amenity": "police",
+    "check_date": "2026-05-16",
+    "name": "Central de Policía Local de Valencia",
+    "operator": "Policía Local de Valencia",
+    "phone": "+34 962085092"
+  }
+},
+{
+  "type": "way",
+  "id": 1545030317,
+  "center": {
+    "lat": 39.4671143,
+    "lon": -0.4037645
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "2",
+    "addr:postcode": "46018",
+    "addr:street": "Carrer del Músic Ayllón",
+    "amenity": "fire_station",
+    "name": "Parc de Bombers Oest"
+  }
+},
+{
+  "type": "way",
+  "id": 542621974,
+  "center": {
+    "lat": 39.4677938,
+    "lon": -0.3989641
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "check_date": "2026-05-16",
+    "name": "CISE (Sala 092 PLV)"
+  }
+},
+{
+  "type": "way",
+  "id": 683617487,
+  "center": {
+    "lat": 39.4485914,
+    "lon": -0.3853454
+  },
+  "tags": {
+    "addr:street": "Carrer de Sant Vicent Màrtir 297",
+    "amenity": "fuel",
+    "brand": "BP",
+    "building": "roof",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "mapillary": "881041330058197",
+    "name": "La Cruz",
+    "opening_hours": "24/7",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29",
+    "survey:date": "2023-09-28",
+    "wikidata": "Q104860844"
+  }
+},
+{
+  "type": "way",
+  "id": 1037727888,
+  "center": {
+    "lat": 39.4462349,
+    "lon": -0.3707358
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Vithas València Túria",
+    "operator": "Vithas",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1534610808,
+  "center": {
+    "lat": 39.4452074,
+    "lon": -0.3697403
+  },
+  "tags": {
+    "addr:housenumber": "118",
+    "addr:street": "Avinguda de Ausiàs March",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "mapillary": "832024387440314",
+    "name": "Estación de Servicio Repsol",
+    "name:es": "Estación de Servicio Repsol",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "phone": "+34 963 95 95 16",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-08-06"
+  }
+},
+{
+  "type": "way",
+  "id": 1551984848,
+  "center": {
+    "lat": 39.4439356,
+    "lon": -0.3728797
+  },
+  "tags": {
+    "alt_name": "Hospital Universitari i Politècnic La Fe de Valencia",
+    "alt_name:es": "Hospital Universitario y Politécnico La Fe de Valencia",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Universitari i Politècnic La Fe",
+    "name:ca": "Hospital Universitari i Politècnic La Fe",
+    "name:es": "Hospital Universitario y Politécnico La Fe",
+    "short_name": "Hospital La Fe",
+    "wikidata": "Q11926108",
+    "wikipedia": "ca:Hospital Universitari i Politècnic La Fe"
+  }
+},
+{
+  "type": "way",
+  "id": 119438734,
+  "center": {
+    "lat": 39.4539613,
+    "lon": -0.3673603
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Parc Central de Bombers"
+  }
+},
+{
+  "type": "way",
+  "id": 560500559,
+  "center": {
+    "lat": 39.4562976,
+    "lon": -0.3687284
+  },
+  "tags": {
+    "addr:housenumber": "52",
+    "addr:street": "Carrer dels Sapadors",
+    "alt_name": "Comisaría de Policía Nacional del Distrito de Ruzafa",
+    "amenity": "police",
+    "name": "Comissaria de Policia Nacional de Russafa",
+    "name:ca": "Comissaria de Policia Nacional de Russafa",
+    "name:es": "Comisaría de Policía de Russafa",
+    "phone": "+34 963 35 11 74"
+  }
+},
+{
+  "type": "way",
+  "id": 738065640,
+  "center": {
+    "lat": 39.4526157,
+    "lon": -0.3733424
+  },
+  "tags": {
+    "addr:housenumber": "44",
+    "addr:street": "Avenida de Ausias March",
+    "amenity": "fuel",
+    "building": "roof",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_97": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Estación de Servicio Sur",
+    "opening_hours": "24/7",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 1158459888,
+  "center": {
+    "lat": 39.4502028,
+    "lon": -0.3683864
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "operator": "Policía Local",
+    "operator:wikidata": "Q1507792"
+  }
+},
+{
+  "type": "way",
+  "id": 684154448,
+  "center": {
+    "lat": 39.4606478,
+    "lon": -0.3874098
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "building:levels": "9",
+    "building:levels:underground": "1",
+    "healthcare": "hospital",
+    "name": "Hospital Vithas Valencia Consuelo",
+    "phone": "+34 963 42 33 82"
+  }
+},
+{
+  "type": "way",
+  "id": 1278933264,
+  "center": {
+    "lat": 39.4601588,
+    "lon": -0.3807795
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "indoor": "room",
+    "level": "0",
+    "room": "shop"
+  }
+},
+{
+  "type": "way",
+  "id": 297519441,
+  "center": {
+    "lat": 39.4627060,
+    "lon": -0.3885762
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Comandància de la Guàrdia Civil",
+    "name:ca": "Comandància de la Guàrdia Civil"
+  }
+},
+{
+  "type": "way",
+  "id": 1548079736,
+  "center": {
+    "lat": 39.4668072,
+    "lon": -0.3909139
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Moeve",
+    "brand:-2024": "Cepsa",
+    "brand:website": "https://www.moeve.es",
+    "brand:wikidata": "Q608819",
+    "brand:wikipedia": "es:Moeve",
+    "name": "Moeve",
+    "name:-2024": "Cepsa"
+  }
+},
+{
+  "type": "way",
+  "id": 684433599,
+  "center": {
+    "lat": 39.4588903,
+    "lon": -0.3718093
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:housenumber": "89A",
+    "addr:postcode": "46006",
+    "addr:street": "Avinguda de Peris i Valero",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "building": "roof",
+    "building:levels": "2",
+    "compressed_air": "yes",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa-Su 07:00-22:00",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 497229125,
+  "center": {
+    "lat": 39.4641175,
+    "lon": -0.3789306
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "public",
+    "building:levels": "2",
+    "name": "Policía Nacional",
+    "operator": "Cuerpo Nacional de Policía",
+    "operator:en": "National Police Corps",
+    "operator:es": "Cuerpo Nacional de Policía",
+    "operator:short": "CNP",
+    "operator:wikidata": "Q1143194"
+  }
+},
+{
+  "type": "way",
+  "id": 1279912022,
+  "center": {
+    "lat": 39.4664482,
+    "lon": -0.3776621
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "contact:phone": "+34 963 511 853",
+    "healthcare": "pharmacy",
+    "indoor": "room",
+    "level": "0",
+    "room": "shop"
+  }
+},
+{
+  "type": "way",
+  "id": 397270019,
+  "center": {
+    "lat": 39.4758274,
+    "lon": -0.4183460
+  },
+  "tags": {
+    "addr:city": "Mislata",
+    "addr:housenumber": "3. Edif B",
+    "addr:postcode": "46920",
+    "addr:street": "Carrer de l'Emparrat",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "Sermesa",
+    "phone": "+34 96 313 41 11",
+    "website": "https://sermesa.es/"
+  }
+},
+{
+  "type": "way",
+  "id": 1254391543,
+  "center": {
+    "lat": 39.4817336,
+    "lon": -0.4064381
+  },
+  "tags": {
+    "addr:street": "Avenida del General Avilés",
+    "amenity": "fuel",
+    "brand": "Galp",
+    "brand:website": "https://galp.com",
+    "brand:wikidata": "Q1492739",
+    "brand:wikipedia": "es:Galp",
+    "compressed_air": "yes",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Galp",
+    "opening_hours": "24/7",
+    "operator": "Galp"
+  }
+},
+{
+  "type": "way",
+  "id": 249825944,
+  "center": {
+    "lat": 39.4813147,
+    "lon": -0.4095978
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:postcode": "46015",
+    "addr:street": "Camino Molí del Sol",
+    "amenity": "police",
+    "building": "yes",
+    "fax": "+34963895060",
+    "name": "Policía Local - Unidad Molí del Sol",
+    "note": "La Unidad Policial Parque de Cabecera comprende todo el Cauce del Río, parte del distrito de Campanar y las Pedanías de Benimamet y Beniferri.",
+    "operator": "Policía Local",
+    "operator:wikidata": "Q1507792",
+    "phone": "+34963525478"
+  }
+},
+{
+  "type": "way",
+  "id": 142706661,
+  "center": {
+    "lat": 39.4778874,
+    "lon": -0.4014071
+  },
+  "tags": {
+    "addr:housenumber": "59",
+    "addr:street": "Carrer de la Vall de la Ballestera",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Vithas Valencia 9 de Octubre",
+    "name:ca": "Hospital Vithas València 9 d'Octubre",
+    "name:etymology:wikidata": "Q7799249",
+    "old_name": "Hospital 9 de Octubre",
+    "operator": "Vithas",
+    "operator:type": "private",
+    "phone": "+34 963179100",
+    "website": "https://vithas.es/centro/vithas-hospital-valencia-9-de-octubre/",
+    "wheelchair": "yes",
+    "wikidata": "Q64442852"
+  }
+},
+{
+  "type": "way",
+  "id": 500985302,
+  "center": {
+    "lat": 39.4781873,
+    "lon": -0.4047317
+  },
+  "tags": {
+    "amenity": "fuel",
+    "check_date": "2026-05-04",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Lion Energy",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 249831995,
+  "center": {
+    "lat": 39.4828512,
+    "lon": -0.4057960
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:postcode": "46015",
+    "addr:street": "Carrer d'Antoni Reig i Ventura (Rovellet)",
+    "amenity": "fire_station",
+    "name": "Parc de Bombers Campanar",
+    "name:ca": "Parc de Bombers Campanar",
+    "name:es": "Parque de Bomberos Campanar"
+  }
+},
+{
+  "type": "way",
+  "id": 691174885,
+  "center": {
+    "lat": 39.4879583,
+    "lon": -0.3984759
+  },
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:postcode": "46015",
+    "addr:street": "Avinguda de les Corts Valencianes",
+    "amenity": "fuel",
+    "brand": "Moeve",
+    "brand:-2024": "Cepsa",
+    "brand:website": "https://www.moeve.es",
+    "brand:wikidata": "Q608819",
+    "brand:wikipedia": "es:Moeve",
+    "check_date": "2024-09-27",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Moeve Beniferri",
+    "opening_hours": "24/7",
+    "operator:-2024": "Cepsa",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 146373477,
+  "center": {
+    "lat": 39.4907207,
+    "lon": -0.4036041
+  },
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Calle San Clemente",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Arnau de Vilanova",
+    "name:ca": "Hospital Arnau de Vilanova",
+    "name:etymology:wikidata": "Q356568",
+    "wikidata": "Q50562360"
+  }
+},
+{
+  "type": "way",
+  "id": 1416489629,
+  "center": {
+    "lat": 39.4744255,
+    "lon": -0.3839199
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "landuse": "retail",
+    "name": "Repsol"
+  }
+},
+{
+  "type": "way",
+  "id": 808560355,
+  "center": {
+    "lat": 39.4770238,
+    "lon": -0.3800792
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "fire_station",
+    "name": "Ciutat Vella",
+    "operator": "Policía Local",
+    "operator:wikidata": "Q1507792",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1279071991,
+  "center": {
+    "lat": 39.4804519,
+    "lon": -0.3910929
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "indoor": "room",
+    "level": "0",
+    "name": "Farmacia Nuevo Centro",
+    "ref": "151",
+    "room": "shop"
+  }
+},
+{
+  "type": "way",
+  "id": 1279478140,
+  "center": {
+    "lat": 39.4812880,
+    "lon": -0.3921093
+  },
+  "tags": {
+    "addr:street": "Avenida Pío XII",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-08-06"
+  }
+},
+{
+  "type": "way",
+  "id": 176224063,
+  "center": {
+    "lat": 39.4811340,
+    "lon": -0.3735991
+  },
+  "tags": {
+    "alt_name": "Policia Autonòmica Valenciana",
+    "alt_name:ca": "Policia Autonòmica Valenciana",
+    "amenity": "police",
+    "building": "office",
+    "building:levels": "3",
+    "name": "Policia de la Generalitat",
+    "name:ca": "Policia de la Generalitat"
+  }
+},
+{
+  "type": "way",
+  "id": 1266484358,
+  "center": {
+    "lat": 39.4930228,
+    "lon": -0.3867976
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Avinguda de l'Equador",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 643335465,
+  "center": {
+    "lat": 39.4932706,
+    "lon": -0.3849457
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "6",
+    "addr:postcode": "46025",
+    "addr:street": "Carrer de Castellonet de la Conquesta",
+    "amenity": "police",
+    "name": "Policia Local. Unitat de Districte 5. Trànsits",
+    "name:ca": "Policia Local. Unitat de Districte 5. Trànsits",
+    "name:es": "Policía Local. Unidad de Distrito 5. Trànsits",
+    "operator": "Policía Local",
+    "operator:wikidata": "Q1507792",
+    "phone": "+34 962 087 335"
+  }
+},
+{
+  "type": "way",
+  "id": 385627480,
+  "center": {
+    "lat": 39.4875625,
+    "lon": -0.3784982
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "7",
+    "addr:postcode": "46009",
+    "addr:street": "Plaça de Roncesvalls",
+    "amenity": "police",
+    "building": "yes",
+    "name": "Comisaría de Distrito Valencia Tránsitos",
+    "phone": "+34 963539730",
+    "source": "local knowledge",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1244976545,
+  "center": {
+    "lat": 39.4847346,
+    "lon": -0.3737904
+  },
+  "tags": {
+    "addr:housenumber": "15",
+    "addr:postcode": "46009",
+    "addr:street": "Carrer de la Miraculosa",
+    "amenity": "fuel",
+    "brand": "Galp",
+    "brand:website": "https://galp.com",
+    "brand:wikidata": "Q1492739",
+    "brand:wikipedia": "es:Galp",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Galp",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1245693677,
+  "center": {
+    "lat": 39.4926260,
+    "lon": -0.3739129
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "building": "yes",
+    "landuse": "retail",
+    "name": "Repsol"
+  }
+},
+{
+  "type": "way",
+  "id": 587812942,
+  "center": {
+    "lat": 39.4903803,
+    "lon": -0.3721070
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "Avenida Primado Reig",
+    "amenity": "fuel",
+    "brand": "Galp",
+    "brand:website": "https://galp.com",
+    "brand:wikidata": "Q1492739",
+    "brand:wikipedia": "es:Galp",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Galp",
+    "opening_hours": "24/7",
+    "operator": "Galp",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2010-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 405576171,
+  "center": {
+    "lat": 39.4524504,
+    "lon": -0.3577329
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Carrefour",
+    "brand:wikidata": "Q217599",
+    "brand:wikipedia": "fr:Carrefour (enseigne)",
+    "compressed_air": "yes",
+    "landuse": "retail",
+    "name": "Gasolinera Carrefour",
+    "name:ca": "Gasolinera Carrefour",
+    "operator": "Carrefour"
+  }
+},
+{
+  "type": "way",
+  "id": 300001473,
+  "center": {
+    "lat": 39.4624867,
+    "lon": -0.3544118
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "20",
+    "addr:postcode": "46023",
+    "addr:street": "Avinguda de les Balears",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "operator": "Repsol"
+  }
+},
+{
+  "type": "way",
+  "id": 449995692,
+  "center": {
+    "lat": 39.4628446,
+    "lon": -0.3624379
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Moeve",
+    "brand:-2024": "Cepsa",
+    "brand:website": "https://www.moeve.es",
+    "brand:wikidata": "Q608819",
+    "brand:wikipedia": "es:Moeve",
+    "building": "industrial",
+    "building:levels": "1",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Moeve",
+    "name:-2024": "Cepsa",
+    "operator:-2024": "Cepsa"
+  }
+},
+{
+  "type": "way",
+  "id": 279259547,
+  "center": {
+    "lat": 39.4686706,
+    "lon": -0.3594721
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "6",
+    "addr:postcode": "46021",
+    "addr:street": "Avinguda d'Aragó",
+    "amenity": "fuel",
+    "brand": "BP",
+    "brand:website": "https://www.bp.com",
+    "brand:wikidata": "Q152057",
+    "brand:wikipedia": "es:BP",
+    "compressed_air": "yes",
+    "landuse": "retail",
+    "name": "BP",
+    "opening_hours": "24/7",
+    "operator": "BP"
+  }
+},
+{
+  "type": "way",
+  "id": 1282494250,
+  "center": {
+    "lat": 39.4562992,
+    "lon": -0.3464204
+  },
+  "tags": {
+    "addr:postcode": "46023",
+    "addr:street": "Luis Gracía Berlanga Martí",
+    "alt_name": "Farmacia Pilar Perez Perales",
+    "amenity": "pharmacy",
+    "contact:email": "contacto@example.org",
+    "contact:facebook": "farmaciaqua",
+    "contact:twitter": "farmaciaaqua",
+    "designation": "Farmacia Aqua",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "indoor": "room",
+    "level": "0",
+    "name": "Farmacia Aqua",
+    "opening_hours": "Mo-Sa 08:00-24:00; Su 09:00-24:00",
+    "payment:account_cards": "yes",
+    "room": "shop"
+  }
+},
+{
+  "type": "way",
+  "id": 869082061,
+  "center": {
+    "lat": 39.4642626,
+    "lon": -0.3477394
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:city:ca": "València",
+    "addr:city:es": "Valencia",
+    "addr:housenumber": "150",
+    "addr:postcode": "46023",
+    "addr:street": "Avinguda del Port",
+    "addr:street:ca": "Avinguda del Port",
+    "addr:street:es": "Avenida del Puerto",
+    "amenity": "fuel",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Full & Go",
+    "operator": "Full & Go",
+    "phone": "+34 963 304 909",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 300255202,
+  "center": {
+    "lat": 39.4641272,
+    "lon": -0.3453161
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "147",
+    "addr:postcode": "46022",
+    "addr:street": "Avinguda del Port",
+    "amenity": "fuel",
+    "brand": "Full & Go",
+    "building": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "height": "6",
+    "landuse": "retail",
+    "name": "Full & Go",
+    "opening_hours": "24/7",
+    "operator": "E.S. Maritimo S.L."
+  }
+},
+{
+  "type": "way",
+  "id": 805114543,
+  "center": {
+    "lat": 39.4534831,
+    "lon": -0.3367799
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "11",
+    "addr:postcode": "46024",
+    "addr:street": "Carrer de Suïssa",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "trauma;physiatry;rheumatology",
+    "name": "Hospital IMSKE",
+    "operator": "Ribera Salud",
+    "operator:type": "private",
+    "phone": "+34 963 69 00 00",
+    "rooms": "18",
+    "website": "https://www.imske.com"
+  }
+},
+{
+  "type": "way",
+  "id": 705534405,
+  "center": {
+    "lat": 39.4532534,
+    "lon": -0.3298106
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Policía portuaria de la Autoridad Portuaria de Valencia",
+    "phone": "+34 963939505"
+  }
+},
+{
+  "type": "way",
+  "id": 715878100,
+  "center": {
+    "lat": 39.4553098,
+    "lon": -0.3315572
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Casa Cuartel de la Guardia Civil"
+  }
+},
+{
+  "type": "way",
+  "id": 205935284,
+  "center": {
+    "lat": 39.4607305,
+    "lon": -0.3364444
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Instituto Social de la Marina - Casa del Mar"
+  }
+},
+{
+  "type": "way",
+  "id": 367454160,
+  "center": {
+    "lat": 39.4633001,
+    "lon": -0.3286774
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "industrial",
+    "building:levels": "3",
+    "name": "Policia Local Valencia"
+  }
+},
+{
+  "type": "way",
+  "id": 36961326,
+  "center": {
+    "lat": 39.4817687,
+    "lon": -0.3538997
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Parc de Bombers Zona Nord \"Vicente Sivera\"",
+    "name:ca": "Parc de Bombers Zona Nord \"Vicente Sivera\"",
+    "name:es": "Parque de Bomberos Zona Norte \"Vicente Sivera\"",
+    "operator": "Ajuntament de València"
+  }
+},
+{
+  "type": "way",
+  "id": 105443286,
+  "center": {
+    "lat": 39.4780196,
+    "lon": -0.3641796
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Quirón Salud Valencia",
+    "phone": "+34 900301013;+34 963690600",
+    "website": "https://www.quironsalud.es/valencia",
+    "wikidata": "Q87688092"
+  }
+},
+{
+  "type": "way",
+  "id": 185044740,
+  "center": {
+    "lat": 39.4697908,
+    "lon": -0.3505723
+  },
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-10-20",
+    "healthcare": "hospital",
+    "name": "Hospital Casa de la Salud",
+    "name:ca": "Hospital Casa de la Salud",
+    "wikidata": "Q30280018"
+  }
+},
+{
+  "type": "way",
+  "id": 1241674466,
+  "center": {
+    "lat": 39.4832842,
+    "lon": -0.3626151
+  },
+  "tags": {
+    "addr:housenumber": "76",
+    "addr:street": "Avinguda del Primat Reig",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "compressed_air": "yes",
+    "fuel:diesel": "yes",
+    "fuel:electric": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "source": "Ministerio de Industria, Turismo y Comercio",
+    "source:date": "2008-08-11"
+  }
+},
+{
+  "type": "way",
+  "id": 218916649,
+  "center": {
+    "lat": 39.4931298,
+    "lon": -0.3587596
+  },
+  "tags": {
+    "addr:housenumber": "91",
+    "addr:street": "Calle Emilio Baró",
+    "amenity": "police",
+    "name": "Policía Local"
+  }
+},
+{
+  "type": "way",
+  "id": 149167734,
+  "center": {
+    "lat": 39.4771428,
+    "lon": -0.3308170
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Carrer del Riu Tajo",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry",
+    "name": "Hospital Vithas Nisa Valencia al Mar",
+    "operator": "Hospitales Nisa",
+    "phone": "+34 963 35 25 00",
+    "website": "https://www.hospitales.nisa.es/hospital-nisa-valencia-al-mar_2_H.aspx"
+  }
+},
+{
+  "type": "way",
+  "id": 697471409,
+  "center": {
+    "lat": 39.4733534,
+    "lon": -0.3259804
+  },
+  "tags": {
+    "amenity": "police",
+    "emergency_telephone_code": "062",
+    "name": "Casa Cuartel de la Guardia Civil",
+    "operator": "Guardia Civil",
+    "operator:wikidata": "Q932821",
+    "operator:wikipedia": "es:Guardia Civil"
+  }
+},
+{
+  "type": "way",
+  "id": 1212903109,
+  "center": {
+    "lat": 39.4718312,
+    "lon": -0.3241194
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "emergency:phone": "092",
+    "name": "Policia Local de València",
+    "operator": "Ajuntament de València"
+  }
+},
+{
+  "type": "way",
+  "id": 561320619,
+  "center": {
+    "lat": 39.5020612,
+    "lon": -0.4083810
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Avenida de la Ilustración",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital IMED-Valencia",
+    "name:ca": "Hospital IMED-València",
+    "operator": "IMED",
+    "phone": "+34 963 00 30 03",
+    "website": "http://www.imedvalencia.com/",
+    "wikidata": "Q87762641"
+  }
+},
+{
+  "type": "way",
+  "id": 1075546893,
+  "center": {
+    "lat": 39.5059709,
+    "lon": -0.4095960
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "description": "Parque de Bomberos Auxiliar Zona 2 - 28202\nDotacion:\nBUP\nUMJ",
+    "name": "Parc de Bombers de Burjassot",
+    "name:ca": "Parc de Bombers de Burjassot",
+    "name:es": "Parque de Bomberos de Burjassot",
+    "operator": "Consorci Provincial de Bombers de València",
+    "operator:ca": "Consorci Provincial de Bombers de València",
+    "operator:es": "Consorcio Provincial de Bomberos de Valencia",
+    "operator:wikidata": "Q124644839",
+    "website": "https.//www.bombersdv.es"
+  }
+},
+{
+  "type": "way",
+  "id": 312141799,
+  "center": {
+    "lat": 39.4957173,
+    "lon": -0.3837677
+  },
+  "tags": {
+    "addr:street": "Avinguda de Joan XXIII",
+    "amenity": "fuel",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "brand:wikipedia": "es:Repsol",
+    "fuel:GTL_diesel": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "landuse": "retail",
+    "name": "Repsol",
+    "name:ca": "Repsol",
+    "opening_hours": "24/7",
+    "operator": "Repsol"
+  }
+},
+{
+  "type": "way",
+  "id": 715191774,
+  "center": {
+    "lat": 39.5057965,
+    "lon": -0.3649149
+  },
+  "tags": {
+    "addr:city": "Tavernes Blanques",
+    "addr:housenumber": "4",
+    "addr:postcode": "46016",
+    "addr:street": "Carrer del Nou D'Octubre",
+    "amenity": "police",
+    "building": "yes",
+    "name": "Policía Local",
+    "opening_hours": "24/7",
+    "operator": "Ajuntament de Tavernes Blanques",
+    "phone": "+34 676976666"
+  }
+},
+{
+  "type": "way",
+  "id": 551163540,
+  "center": {
+    "lat": 39.5118533,
+    "lon": -0.3556718
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 10371061,
+  "center": {
+    "lat": 39.4532475,
+    "lon": -0.3947280
+  },
+  "tags": {
+    "addr:street": "Carrer de Sant Llàtzer",
+    "amenity": "hospital",
+    "building": "hospital",
+    "building:levels": "10",
+    "healthcare": "hospital",
+    "name": "Hospital Pare Jofré",
+    "name:ca": "Hospital Pare Jofré",
+    "name:etymology:wikidata": "Q87762637",
+    "operator": "Generalitat Valenciana",
+    "operator:type": "public",
+    "operator:wikidata": "Q2477285",
+    "type": "multipolygon",
+    "wikidata": "Q87762637"
+  }
+},
+{
+  "type": "relation",
+  "id": 15927339,
+  "center": {
+    "lat": 39.4819464,
+    "lon": -0.3905247
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Instituto Valenciano de Oncología",
+    "name:ca": "Institut Valencià d'Oncologia",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q5561364"
+  }
+},
+{
+  "type": "relation",
+  "id": 9579076,
+  "center": {
+    "lat": 39.4788620,
+    "lon": -0.3611721
+  },
+  "tags": {
+    "addr:city": "València",
+    "addr:housenumber": "17",
+    "addr:street": "Avinguda de Blasco Ibáñez",
+    "amenity": "hospital",
+    "building": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;emergency;gynaecology;psychiatry;paediatrics;surgery",
+    "layer": "1",
+    "name": "Hospital Clínic Universitari",
+    "name:ca": "Hospital Clínic Universitari",
+    "name:es": "Hospital Clínico Universitario",
+    "name:etymology:wikidata": "Q9004870",
+    "operator": "Generalitat Valenciana",
+    "operator:type": "public",
+    "operator:wikidata": "Q2477285",
+    "type": "multipolygon",
+    "wikidata": "Q9004870",
+    "wikipedia": "ca:Hospital Clínic Universitari (València)"
+  }
+},
+{
+  "type": "relation",
+  "id": 10277003,
+  "center": {
+    "lat": 39.4821903,
+    "lon": -0.3595173
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "building:levels": "6",
+    "building:levels:underground": "1",
+    "name": "Guàrdia Civil",
+    "name:ca": "Guàrdia Civil",
+    "operator": "Guardia Civil",
+    "operator:wikidata": "Q932821",
+    "operator:wikipedia": "es:Guardia Civil",
+    "source": "PNOA",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

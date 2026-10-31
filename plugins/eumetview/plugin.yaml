@@ -1,0 +1,39 @@
+id: eumetview
+name: EUMETSAT EUMETView (Meteosat)
+version: 0.2.0
+category: imagery
+description: >
+  Meteosat de tercera generación (MTG) y MSG cada 10–15 min para Europa y África: GeoColour,
+  infrarrojo, convección, polvo, niebla, rayos MTG-LI cada 5 min y potencia de incendios (FRP).
+  Capas verificadas en GetCapabilities el 19 y el 20-10-2026.
+requires: { network: internet }
+permissions: { allowed_hosts: [view.eumetsat.int] }
+offline: cached
+attribution: "© EUMETSAT"
+
+tile_layers:
+  - { id: eumetview.geocolour, title: "Nubes ahora (MTG GeoColour)", group: clouds, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "mtg_fd:rgb_geocolour",
+      time: datetime, time_step_s: 600, time_lag_s: 1200, ttl_s: 31536000, attribution: "© EUMETSAT (MTG)",
+      opacity: 0.85 }
+  - { id: eumetview.ir108, title: "Infrarrojo 10.8 µm (MSG, también de noche)", group: clouds, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "msg_fes:ir108",
+      time: datetime, time_step_s: 900, time_lag_s: 1800, ttl_s: 31536000, attribution: "© EUMETSAT (MSG)", opacity: 0.8 }
+  - { id: eumetview.convection, title: "Convección / tormentas (MSG RGB)", group: clouds, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "msg_fes:rgb_convection",
+      time: datetime, time_step_s: 900, time_lag_s: 1800, ttl_s: 31536000, attribution: "© EUMETSAT (MSG)", opacity: 0.8 }
+  - { id: eumetview.dust, title: "Polvo / calima (MTG RGB)", group: clouds, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "mtg_fd:rgb_dust",
+      time: datetime, time_step_s: 600, time_lag_s: 1200, ttl_s: 31536000, attribution: "© EUMETSAT (MTG)", opacity: 0.8 }
+  # Verificadas el 2026-10-20 (GetCapabilities y GetMap): MTG-LI cada 5 min (~13 min de retraso), FRP ~50 min
+  - { id: eumetview.lightning, title: "Rayos ahora (MTG-LI, área de destellos acumulada)", group: precip, kind: wms, tile_size: 512,
+      max_zoom: 9, url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "mtg_fd:li_afa",
+      time: datetime, time_step_s: 300, time_lag_s: 900, ttl_s: 31536000, attribution: "© EUMETSAT (MTG Lightning Imager)",
+      opacity: 0.9 }
+  - { id: eumetview.fog, title: "Niebla y nubes bajas (MTG RGB)", group: clouds, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "mtg_fd:rgb_fog",
+      time: datetime, time_step_s: 600, time_lag_s: 1200, ttl_s: 31536000, attribution: "© EUMETSAT (MTG)", opacity: 0.8 }
+  - { id: eumetview.fire_power, title: "Potencia radiativa de incendios (MTG FRP)", group: air, kind: wms, tile_size: 512, max_zoom: 9,
+      url: "https://view.eumetsat.int/geoserver/wms", wms_layers: "mtg_fd:frp",
+      time: datetime, time_step_s: 600, time_lag_s: 3600, ttl_s: 31536000, attribution: "© EUMETSAT (MTG FRP)",
+      opacity: 0.9 }

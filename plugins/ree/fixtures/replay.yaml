@@ -1,0 +1,9 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Capturas reales del 20-10-2026. error_no_disponible.json es la respuesta 400 real que REE da a veces.
+routes:
+  - { host: apidatos.ree.es, path: /es/datos/mercados/precios-mercados-tiempo-real, fixture: precios_2026-10-20.json,
+      shift: true }
+  - { host: apidatos.ree.es, path: /es/datos/demanda/demanda-tiempo-real, fixture: demanda_tiempo_real_2026-10-20.json,
+      shift: true }
+  - { host: apidatos.ree.es, path: /es/datos/balance/balance-electrico, fixture: balance_2026-10-19_20.json }

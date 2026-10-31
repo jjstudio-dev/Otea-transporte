@@ -1,0 +1,13 @@
+id: rainviewer
+name: RainViewer (radar mundial)
+version: 0.1.0
+category: imagery
+core_api: ">=1.9,<2.0"
+description: >
+  Mosaico mundial de radares de precipitación cada 10 min, con las últimas 2 h animables. La lista de
+  fotogramas (cada uno con su ruta con hash) se lee de weather-maps.json cada 5 min. Uso personal permitido,
+  zoom máximo 7 y solo el esquema de color Universal Blue. Verificado el 20 y el 21-10-2026.
+requires: { network: internet }
+permissions: { allowed_hosts: [api.rainviewer.com, tilecache.rainviewer.com] }
+offline: cached
+attribution: "RainViewer"

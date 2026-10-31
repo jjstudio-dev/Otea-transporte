@@ -1,0 +1,43 @@
+/* Cielo AR: cámara a pantalla completa con marcas encima */
+:root { color-scheme: dark; --fg: #f1f4f8; --bg: rgba(12, 16, 22, .72); --accent: #4cc2ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1a2a; color: var(--fg); font: 14px/1.4 system-ui, sans-serif; touch-action: none; }
+#cam { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; background: linear-gradient(#10243b, #3b6a8c 60%, #7a8a64); }
+#hud { position: fixed; inset: 0; overflow: hidden; }
+#hud[hidden], #start[hidden], #wind[hidden] { display: none; }
+#horizon { position: absolute; left: 0; right: 0; height: 0; border-top: 1px dashed rgba(255, 255, 255, .55); }
+#marks { position: absolute; inset: 0; pointer-events: none; }
+.mk { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px;
+  font-size: 12px; text-shadow: 0 1px 3px #000, 0 0 2px #000; white-space: nowrap; }
+.mk i { display: block; width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; }
+.mk.sun i { background: #ffd23f; box-shadow: 0 0 18px 6px rgba(255, 210, 63, .7); }
+.mk.moon i { background: #e8edf3; box-shadow: 0 0 12px 3px rgba(232, 237, 243, .6); }
+.mk.sat i { width: 14px; height: 14px; border-radius: 2px; transform: rotate(45deg); background: #7ee787; border-color: #0b1a2a; }
+.mk.sat.dark i { background: #6b7684; }
+.mk.card { font-weight: 700; font-size: 16px; }
+.mk.card i { display: none; }
+.mk.off { opacity: .85; }
+.mk.below { opacity: .45; }
+.mk.off i { width: 16px; height: 16px; }
+#heading { position: absolute; top: max(10px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); padding: 4px 12px; border-radius: 14px;
+  background: var(--bg); font-weight: 600; white-space: nowrap; }
+#wind { position: absolute; top: calc(max(10px, env(safe-area-inset-top)) + 36px); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 6px; padding: 4px 10px;
+  border-radius: 14px; background: var(--bg); font-size: 12px; }
+#windArrow { display: inline-block; font-size: 20px; line-height: 1; color: var(--accent); transition: transform .2s; }
+#panel { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px max(10px, env(safe-area-inset-bottom)); background: var(--bg);
+  backdrop-filter: blur(6px); }
+#panel p { margin: 0 0 4px; }
+#where { font-size: 12px; color: #c4ccd6; }
+#objects { margin: 4px 0 6px; padding: 0; list-style: none; display: grid; gap: 2px; }
+.fov { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.fov input { flex: 1; touch-action: auto; }
+#status { font-size: 12px; color: #ffd479; min-height: 1.4em; }
+#start { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 24px; max-width: 520px; margin: 0 auto;
+  background: rgba(11, 26, 42, .88); text-align: left; touch-action: auto; }
+#start h1 { margin: 0; font-size: 26px; }
+#start p { margin: 0; }
+.muted { color: #aab5c2; font-size: 13px; }
+#go { padding: 12px 16px; border: 0; border-radius: 12px; background: var(--accent); color: #06121f; font-weight: 700; font-size: 16px; }
+#go:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#start a { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { #windArrow { transition: none; } }

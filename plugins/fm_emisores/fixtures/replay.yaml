@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Páginas del Ministerio reducidas al enlace de Valencia (la real enlaza 19 + 18 ficheros) y el .xls real de Valencia.
+routes:
+  - { host: digital.gob.es, path: /telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-radiodifusion-fm/fm-local, fixture: ministerio_fm_local_enlaces_2026-10-29.html }
+  - { host: digital.gob.es, path: /telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-radiodifusion-fm/fm-municipal, fixture: ministerio_fm_municipal_enlaces_2026-10-29.html }
+  - { host: digital.gob.es, path: /content/dam/portal-mtdfp/avance-digital/telecomunicacion-e-infraestructuras-digitales/areas_interes/espectro-radioelectrico/radiodifusion-fm/fmlocal/emisorasfm-local-valencianas.xls, fixture: ministerio_fm_local_valencianas_2026-10-29.xls, content_type: application/vnd.ms-excel }

@@ -1,0 +1,18 @@
+id: embalses
+name: Embalses de España (boletín hidrológico)
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Reserva de agua de todos los embalses de España (unos 370, de las 16 cuencas), semana a semana desde 1988:
+  total nacional, cada cuenca y cada embalse, frente a la semana anterior, al año pasado y a la media de 10 años.
+  Boletín hidrológico del MITECO (BD-Embalses), cada martes. Necesita access-parser para leer la base Access.
+requires: { network: internet, python_extras: [access-parser] }
+permissions: { allowed_hosts: [www.miteco.gob.es] }
+provides: { routes: true, route_scope: read:weather, widgets: [reserva] }
+offline: cached
+attribution: "Boletín hidrológico · MITECO"
+coverage: { scope: countries, countries: [ES], label: "Toda España (16 cuencas)" }
+freshness:
+  boletin: { fresh: 691200, stale: 1296000 }
+web: { entry: web/index.js }

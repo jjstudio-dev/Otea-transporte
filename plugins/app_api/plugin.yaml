@@ -1,0 +1,19 @@
+id: app-api
+name: API para tus apps
+version: 1.1.0
+core_api: ">=1.8,<2.0"
+category: service
+description: >
+  Sirve a tus apps personales (móvil, escritorio, scripts) los datos y el historial que recoge Otea:
+  catálogo, resumen compacto para móvil, historial multivariable por bloques, sincronización incremental por
+  cursor, exportación (CSV/JSON/GeoJSON) y push en vivo por WebSocket. Solo lee el almacén.
+provides:
+  routes: true
+  route_scope: read:weather
+  connectors: []
+requires: { network: none }
+permissions:
+  allowed_hosts: []
+  store: read
+offline: full
+attribution: null

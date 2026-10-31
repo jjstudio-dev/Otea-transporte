@@ -1,0 +1,85 @@
+# Edición Pages «Transporte» de Otea (docs/ops/pages.md): cada 30 min ingesta las 54 ciudades, exporta la web estática y
+# la publica en GitHub Pages. La base vive en la caché de Actions; si se pierde, se reconstruye desde la rama
+# data (datos abiertos). Las keys solo llegan como secretos de GitHub (DT_SECRET_*), nunca al sitio.
+name: Pages
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: otea-pages
+  cancel-in-progress: false
+
+env:
+  DT_DATA_DIR: ${{ github.workspace }}/.otea/data
+  DT_HOME: ${{ github.workspace }}/.otea/home
+  DT_SECRETS_DIR: ${{ github.workspace }}/.otea/secrets
+  DT_RETENTION_FILE: ${{ github.workspace }}/infrastructure/pages/retention.yaml
+  DT_CONTACT: https://github.com/${{ github.repository }}
+  DT_CONNECTIVITY_PROBES: "[]"
+  OTEA_PRIVACY: ${{ secrets.OTEA_PRIVACY }}      # lugares personales a vigilar (no se versionan)
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+
+      - name: Base (caché de la última ejecución)
+        id: db
+        uses: actions/cache/restore@v4
+        with:
+          path: .otea/data
+          key: otea-db-${{ github.run_id }}
+          restore-keys: otea-db-
+      - name: Sin caché, se reconstruye desde los datos abiertos
+        if: steps.db.outputs.cache-matched-key == ''
+        uses: actions/checkout@v4
+        with: { ref: data, path: .otea/datos }
+        continue-on-error: true            # la primera vez aún no hay rama data
+      - if: steps.db.outputs.cache-matched-key == '' && hashFiles('.otea/datos/datapackage.json') != ''
+        run: python tools/open_data.py import --src .otea/datos --db "$DT_DATA_DIR/dash.sqlite3"
+
+      - name: Ciudades y ajustes
+        run: python tools/pages_run.py setup
+      - name: Ingesta
+        env:
+          DT_SECRET_AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}
+        run: python tools/pages_run.py ingest --timeout 900
+      - name: Guardar la base
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .otea/data
+          key: otea-db-${{ github.run_id }}
+
+      - name: Exportar el sitio
+        run: python tools/export_static.py --out _site
+      - name: Privacidad y keys
+        env:
+          DT_SECRET_AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}
+        run: python tools/privacy_check.py _site
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

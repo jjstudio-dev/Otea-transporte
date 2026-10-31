@@ -1,0 +1,14 @@
+id: extremos
+name: Calor y frío anómalos
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Compara la previsión de los próximos 7 días de cada ubicación con su propia climatología 1991-2020 (percentiles
+  de ERA5 por fecha): calor y frío anómalos, episodios de 3 días o más (como una ola de calor o de frío local),
+  noches tropicales y tórridas y heladas poco habituales. Cálculo local con los datos del addon open-meteo, sin red.
+requires: { network: none }
+provides: { routes: true, route_scope: read:weather, widgets: [proximos] }
+offline: full
+attribution: "Cálculo de Otea con ERA5 (Copernicus) y previsión de Open-Meteo"
+web: { entry: web/index.js }

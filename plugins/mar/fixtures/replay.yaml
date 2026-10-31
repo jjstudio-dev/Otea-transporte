@@ -1,0 +1,11 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Capturas reales del 21-10-2026 (past_days=1, forecast_days=3): Cádiz (costa) y Madrid (interior, todo nulo).
+# Rejilla de mar abierto (captura real del 29-10-2026, 3 puntos): la petición multipunto pide `current`.
+routes:
+  - { host: marine-api.open-meteo.com, path: /v1/marine,
+      query: { current: "wave_height,wave_direction,wave_period,ocean_current_velocity,ocean_current_direction" },
+      fixture: marine_rejilla_2026-10-29.json }
+  - { host: marine-api.open-meteo.com, path: /v1/marine, query: { latitude: "40.4168" },
+      fixture: marine_madrid_interior_2026-10-21.json, shift: true }
+  - { host: marine-api.open-meteo.com, path: /v1/marine, fixture: marine_cadiz_2026-10-21.json, shift: true }

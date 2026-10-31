@@ -1,0 +1,35 @@
+id: modelos
+name: Predicción en malla (ICON-EU, ECMWF IFS y AIFS)
+version: 0.4.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Predicción numérica en malla para pintarla en el mapa: temperatura, lluvia, nubosidad, presión, viento y rachas a 10 m,
+  y (solo ICON-EU) CAPE, isocero y cota de nieve, de +0 a +120 h. ICON-EU del DWD (~7 km, Península y Baleares),
+  ECMWF IFS (~25 km, toda España con Canarias) y ECMWF AIFS (modelo de IA, ~25 km, cada 6 h y sin rachas).
+  Cada pasada nueva se recorta a España y se guarda en local; solo se descargan los campos y pasos necesarios.
+  Necesita eccodes para leer GRIB2.
+requires: { network: internet, python_extras: [eccodes, numpy] }
+permissions: { allowed_hosts: [opendata.dwd.de, data.ecmwf.int] }
+provides: { routes: true, route_scope: read:weather }
+offline: cached
+license_policies: [CC-BY-4.0]
+attribution: "ICON-EU · Deutscher Wetterdienst (DWD) · ECMWF IFS Open Data, CC BY 4.0"
+coverage: { scope: countries, countries: [ES], label: "España (ICON-EU sin Canarias; ECMWF con Canarias)" }
+# Parte web: capa «Predicción en malla» del mapa, con su propia barra de tiempo y leyenda
+web: { entry: web/index.js }
+freshness:
+  icon-eu: { fresh: 25200, stale: 86400 }
+  ecmwf-ifs: { fresh: 54000, stale: 129600 }
+  ecmwf-aifs: { fresh: 54000, stale: 129600 }
+settings:
+  icon_eu: { type: bool, label: "ICON-EU (DWD, ~7 km)", default: true,
+             help: "Unos 6 MB por paso: con los valores por defecto, ~240 MB por pasada" }
+  ecmwf: { type: bool, label: "ECMWF IFS (~25 km, con Canarias)", default: true }
+  aifs: { type: bool, label: "ECMWF AIFS (IA, ~25 km, cada 6 h)", default: true,
+          help: "Sin rachas ni CAPE; pasos cada 6 h" }
+  ciclos: { type: string, label: "Pasadas (horas UTC)", default: "0,12",
+            help: "ICON-EU admite 0,6,12,18; ECMWF, 0,12" }
+  horas: { type: integer, label: "Horizonte", unit: h, default: 120, min: 24, max: 120 }
+  cada_h: { type: enum, label: "Intervalo entre pasos", default: "3",
+            options: { "1": "Cada hora (ICON-EU hasta +78 h)", "3": "Cada 3 horas" } }

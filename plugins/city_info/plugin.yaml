@@ -1,0 +1,20 @@
+id: city-info
+name: Ficha de ciudad (OSM, Wikidata y Wikipedia)
+version: 0.1.0
+category: city
+core_api: ">=1.8,<2.0"
+description: >
+  Para cada ubicación: municipio, provincia y región, población con fecha, altitud, superficie, resumen y foto
+  (Wikidata, Wikipedia y Wikimedia Commons), y los servicios cercanos útiles en una emergencia (hospitales,
+  bomberos, policía, farmacias, gasolineras, desfibriladores y puntos de reunión) desde OpenStreetMap. Se
+  prepara al crear la ubicación y se renueva cada 30 días.
+requires: { network: internet }
+permissions:
+  allowed_hosts: [nominatim.openstreetmap.org, query.wikidata.org, es.wikipedia.org, overpass-api.de,
+                  commons.wikimedia.org, thumb.wikimedia.org, upload.wikimedia.org]
+provides: { routes: true, route_scope: read:weather }
+offline: cached
+attribution: "© colaboradores de OpenStreetMap · Wikidata · Wikipedia · Wikimedia Commons"
+freshness:
+  sheet: { fresh: 2592000, stale: 5184000 }
+web: { entry: web/index.js }

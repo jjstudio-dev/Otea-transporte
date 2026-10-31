@@ -1,0 +1,19 @@
+id: astro
+name: Astronomía local (Sol, Luna y pasos de satélites)
+version: 0.1.0
+core_api: ">=1.7,<2.0"
+category: space
+description: >
+  Orto, ocaso, mediodía solar y crepúsculos civil, náutico y astronómico; salida, puesta, fase e iluminación
+  de la Luna; próximas fases; y pasos de satélites (ISS por defecto) con aviso de si se ven a simple vista.
+  Calculado en local con skyfield: solo descarga una vez la efeméride JPL DE421.
+provides:
+  connectors: [ephemeris]
+  routes: true
+  route_scope: read:weather
+  widgets: [sky]
+requires: { network: internet, python_extras: [skyfield] }   # la efeméride DE421 se descarga una vez
+permissions: { allowed_hosts: [ssd.jpl.nasa.gov], store: read }
+offline: full
+attribution: "Cálculo local con skyfield · efeméride NASA/JPL DE421"
+web: { entry: web/index.js }

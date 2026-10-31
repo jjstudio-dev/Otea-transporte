@@ -1,0 +1,252 @@
+{
+ "$id": "https://dash-tiempo.local/schemas/alert.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Aviso oficial o local (CAP 1.2 normalizado): mismo modelo que los de Meteoalarm o AEMET.",
+ "properties": {
+  "areas": {
+   "default": [],
+   "items": {
+    "additionalProperties": true,
+    "type": "object"
+   },
+   "title": "Areas",
+   "type": "array"
+  },
+  "certainty": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Certainty"
+  },
+  "description": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Description"
+  },
+  "event": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Event",
+   "type": "string"
+  },
+  "expires": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "Expires",
+   "type": "string"
+  },
+  "external_id": {
+   "maxLength": 300,
+   "minLength": 1,
+   "title": "External Id",
+   "type": "string"
+  },
+  "geometry": {
+   "anyOf": [
+    {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Geometry"
+  },
+  "hazard": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Hazard"
+  },
+  "headline": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Headline"
+  },
+  "instruction": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Instruction"
+  },
+  "language": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Language"
+  },
+  "level": {
+   "anyOf": [
+    {
+     "enum": [
+      "green",
+      "yellow",
+      "orange",
+      "red"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Level"
+  },
+  "msg_type": {
+   "default": "alert",
+   "enum": [
+    "alert",
+    "update",
+    "cancel"
+   ],
+   "title": "Msg Type",
+   "type": "string"
+  },
+  "onset": {
+   "anyOf": [
+    {
+     "examples": [
+      "2026-10-20T12:00:00Z"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Onset"
+  },
+  "properties": {
+   "additionalProperties": true,
+   "default": {},
+   "title": "Properties",
+   "type": "object"
+  },
+  "sender": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Sender"
+  },
+  "sent": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "Sent",
+   "type": "string"
+  },
+  "severity": {
+   "default": "unknown",
+   "enum": [
+    "unknown",
+    "minor",
+    "moderate",
+    "severe",
+    "extreme"
+   ],
+   "title": "Severity",
+   "type": "string"
+  },
+  "source": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Source",
+   "type": "string"
+  },
+  "status": {
+   "default": "actual",
+   "enum": [
+    "actual",
+    "superseded",
+    "cancelled",
+    "exercise",
+    "test"
+   ],
+   "title": "Status",
+   "type": "string"
+  },
+  "urgency": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Urgency"
+  },
+  "web": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Web"
+  }
+ },
+ "required": [
+  "source",
+  "external_id",
+  "event",
+  "sent",
+  "expires"
+ ],
+ "title": "AlertIn",
+ "type": "object"
+}

@@ -1,0 +1,15 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Los feeds son recortes de los reales del 28-10-2026; los zip, recortes de los GTFS estáticos de Renfe.
+routes:
+  - { host: gtfsrt.renfe.com, path: /alerts.json, fixture: alerts.json }
+  - { host: gtfsrt.renfe.com, path: /vehicle_positions_LD.json, fixture: vehicle_positions_LD.json }
+  - { host: gtfsrt.renfe.com, path: /trip_updates_LD.json, fixture: trip_updates_LD.json }
+  - { host: gtfsrt.renfe.com, path: /vehicle_positions.json, fixture: vehicle_positions.json }
+  - { host: gtfsrt.renfe.com, path: /trip_updates.json, fixture: trip_updates.json }
+  - { host: ssl.renfe.com, path: /ftransit/, fixture: static_cercanias.zip, content_type: application/zip }
+  - { host: ssl.renfe.com, path: /gtransit/, fixture: static_ld.zip, content_type: application/zip }
+  - { host: dadesobertes.fgc.cat, path: /api/explore/v2.1/catalog/datasets/vehicle-positions-gtfs_realtime/records, fixture: fgc_vp_records.json }
+  - { host: dadesobertes.fgc.cat, path: /api/explore/v2.1/catalog/datasets/trip-updates-gtfs_realtime/records, fixture: fgc_tu_records.json }
+  - { host: dadesobertes.fgc.cat, path: /api/explore/v2.1/catalog/datasets/vehicle-positions-gtfs_realtime/files/, fixture: fgc_vehicle_positions_2026-10-29.pb, content_type: application/octet-stream }
+  - { host: dadesobertes.fgc.cat, path: /api/explore/v2.1/catalog/datasets/trip-updates-gtfs_realtime/files/, fixture: fgc_trip_updates_2026-10-29.pb, content_type: application/octet-stream }

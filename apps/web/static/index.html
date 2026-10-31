@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otea — Tu observatorio del entorno</title>
+  <script src="js/ui-choice.js" data-ui-redirect></script>
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/theme.js"></script>
+  <script src="vendor/echarts-5.5.1/echarts.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1><svg class="i lg" aria-hidden="true"><use href="icons/sprite.svg#tiempo"/></svg>Otea</h1>
+  <nav class="tabs" id="tabs" aria-label="Secciones">
+    <a href="#panel"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#panel"/></svg><span>Panel</span></a>
+    <a href="#lugar"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#lugar"/></svg><span>Lugar</span></a>
+    <a href="#riesgos"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#riesgos"/></svg><span>Riesgos</span></a>
+    <a href="#tema" id="topicsLink" aria-haspopup="menu"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#temas"/></svg><span>Temas</span></a>
+    <a href="#clima"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#clima"/></svg><span>Clima</span></a>
+    <a href="mapa.html"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#mapa"/></svg><span>Mapa</span></a>
+    <a href="#ajustes"><svg class="i" aria-hidden="true"><use href="icons/sprite.svg#ajustes"/></svg><span>Ajustes</span></a>
+    <a href="login.html?logout=1" id="logoutLink" hidden><span>Salir</span></a>
+  </nav>
+  <div class="spacer"></div>
+  <div class="row" style="position:relative">
+    <select id="locSelect" title="Ubicación" aria-label="Ubicación"></select>
+    <input id="search" placeholder="Buscar y añadir lugar…" autocomplete="off" size="22" aria-label="Buscar y añadir lugar">
+    <div id="searchResults" class="search-results" hidden></div>
+  </div>
+  <a class="ui-switch" href="v2/" data-ui-switch="v2" title="Cambiar al panel nuevo (V2)">Panel nuevo</a>
+  <a class="icon-btn emergency-btn" href="emergencia.html" title="Modo emergencia (funciona sin conexión)" aria-label="Modo emergencia">
+    <svg class="i" aria-hidden="true"><use href="icons/sprite.svg#riesgos"/></svg></a>
+  <button type="button" class="icon-btn" id="themeBtn" title="Tema: automático" aria-label="Cambiar tema">
+    <svg class="i" aria-hidden="true"><use href="icons/sprite.svg#auto"/></svg></button>
+</header>
+<main id="view" tabindex="-1"></main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

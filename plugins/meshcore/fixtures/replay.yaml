@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Muestra real del listado de map.meshcore.io del 29-10-2026 (el completo son 54 MB): 28 nodos elegidos al azar de
+# España, los alrededores (Portugal, Francia, Marruecos), del resto del mundo, uno sin posición y uno antiguo.
+routes:
+  - { host: map.meshcore.io, path: /api/v1/nodes, fixture: meshcore_nodes_2026-10-29.json }

@@ -1,0 +1,19 @@
+id: mar
+name: Mar (oleaje, mareas y corrientes)
+version: 0.3.0
+category: weather
+core_api: ">=1.11,<2.0"
+description: >
+  Para cada ubicación costera: oleaje total, mar de viento, mar de fondo primario y secundario, temperatura del
+  agua, marea (nivel del mar de modelo, con pleamares y bajamares) y corriente, con 7 días de previsión cada 3 h.
+  Añade el estado del mar en la escala Douglas y una valoración propia de día de playa y de surf. Las ubicaciones
+  de interior se saltan. Marine API de Open-Meteo, verificada el 21-10-2026. No apto para navegación.
+requires: { network: internet }
+permissions: { allowed_hosts: [marine-api.open-meteo.com] }
+provides: { routes: true, route_scope: read:weather, widgets: [mar] }
+offline: cached
+license_policies: [CC-BY-4.0]
+attribution: "Marine data by Open-Meteo.com"
+freshness:
+  marine: { fresh: 21600, stale: 64800 }
+web: { entry: web/index.js }

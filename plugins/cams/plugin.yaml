@@ -1,0 +1,27 @@
+id: cams
+name: CAMS Europa (malla de calidad del aire) · pendiente de key
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  PREPARADO, SIN DESCARGA TODAVÍA. Reserva el sitio de la malla de calidad del aire de CAMS Europa (previsión
+  regional de PM2,5, PM10, NO₂, O₃ y SO₂ a ~10 km) del Atmosphere Data Store de Copernicus, que pide una key
+  gratuita. Mientras no haya key aparece en Fuentes como «Falta: ads_api_key» con el enlace para pedirla. La capa
+  de calidad del aire del mapa funciona ya sin este addon, con el addon `aire` (puntos del modelo CAMS vía Open-Meteo).
+# Sin descarga todavía: `network: none` hasta que haya key y fixture real; entonces pasa a internet con
+# allowed_hosts [ads.atmosphere.copernicus.eu] y su fixtures/replay.yaml.
+requires:
+  network: none
+  secrets: [ads_api_key]
+secrets_info:
+  ads_api_key:
+    label: Copernicus Atmosphere Data Store (ADS)
+    renew_url: https://ads.atmosphere.copernicus.eu/how-to-api
+    notes: >
+      Gratuita: crea una cuenta en ads.atmosphere.copernicus.eu, acepta la licencia del conjunto
+      «CAMS European air quality forecasts» y copia tu token personal desde tu perfil.
+      Guárdalo en un fichero `ads_api_key` dentro de `secrets/`.
+provides: { routes: true, route_scope: read:weather, widgets: [] }
+offline: cached
+attribution: "Contiene datos de Copernicus Atmosphere Monitoring Service (CAMS), licencia CC BY 4.0"
+coverage: { scope: bbox, bbox: [-25.0, 30.0, 45.0, 72.0], label: "Europa (CAMS regional)" }

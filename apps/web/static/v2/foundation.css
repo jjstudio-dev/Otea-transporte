@@ -1,0 +1,2 @@
+/* Componentes funcionales compartidos, en una capa inferior al diseño V2. */
+@import url('../css/app.css') layer(components);

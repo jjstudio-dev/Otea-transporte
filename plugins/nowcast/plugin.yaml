@@ -1,0 +1,21 @@
+id: nowcast
+name: Lluvia en los próximos minutos
+version: 0.2.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  «Lluvia en ~25 min»: la previsión de precipitación cada 15 minutos de Open-Meteo para las próximas 3 horas de cada
+  ubicación, renovada cada 15 minutos. Avisa en «Lo importante cerca» si empieza a llover en la próxima hora
+  (naranja desde 10 mm/h, rojo desde 30 mm/h). Es una previsión, no el radar.
+requires: { network: internet }
+permissions: { allowed_hosts: [api.open-meteo.com] }
+provides: { routes: true, route_scope: read:weather, widgets: [proximas] }
+offline: cached
+license_policies: [CC-BY-4.0]
+attribution: "Weather data by Open-Meteo.com"
+freshness:
+  minutely15: { fresh: 1800, stale: 5400 }
+web: { entry: web/index.js }
+settings:
+  every_min: { type: integer, label: "Renovar cada", unit: min, default: 15, min: 15, max: 180,
+               help: "La edición Pages lo sube para repartir la cuota de Open-Meteo entre muchas ciudades" }

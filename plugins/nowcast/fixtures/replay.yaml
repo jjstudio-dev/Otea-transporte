@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Captura real del 21-10-2026 (Valencia, sin lluvia). Solo casa con las peticiones de minutely_15.
+routes:
+  - { host: api.open-meteo.com, path: /v1/forecast, query: { minutely_15: null },
+      fixture: minutely15_valencia_2026-10-21.json, shift: true }

@@ -1,0 +1,23 @@
+id: firms
+name: Incendios (NASA FIRMS, VIIRS NOAA-20/21)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: hazards
+description: >
+  Focos de calor activos detectados por VIIRS a bordo de NOAA-20 y NOAA-21 (S-NPP NRT deja de
+  distribuirse el 01-11-2026). Ficheros públicos de 24 h de FIRMS (sin key), filtrados a la Península,
+  Baleares y Canarias, guardados como eventos `fire` con su potencia radiativa (FRP).
+provides:
+  connectors: [active_fire_24h]
+  routes: false
+requires: { network: internet }
+permissions: { allowed_hosts: [firms.modaps.eosdis.nasa.gov] }
+offline: cached
+attribution: "NASA FIRMS (VIIRS NOAA-20/NOAA-21)"
+# TTL de frescura: FIRMS actualiza los ficheros NRT cada ~3 h
+freshness:
+  noaa20_europe: { fresh: 14400, stale: 43200 }
+  noaa21_europe: { fresh: 14400, stale: 43200 }
+  noaa20_africa: { fresh: 21600, stale: 86400 }
+  noaa21_africa: { fresh: 21600, stale: 86400 }
+coverage: { scope: bbox, bbox: [-18.5, 27.3, 5.0, 44.5], label: "Península, Baleares y Canarias" }

@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# terrarium_7_63_48.png: tesela real (z7, costa de Valencia; alturas de -208 a 2024 m). En replay se sirve para todas.
+routes:
+  - { host: s3.amazonaws.com, path: /elevation-tiles-prod/terrarium/, fixture: terrarium_7_63_48.png,
+      content_type: image/png }

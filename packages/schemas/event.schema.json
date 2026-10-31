@@ -1,0 +1,188 @@
+{
+ "$id": "https://dash-tiempo.local/schemas/event.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Evento con identificador estable en su fuente (terremoto, incendio, aviso local…).",
+ "properties": {
+  "depth_km": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Depth Km"
+  },
+  "ended_at": {
+   "anyOf": [
+    {
+     "examples": [
+      "2026-10-20T12:00:00Z"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Ended At"
+  },
+  "external_id": {
+   "maxLength": 200,
+   "minLength": 1,
+   "title": "External Id",
+   "type": "string"
+  },
+  "geometry": {
+   "anyOf": [
+    {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Geometry"
+  },
+  "lat": {
+   "anyOf": [
+    {
+     "maximum": 90,
+     "minimum": -90,
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Lat"
+  },
+  "lon": {
+   "anyOf": [
+    {
+     "maximum": 180,
+     "minimum": -180,
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Lon"
+  },
+  "magnitude": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Magnitude"
+  },
+  "magnitude_unit": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Magnitude Unit"
+  },
+  "origin": {
+   "default": "official",
+   "enum": [
+    "official",
+    "model",
+    "derived"
+   ],
+   "title": "Origin",
+   "type": "string"
+  },
+  "properties": {
+   "additionalProperties": true,
+   "default": {},
+   "title": "Properties",
+   "type": "object"
+  },
+  "source": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Source",
+   "type": "string"
+  },
+  "started_at": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "Started At",
+   "type": "string"
+  },
+  "title": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Title"
+  },
+  "type": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Type",
+   "type": "string"
+  },
+  "updated_at": {
+   "anyOf": [
+    {
+     "examples": [
+      "2026-10-20T12:00:00Z"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Updated At"
+  },
+  "url": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Url"
+  }
+ },
+ "required": [
+  "source",
+  "external_id",
+  "type",
+  "started_at"
+ ],
+ "title": "EventIn",
+ "type": "object"
+}

@@ -1,0 +1,29 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recortes reales (DGT 21-10-2026; el resto 23-10-2026). Cada imagen es una captura real de su proveedor que el replay
+# sirve para todas las cámaras de ese host. Madrid y Málaga sirven sus JPG como text/html, igual que aquí.
+routes:
+  - { host: nap.dgt.es, path: /datex2/v3/dgt/DevicePublication/, fixture: dgt_camaras_datex2_v37_2026-10-21_recorte.xml,
+      content_type: text/xml }
+  - { host: etraffic.dgt.es, path: /camarasEtraffic/, fixture: dgt_camara_176131_2026-10-21.jpg, content_type: image/jpeg }
+  - { host: informo.madrid.es, path: /informo/tmadrid/CCTV.kml, fixture: madrid_CCTV_2026-10-23_recorte.kml,
+      content_type: application/vnd.google-earth.kml+xml }
+  - { host: informo.madrid.es, path: /cameras/, fixture: madrid_camara_06303_2026-10-23.jpg, content_type: text/html }
+  - { host: datosabiertos.malaga.eu, path: /recursos/transporte/trafico/, fixture: malaga_camarasTrafico_2026-10-23_recorte.geojson,
+      content_type: application/json }
+  - { host: ctraficomovilidad.malaga.eu, path: /recursos/movilidad/camaras_trafico/, fixture: malaga_TV-87_2026-10-23.jpg,
+      content_type: text/html }
+  - { host: servizos.meteogalicia.gal, path: /mgrss/observacion/jsonCamaras.action, fixture: meteogalicia_jsonCamaras_2026-10-23.json }
+  - { host: www.meteogalicia.gal, path: /datosred/camaras/, fixture: meteogalicia_ribadeo_2026-10-23.jpg, content_type: image/jpeg }
+  - { host: recursos.sierranevada.es, path: /_extras/fotos_camaras/, fixture: sierranevada_pradollano_2026-10-23.jpg,
+      content_type: image/jpeg }
+  - { host: www.gencat.cat, path: /transit/opendata/cameres.xml, fixture: gencat_sct_cameres_2026-10-29_recorte.xml,
+      content_type: application/xml }
+  # En producción /RenderService redirige (302) a http://mct.gencat.cat/mct2bo/TransitCamera; el replay sirve el GIF directo
+  - { host: mct.gencat.cat, path: /mct2bo/, fixture: gencat_sct_nc87_2026-10-29.gif, content_type: image/jpeg }
+  - { host: geoportal.valencia.es, path: /server/rest/services/OPENDATA/Trafico/MapServer/190/query,
+      fixture: valencia_camaras_trafico_2026-10-29_recorte.json, content_type: application/json }
+  - { host: api.euskadi.eus, path: /traffic/v1.0/cameras, fixture: euskadi_cameras_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: www.bizkaimove.com, path: /camaras/, fixture: euskadi_bizkaimove_cam1_2026-10-29.jpg, content_type: image/jpeg }
+  - { host: atmosportal.gtc.iac.es, path: /img/, fixture: iac_gtc_lastzenith_2026-10-29.jpg, content_type: image/jpeg }

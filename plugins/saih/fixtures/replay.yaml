@@ -1,0 +1,9 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Capturas reales del 21-10-2026 (10:27, hora peninsular) de las páginas de mapa del SAIH Júcar: llevan los datos
+# como JSON dentro del HTML. El replay solo desplaza fechas en fixtures JSON: en dev-replay las estaciones salen
+# «sin dato actual» (más de 25 min), y los tests fijan la hora.
+routes:
+  - { host: saih.chj.es, path: /mapa-aforos, fixture: chj_mapa-aforos_2026-10-21.html }
+  - { host: saih.chj.es, path: /mapa-lluvias, fixture: chj_mapa-lluvias_2026-10-21.html }
+  - { host: saih.chj.es, path: /mapa-embalses, fixture: chj_mapa-embalses_2026-10-21.html }

@@ -1,0 +1,137 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API",
+ "elements": [
+  {
+   "type": "node",
+   "id": 8904893359,
+   "lat": 27.7577085,
+   "lon": -15.5773528,
+   "tags": {
+    "camera:mount": "roof",
+    "camera:type": "dome",
+    "contact:webcam": "https://webcam.nl/Gran_Canaria/ultraHD-PTZ-camera/",
+    "man_made": "surveillance",
+    "name": "Playa del Inglés - Yumbo Center",
+    "operator": "WebCam.NL",
+    "surveillance": "webcam",
+    "surveillance:type": "camera",
+    "surveillance:zone": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13408293857,
+   "lat": 40.3642029,
+   "lon": -3.7775387,
+   "tags": {
+    "camera:mount": "traffic_signal",
+    "camera:type": "panning",
+    "contact:webcam": "https://informo.madrid.es/cameras/Camara10315.jpg",
+    "height": "5",
+    "man_made": "surveillance",
+    "operator": "Ayuntamiento de Madrid",
+    "operator:type": "government",
+    "operator:wikidata": "Q3773976",
+    "ref": "10-315",
+    "surveillance": "public",
+    "surveillance:type": "camera",
+    "surveillance:zone": "traffic",
+    "website": "https://informo.madrid.es"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14260172014,
+   "lat": 39.3214097,
+   "lon": -3.4745283,
+   "tags": {
+    "camera:mount": "pole",
+    "camera:type": "panning",
+    "contact:webcam": "https://etraffic.dgt.es/camarasEtraffic/749.jpg",
+    "height": "10",
+    "man_made": "surveillance",
+    "name": "A-4 PK 136+3 D",
+    "operator": "Dirección General de Tráfico",
+    "operator:short": "DGT",
+    "ref": "448",
+    "surveillance": "public",
+    "surveillance:type": "camera",
+    "surveillance:zone": "traffic"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9207663697,
+   "lat": 28.4763431,
+   "lon": -16.3287866,
+   "tags": {
+    "camera:direction": "340",
+    "camera:mount": "roof",
+    "camera:type": "panning",
+    "contact:webcam": "https://www.youtube.com/watch?v=dyCxFZgrGXw",
+    "description": "Our new  24/7 live webcam shows a privileged view of Tenerife Nort airport runway and the taxiway. The planes are detected during landings and takeoffs and it allows our live webcam to do PTZ (Pan, tilt and zoom) automatic movements that show all operatio",
+    "man_made": "surveillance",
+    "name": "TENERIFE AIRPORT webcam",
+    "surveillance": "webcam",
+    "surveillance:type": "camera",
+    "surveillance:zone": "airport"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9455533940,
+   "lat": 39.7928701,
+   "lon": 2.69645,
+   "tags": {
+    "camera:type": "dome",
+    "contact:webcam": "https://www.seemallorca.com/webcams/port-de-soller",
+    "man_made": "surveillance",
+    "surveillance": "webcam",
+    "surveillance:type": "camera",
+    "surveillance:zone": "area"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1470838256,
+   "lat": 36.757294,
+   "lon": -5.5067224,
+   "tags": {
+    "capital": "8",
+    "contact:webcam": "https://www.skylinewebcams.com/es/webcam/espana/andalucia/cadiz/el-bosque.html",
+    "ele": "294",
+    "name": "El Bosque",
+    "place": "village",
+    "population": "2129",
+    "population:date": "2025",
+    "ref:ine": "11011000101",
+    "source": "survey;Instituto Geográfico Nacional",
+    "source:date": "2011-06",
+    "source:ele": "MDT5",
+    "source:name": "Nomenclátor Geográfico de Municipios y Entidades de Población",
+    "wikidata": "Q653914",
+    "wikipedia": "es:El Bosque (España)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8431088266,
+   "lat": 37.1556319,
+   "lon": -3.6099869,
+   "tags": {
+    "camera:direction": "200",
+    "camera:mount": "street_lamp",
+    "camera:type": "fixed",
+    "contact:webcam": "http://www.movilidadgranada.com/images/camaras/31_63.jpg",
+    "man_made": "surveillance",
+    "operator": "Centro de Gestión Integral de Movilidad del Ayuntamiento de Granada",
+    "operator:type": "government",
+    "ref": "68",
+    "surveillance": "public",
+    "surveillance:type": "camera",
+    "surveillance:zone": "traffic"
+   }
+  }
+ ]
+}

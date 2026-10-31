@@ -1,0 +1,7 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# feeds-spain_2026-10-20_recorte.json: los 60 primeros avisos de la respuesta real del 20-10-2026 (2,6 MB).
+# Con shift: true, en dev-replay los avisos siguen vigentes cualquier día.
+routes:
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-spain, fixture: feeds-spain_2026-10-20_recorte.json,
+      shift: true }

@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otea"
+version = "1.0.0"
+description = "Otea — Tu observatorio del entorno: core extensible por plugins para datos meteorológicos y del entorno"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.8",
+  "pydantic-settings>=2.4",
+  "httpx>=0.27",
+  "pyyaml>=6.0",
+  "packaging>=24.0",
+  "argon2-cffi>=23.1",
+  "skyfield>=1.49",  # astronomía local (addon astro): efeméride JPL y SGP4, sin red
+  "tzdata>=2024.1; sys_platform == 'win32'",  # zoneinfo en Windows (no trae la base IANA)
+]
+
+[project.scripts]
+otea = "dash_api.cli:main"
+dash-tiempo = "dash_api.cli:main"  # nombre anterior, se mantiene como alias
+
+[project.optional-dependencies]
+# Almacén PostgreSQL/TimescaleDB y worker arq separado de la API
+postgres = ["psycopg[binary,pool]>=3.2"]
+redis = ["redis>=5.0", "arq>=0.26"]
+dev = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.24",
+  "ruff>=0.6",
+  "httpx2>=2.0",  # cliente del TestClient de starlette >= 1.9 (sin él avisa de deprecación)
+]
+ui = [
+  "playwright>=1.47",
+]
+# Addon embalses: lee la base Access del boletín hidrológico del MITECO (Apache-2.0)
+embalses = ["access-parser>=0.0.6"]
+# tools/fm_directorio.py: lee los .xls del Ministerio (solo para regenerar data/emisores.json)
+tools = ["xlrd>=2.0"]
+# Addon modelos: lee GRIB2 de ICON-EU y ECMWF (Apache-2.0; la rueda incluye libeccodes y libaec)
+modelos = ["eccodes>=2.40", "numpy>=1.26"]
+
+# Código (dash_core, dash_api, dash_worker) + datos del paquete: los plugins integrados y la web
+# estática viajan dentro de la wheel como dash_tiempo_plugins y dash_tiempo_web.
+# Si añades un subpaquete al core, añádelo aquí (tests/test_packaging.py lo comprueba).
+[tool.setuptools]
+packages = [
+  "dash_core", "dash_core.plugins", "dash_core.store",
+  "dash_api", "dash_api.routes",
+  "dash_worker",
+  "dash_tiempo_plugins", "dash_tiempo_web",
+]
+
+[tool.setuptools.package-dir]
+dash_core = "packages/dash_core/dash_core"
+dash_api = "services/api/dash_api"
+dash_worker = "services/worker/dash_worker"
+dash_tiempo_plugins = "plugins"
+dash_tiempo_web = "apps/web/static"
+
+[tool.setuptools.package-data]
+dash_tiempo_plugins = ["**/*"]
+dash_tiempo_web = ["**/*"]
+
+[tool.setuptools.exclude-package-data]
+dash_tiempo_plugins = ["**/__pycache__/*", "**/*.pyc"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests", "plugins"]
+markers = [
+  "integration: requiere PostgreSQL (DT_DB_*); TimescaleDB, PostGIS y Redis son opcionales",
+  "live: llama a APIs reales de terceros",
+]
+# skyfield (searchlib) cambia el dtype de un array; NumPy 2.5 lo avisa. No es nuestro código.
+filterwarnings = ["ignore:Setting the dtype on a NumPy array:DeprecationWarning:skyfield"]
+addopts = "-m 'not integration and not live'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["kit_meteo_global_185_fuentes"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+
+[tool.ruff.lint.per-file-ignores]
+"docs/catalogo/scripts/*" = ["E501"]  # tablas de clasificación: una fuente por línea
+"tools/*" = ["E501"]                  # scripts de diagnóstico con tablas de comprobaciones
+
+[tool.ruff.lint.isort]
+known-first-party = ["dash_core", "dash_api", "dash_worker", "dt_plugins"]

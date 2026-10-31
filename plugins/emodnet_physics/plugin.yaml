@@ -1,0 +1,24 @@
+id: emodnet-physics
+name: EMODnet Physics · nivel del mar medido
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Mareógrafos de EMODnet Physics (ERD_EP_SLEV_NRT_60m), en el entorno de la
+  Península, Baleares y Canarias. Nivel en metros respecto al datum local,
+  no comparable entre estaciones. Consulta las últimas 48 horas; no garantiza
+  cobertura actual. Verificado el 23-10-2026: sin registros recientes en el área.
+  No apto para navegación.
+requires: { network: internet }
+permissions: { allowed_hosts: [erddap.emodnet-physics.eu] }
+provides: { routes: true, route_scope: read:weather, widgets: [mareografos] }
+offline: cached
+license_policies: [CC-BY-SA]
+attribution: "EMODnet Physics y proveedores originales · CC BY-SA (versión no indicada)"
+freshness:
+  sea-level: { fresh: 7200, stale: 172800 }
+coverage:
+  scope: bbox
+  bbox: [-19, 27, 5, 44.5]
+  label: "Entorno de Península, Baleares y Canarias; disponibilidad según estación"
+web: { entry: web/index.js }

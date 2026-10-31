@@ -1,0 +1,7 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Ficheros reales de FIRMS capturados el 2026-10-20 (África recortado a 300 filas: el original pesa ~1 MB).
+routes:
+  - { host: firms.modaps.eosdis.nasa.gov, path: /data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Europe_24h.csv, fixture: J1_VIIRS_C2_Europe_24h.csv, content_type: text/csv }
+  - { host: firms.modaps.eosdis.nasa.gov, path: /data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Europe_24h.csv, fixture: J2_VIIRS_C2_Europe_24h.csv, content_type: text/csv }
+  - { host: firms.modaps.eosdis.nasa.gov, path: /data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Northern, fixture: J1_VIIRS_C2_Northern_and_Central_Africa_24h_recorte.csv, content_type: text/csv }
+  - { host: firms.modaps.eosdis.nasa.gov, path: /data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Northern, fixture: J1_VIIRS_C2_Northern_and_Central_Africa_24h_recorte.csv, content_type: text/csv }

@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recorte real del 21-10-2026: 33 de las 502 situaciones (inundaciones, cortes, accidentes, desprendimientos y obras).
+routes:
+  - { host: nap.dgt.es, path: /datex2/, fixture: dgt_datex2_v36_2026-10-21_recorte.xml, content_type: text/xml }

@@ -1,0 +1,18 @@
+id: ndbc
+name: Boyas NDBC (oleaje medido)
+version: 0.1.0
+core_api: ">=1.11,<2.0"
+category: weather
+description: >
+  Últimas observaciones de las boyas de NOAA NDBC: altura, periodo y dirección del oleaje, viento y temperatura
+  del agua, medidos. Una sola descarga de texto cada 30 min, sin clave. Las boyas son sobre todo de América y sus
+  aguas; no hay boyas españolas (Puertos del Estado no ofrece una API abierta verificada). No apto para navegación.
+requires: { network: internet }
+permissions: { allowed_hosts: [www.ndbc.noaa.gov] }
+provides: { routes: true, route_scope: read:weather }
+offline: cached
+license_policies: [public-domain]
+attribution: "NOAA National Data Buoy Center"
+freshness:
+  buoys: { fresh: 5400, stale: 21600 }
+web: { entry: web/index.js }

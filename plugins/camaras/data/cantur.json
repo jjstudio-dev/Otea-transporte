@@ -1,0 +1,56 @@
+{
+ "source": "Cantur",
+ "url": "https://cantur.com/webcams/",
+ "generated": "2026-10-29",
+ "count": 6,
+ "cameras": [
+  {
+   "id": "cantur-abra-de-pas",
+   "name": "Celia Barquín Abra de Pas",
+   "lat": 43.4414,
+   "lon": -3.9493,
+   "url": "https://cantur.com/webcam/abra-de-pas/",
+   "found": "Mirador Abra del Pas, Santander-Liencres-Puente Arce, Urbanización Joya del Pas, Boo de Piélagos, Piélagos, Cantabria, 39478, España"
+  },
+  {
+   "id": "cantur-calgosa",
+   "name": "Calgosa",
+   "lat": 43.037,
+   "lon": -4.378,
+   "url": "https://cantur.com/webcam/calgosa/",
+   "found": "Calgosa II, Acceso al Mirador Fuente del Chivo, Brañavieja, Hermandad de Campoo de Suso, Cantabria, España"
+  },
+  {
+   "id": "cantur-el-chivo2",
+   "name": "El Chivo",
+   "lat": 43.041,
+   "lon": -4.3904,
+   "url": "https://cantur.com/webcam/el-chivo2/",
+   "found": "Cafetería El Chivo, Acceso al Mirador Fuente del Chivo, Brañavieja, Hermandad de Campoo de Suso, Cantabria, España"
+  },
+  {
+   "id": "cantur-fuente-de",
+   "name": "Fuente Dé",
+   "lat": 43.1437,
+   "lon": -4.8115,
+   "url": "https://cantur.com/webcam/fuente-de/",
+   "found": "Fuente Dé, Potes-Fuente Dé, Fuente Dé, Camaleño, Cantabria, 39588, España"
+  },
+  {
+   "id": "cantur-sierra-del-hijar",
+   "name": "Sierra del Hijar",
+   "lat": 43.03,
+   "lon": -4.38,
+   "url": "https://cantur.com/webcam/sierra-del-hijar/",
+   "found": "a mano"
+  },
+  {
+   "id": "cantur-tres-mares",
+   "name": "Tres mares",
+   "lat": 43.0392,
+   "lon": -4.3969,
+   "url": "https://cantur.com/webcam/tres-mares/",
+   "found": "Tres Mares, Senda de la Sierra de Híjar, Hermandad de Campoo de Suso, Cantabria, España"
+  }
+ ]
+}

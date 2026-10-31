@@ -1,0 +1,16 @@
+id: air-watch
+name: Vigilancia aérea (emergencias, GPS, militares y vuelos bajos)
+version: 0.1.0
+category: tracking
+core_api: ">=1.8,<2.0"
+description: >
+  Analiza los aviones en vivo de las fuentes ADS-B (adsb.lol; airplanes.live o un receptor propio cuando los
+  haya) tras cada ingesta. Detecta squawks de emergencia (7500, 7600, 7700), zonas con la posición GPS
+  degradada (posible interferencia), picos de actividad militar frente a lo normal a esa hora, aviones que
+  dan vueltas sobre una zona y vuelos bajos cerca de tus ubicaciones, clasificados por tipo, altura y
+  patrón, y comparables con la lluvia. Crea avisos derivados (no oficiales). No descarga nada.
+provides: { routes: true, route_scope: read:tracks }
+requires: { network: none }
+offline: full
+attribution: "Datos ADS-B de adsb.lol (ODbL) · análisis de Otea"
+web: { entry: web/index.js }

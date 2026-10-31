@@ -1,0 +1,10 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Capturas reales del 21-10-2026 (GetFeatureInfo): Paiporta, dentro de la lámina de 10 años, y Madrid (Sol), fuera.
+# En replay cualquier ubicación responde como Paiporta salvo Madrid; las teselas WMS son un PNG transparente.
+routes:
+  - { host: gis.miteco.gob.es, path: /geoserver/agua/, query: { request: GetMap }, builtin: png_1px }
+  - { host: gis.miteco.gob.es, path: /geoserver/agua/, query: { bbox: "-3.71380,40.40680,-3.69380,40.42680" },
+      fixture: gfi_madrid_q100_2026-10-21.json }
+  - { host: gis.miteco.gob.es, path: /geoserver/agua/, query: { request: GetFeatureInfo },
+      fixture: gfi_paiporta_q10_2026-10-21.json }

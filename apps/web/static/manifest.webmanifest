@@ -1,0 +1,21 @@
+{
+  "name": "Otea — Tu observatorio del entorno",
+  "short_name": "Otea",
+  "description": "Tiempo, avisos y riesgos de tu entorno: observar a distancia, descubrir qué ocurre alrededor.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14211f",
+  "theme_color": "#142320",
+  "icons": [
+    { "src": "pages/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pages/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "pages/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Panel", "url": "v2/" },
+    { "name": "Mapa", "url": "v2/mapa.html" },
+    { "name": "Emergencia", "url": "v2/emergencia.html" }
+  ]
+}

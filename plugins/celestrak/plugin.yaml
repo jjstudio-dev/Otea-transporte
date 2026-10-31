@@ -1,0 +1,20 @@
+id: celestrak
+name: Satélites (CelesTrak)
+version: 0.1.0
+core_api: ">=1.5,<2.0"
+category: tracking
+description: Elementos orbitales por grupos (estaciones, visibles, meteorológicos, GNSS, militares, Starlink…).
+provides: { connectors: [gp], routes: true, route_scope: read:tracks }
+requires: { network: internet }
+permissions: { allowed_hosts: [celestrak.org] }
+offline: cached
+attribution: "CelesTrak"
+# TTL de frescura (: TLE 12 h fresco, 3 días stale)
+freshness:
+  gp:stations: { fresh: 43200, stale: 259200 }
+  gp:visual: { fresh: 43200, stale: 259200 }
+  gp:weather: { fresh: 43200, stale: 259200 }
+  gp:gnss: { fresh: 43200, stale: 259200 }
+  gp:military: { fresh: 43200, stale: 259200 }
+# Parte web en tiempo de ejecución: capas y widgets
+web: { entry: web/index.js }

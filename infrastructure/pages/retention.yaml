@@ -1,0 +1,12 @@
+# Retención de la base de la edición Pages (DT_RETENTION_FILE en el workflow; formato en retention.example.yaml).
+# El historial vive en los datos abiertos (rama data y Releases): la base de Actions solo guarda lo que la web
+# necesita y lo que falta por publicar. Las predicciones se publican cada día en una Release, antes de purgarse.
+tables:
+  forecasts:       { keep_days: 1 }      # la Release diaria guarda todo
+  forecast_issues: { keep_days: 1 }
+  track_points:    { keep_days: 120 }      # posiciones de trenes, barcos y aviones
+  ingest_runs:     { keep_days: 60 }
+  snapshots:       { keep_days: 60 }
+  # observations y events: indefinido (ocupan poco y la web los usa en Historial y Riesgos)
+tiles: { max_gb: 0.5 }
+disk: { warn_used: 0.80, act_used: 0.90 }

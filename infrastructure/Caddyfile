@@ -1,0 +1,14 @@
+{$DT_SITE_ADDRESS::80} {
+	encode zstd gzip
+
+	header {
+		-Server
+	}
+
+	# La API sirve también la web, con su CSP, las cabeceras de seguridad, /v1
+	# y la parte web de los plugins (/v1/plugins/<id>/web/). Caddy aporta TLS, compresión y un único puerto.
+	# Así en el Synology basta con la imagen: no hace falta copiar la web al NAS.
+	reverse_proxy api:8000 {
+		header_up X-Forwarded-Proto {scheme}
+	}
+}

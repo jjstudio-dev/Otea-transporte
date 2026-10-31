@@ -1,0 +1,48 @@
+id: emsc-eq
+name: EMSC Terremotos (Iberia y Mediterráneo)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: hazards
+description: >
+  Terremotos en España, Portugal, Marruecos y Mediterráneo occidental vía EMSC SeismicPortal (FDSN),
+  incluidos los de IGN e IPMA. Todas las magnitudes. Cada 5 min (últimas 48 h) y relleno de 30 días.
+requires: { network: internet }
+permissions: { allowed_hosts: [www.seismicportal.eu] }
+offline: cached
+attribution: "EMSC-CSEM SeismicPortal"
+
+_map: &emsc_map
+  external_id: properties.unid
+  type: { value: earthquake }
+  title: { template: "M{properties.mag} - {properties.flynn_region}" }
+  magnitude: properties.mag
+  magnitude_unit: properties.magtype
+  lat: properties.lat
+  lon: properties.lon
+  depth_km: properties.depth
+  started_at: { path: properties.time, format: iso }
+  updated_at: { path: properties.lastupdate, format: iso }
+  url: { template: "https://www.seismicportal.eu/eventdetails.html?unid={properties.unid}" }
+
+components:
+  - id: iberia_48h
+    kind: events
+    schedule: "*/5 * * * *"
+    run_on_start: true
+    request:
+      url: "https://www.seismicportal.eu/fdsnws/event/1/query"
+      params: { format: json, minlat: 26, maxlat: 46, minlon: -20, maxlon: 6, limit: 1000, starttime: "{now-48h:iso}" }
+    items: features
+    map: *emsc_map
+    properties: { region: properties.flynn_region, authority: properties.auth }
+  - id: iberia_30d
+    kind: events
+    schedule: "10 3 * * *"
+    run_on_start: true
+    request:
+      url: "https://www.seismicportal.eu/fdsnws/event/1/query"
+      params: { format: json, minlat: 26, maxlat: 46, minlon: -20, maxlon: 6, limit: 5000, starttime: "{now-720h:iso}" }
+    items: features
+    map: *emsc_map
+    properties: { region: properties.flynn_region, authority: properties.auth }
+coverage: { scope: bbox, bbox: [-20.0, 26.0, 6.0, 46.0], label: "Península Ibérica, Canarias y norte de África" }

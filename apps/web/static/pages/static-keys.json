@@ -1,0 +1,4 @@
+{
+  "_": "Edición Pages (tools/export_static.py y pages/sw-core.js): parámetros que no forman parte de la petición canónica porque cambian a cada visita; el service worker los aplica sobre la respuesta exportada.",
+  "drop": ["from", "to", "limit", "min_magnitude", "_", "t"]
+}

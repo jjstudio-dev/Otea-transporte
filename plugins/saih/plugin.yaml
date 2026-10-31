@@ -1,0 +1,34 @@
+id: saih
+name: SAIH (ríos, lluvia y embalses en tiempo real)
+version: 0.2.0
+category: hazards
+core_api: ">=1.12,<2.0"
+description: >
+  Caudales de ríos y ramblas con sus umbrales oficiales de aviso, lluvia de 1 a 24 h y embalses (volumen y margen
+  hasta la cota de vertido), cada 5 minutos. Fase 1: SAIH Júcar (CHJ; 80 aforos, 183 pluviómetros y 25 embalses).
+  Lo que está a menos de 50 km de tus ubicaciones se guarda como historial y genera avisos derivados: caudal en
+  umbral, subida rápida, estación sin datos con caudal alto, lluvia intensa y embalse cerca de la cota de vertido. Son un
+  cálculo de Otea con datos provisionales: no sustituyen a los avisos oficiales ni al 112.
+requires: { network: internet }
+permissions: { allowed_hosts: [saih.chj.es] }
+provides: { routes: true, route_scope: read:weather, widgets: [rios] }
+offline: cached
+attribution: "SAIH Júcar · Confederación Hidrográfica del Júcar"
+freshness:
+  realtime: { fresh: 900, stale: 3600 }
+web: { entry: web/index.js }
+coverage:
+  scope: bbox
+  bbox: [-2.65, 38.0, 0.65, 41.0]
+  label: "Cuenca del Júcar (CHJ). Más confederaciones, en camino"
+settings:
+  radius_km: { type: number, label: "Radio de vigilancia", unit: km, default: 50, min: 5, max: 200,
+               help: "Estaciones a menos de esta distancia de alguna ubicación: historial y avisos" }
+  rain_1h_mm: { type: numbers, length: 3, label: "Lluvia en 1 hora: amarillo, naranja y rojo", unit: mm,
+                default: [30, 60, 90], min: 1, max: 500 }
+  rain_12h_mm: { type: numbers, length: 3, label: "Lluvia en 12 horas: amarillo, naranja y rojo", unit: mm,
+                 default: [80, 150, 250], min: 1, max: 1000 }
+  spill_yellow_m: { type: number, label: "Embalse: aviso amarillo a menos de", unit: m de la cota de vertido,
+                    default: 2.0, min: 0.1, max: 20 }
+  spill_orange_m: { type: number, label: "Embalse: aviso naranja a menos de", unit: m de la cota de vertido,
+                    default: 0.5, min: 0, max: 10 }

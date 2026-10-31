@@ -1,0 +1,18 @@
+id: espacio
+name: Espacio (lanzamientos y auroras)
+version: 0.1.0
+category: space
+core_api: ">=1.12,<2.0"
+description: >
+  Próximos lanzamientos espaciales del mundo (Launch Library 2, cada 2 h), marcando los que salen a menos de 1500 km
+  de tus ubicaciones, y la probabilidad de ver auroras desde cada ubicación (NOAA SWPC OVATION, cada 30 min). Una
+  aurora posible de noche sale en «Lo importante cerca».
+requires: { network: internet }
+permissions: { allowed_hosts: [ll.thespacedevs.com, services.swpc.noaa.gov] }
+provides: { routes: true, route_scope: read:weather, widgets: [cielo] }
+offline: cached
+attribution: "Launch Library 2 (The Space Devs) · NOAA SWPC"
+freshness:
+  launches: { fresh: 10800, stale: 43200 }
+  aurora: { fresh: 3600, stale: 10800 }
+web: { entry: web/index.js }

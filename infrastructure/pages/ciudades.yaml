@@ -1,0 +1,865 @@
+# Generado con tools/pages_cities.py: no editar a mano (salvo correcciones que se pasen al script).
+generated_by: tools/pages_cities.py
+sources:
+  coordinates: Wikidata (CC0)
+  polygons: Natural Earth 10m admin-1 v5.1.2 (dominio público)
+  warning_zones: plugins/meteoalarm/web/zonas_emma_es.json
+communities:
+- slug: andalucia
+  name: Andalucía
+  capital: sevilla
+  provinces:
+  - ES-AL
+  - ES-CA
+  - ES-CO
+  - ES-GR
+  - ES-H
+  - ES-J
+  - ES-MA
+  - ES-SE
+- slug: aragon
+  name: Aragón
+  capital: zaragoza
+  provinces:
+  - ES-HU
+  - ES-TE
+  - ES-Z
+- slug: asturias
+  name: Principado de Asturias
+  capital: oviedo
+  provinces:
+  - ES-O
+- slug: baleares
+  name: Illes Balears
+  capital: palma
+  provinces:
+  - ES-PM
+- slug: canarias
+  name: Canarias
+  capital: las-palmas-de-gran-canaria
+  provinces:
+  - ES-GC
+  - ES-TF
+- slug: cantabria
+  name: Cantabria
+  capital: santander
+  provinces:
+  - ES-S
+- slug: castilla-la-mancha
+  name: Castilla-La Mancha
+  capital: toledo
+  provinces:
+  - ES-AB
+  - ES-CR
+  - ES-CU
+  - ES-GU
+  - ES-TO
+- slug: castilla-y-leon
+  name: Castilla y León
+  capital: valladolid
+  provinces:
+  - ES-AV
+  - ES-BU
+  - ES-LE
+  - ES-P
+  - ES-SA
+  - ES-SG
+  - ES-SO
+  - ES-VA
+  - ES-ZA
+- slug: cataluna
+  name: Cataluña
+  capital: barcelona
+  provinces:
+  - ES-B
+  - ES-GI
+  - ES-L
+  - ES-T
+- slug: ceuta
+  name: Ceuta
+  capital: ceuta
+  provinces:
+  - ES-CE
+- slug: comunitat-valenciana
+  name: Comunitat Valenciana
+  capital: valencia
+  provinces:
+  - ES-A
+  - ES-CS
+  - ES-V
+- slug: extremadura
+  name: Extremadura
+  capital: merida
+  provinces:
+  - ES-BA
+  - ES-CC
+- slug: galicia
+  name: Galicia
+  capital: santiago-de-compostela
+  provinces:
+  - ES-C
+  - ES-LU
+  - ES-OR
+  - ES-PO
+- slug: la-rioja
+  name: La Rioja
+  capital: logrono
+  provinces:
+  - ES-LO
+- slug: madrid
+  name: Comunidad de Madrid
+  capital: madrid
+  provinces:
+  - ES-M
+- slug: melilla
+  name: Melilla
+  capital: melilla
+  provinces:
+  - ES-ML
+- slug: murcia
+  name: Región de Murcia
+  capital: murcia
+  provinces:
+  - ES-MU
+- slug: navarra
+  name: Comunidad Foral de Navarra
+  capital: pamplona
+  provinces:
+  - ES-NA
+- slug: pais-vasco
+  name: País Vasco
+  capital: vitoria-gasteiz
+  provinces:
+  - ES-BI
+  - ES-SS
+  - ES-VI
+cities:
+- slug: almeria
+  name: Almería
+  province: Almería
+  province_iso: ES-AL
+  community: andalucia
+  lat: 36.84167
+  lon: -2.46389
+  timezone: Europe/Madrid
+  emma:
+  - ES070
+  - ES071
+  - ES072
+  - ES073
+  - ES857
+  - ES858
+- slug: cadiz
+  name: Cádiz
+  province: Cádiz
+  province_iso: ES-CA
+  community: andalucia
+  lat: 36.535
+  lon: -6.2975
+  timezone: Europe/Madrid
+  emma:
+  - ES074
+  - ES075
+  - ES076
+  - ES077
+  - ES852
+- slug: cordoba
+  name: Córdoba
+  province: Córdoba
+  province_iso: ES-CO
+  community: andalucia
+  lat: 37.89
+  lon: -4.78
+  timezone: Europe/Madrid
+  emma:
+  - ES078
+  - ES079
+  - ES080
+- slug: granada
+  name: Granada
+  province: Granada
+  province_iso: ES-GR
+  community: andalucia
+  lat: 37.175
+  lon: -3.6
+  timezone: Europe/Madrid
+  emma:
+  - ES081
+  - ES082
+  - ES083
+  - ES084
+  - ES856
+- slug: huelva
+  name: Huelva
+  province: Huelva
+  province_iso: ES-H
+  community: andalucia
+  lat: 37.25
+  lon: -6.95
+  timezone: Europe/Madrid
+  emma:
+  - ES085
+  - ES086
+  - ES087
+  - ES851
+- slug: jaen
+  name: Jaén
+  province: Jaén
+  province_iso: ES-J
+  community: andalucia
+  lat: 37.76972
+  lon: -3.78889
+  timezone: Europe/Madrid
+  emma:
+  - ES088
+  - ES089
+  - ES090
+  - ES091
+- slug: malaga
+  name: Málaga
+  province: Málaga
+  province_iso: ES-MA
+  community: andalucia
+  lat: 36.71667
+  lon: -4.41667
+  timezone: Europe/Madrid
+  emma:
+  - ES092
+  - ES093
+  - ES094
+  - ES095
+  - ES854
+  - ES855
+- slug: sevilla
+  name: Sevilla
+  province: Sevilla
+  province_iso: ES-SE
+  community: andalucia
+  lat: 37.38861
+  lon: -5.995
+  timezone: Europe/Madrid
+  emma:
+  - ES096
+  - ES097
+  - ES098
+- slug: huesca
+  name: Huesca
+  province: Huesca
+  province_iso: ES-HU
+  community: aragon
+  lat: 42.14063
+  lon: -0.40842
+  timezone: Europe/Madrid
+  emma:
+  - ES099
+  - ES100
+  - ES101
+- slug: teruel
+  name: Teruel
+  province: Teruel
+  province_iso: ES-TE
+  community: aragon
+  lat: 40.3456
+  lon: -1.10646
+  timezone: Europe/Madrid
+  emma:
+  - ES102
+  - ES103
+  - ES104
+- slug: zaragoza
+  name: Zaragoza
+  province: Zaragoza
+  province_iso: ES-Z
+  community: aragon
+  lat: 41.65646
+  lon: -0.87929
+  timezone: Europe/Madrid
+  emma:
+  - ES105
+  - ES106
+  - ES107
+- slug: oviedo
+  name: Oviedo
+  province: Asturias
+  province_iso: ES-O
+  community: asturias
+  lat: 43.36342
+  lon: -5.8423
+  timezone: Europe/Madrid
+  emma:
+  - ES108
+  - ES109
+  - ES110
+  - ES111
+  - ES112
+  - ES843
+  - ES844
+- slug: palma
+  name: Palma
+  province: Illes Balears
+  province_iso: ES-PM
+  community: baleares
+  lat: 39.56667
+  lon: 2.64972
+  timezone: Europe/Madrid
+  emma:
+  - ES113
+  - ES114
+  - ES115
+  - ES116
+  - ES117
+  - ES118
+  - ES119
+  - ES873
+  - ES874
+  - ES875
+  - ES876
+  - ES877
+  - ES878
+- slug: las-palmas-de-gran-canaria
+  name: Las Palmas de Gran Canaria
+  province: Las Palmas
+  province_iso: ES-GC
+  community: canarias
+  lat: 28.12722
+  lon: -15.43139
+  timezone: Atlantic/Canary
+  emma:
+  - ES120
+  - ES121
+  - ES122
+  - ES123
+  - ES124
+  - ES886
+  - ES887
+  - ES888
+  - ES889
+- slug: santa-cruz-de-tenerife
+  name: Santa Cruz de Tenerife
+  province: Santa Cruz de Tenerife
+  province_iso: ES-TF
+  community: canarias
+  lat: 28.46285
+  lon: -16.24721
+  timezone: Atlantic/Canary
+  emma:
+  - ES125
+  - ES126
+  - ES127
+  - ES128
+  - ES129
+  - ES130
+  - ES131
+  - ES132
+  - ES879
+  - ES880
+  - ES881
+  - ES882
+  - ES883
+  - ES884
+  - ES885
+- slug: santander
+  name: Santander
+  province: Cantabria
+  province_iso: ES-S
+  community: cantabria
+  lat: 43.46472
+  lon: -3.80444
+  timezone: Europe/Madrid
+  emma:
+  - ES133
+  - ES134
+  - ES135
+  - ES136
+  - ES140
+  - ES842
+- slug: albacete
+  name: Albacete
+  province: Albacete
+  province_iso: ES-AB
+  community: castilla-la-mancha
+  lat: 38.99556
+  lon: -1.85583
+  timezone: Europe/Madrid
+  emma:
+  - ES161
+  - ES162
+  - ES163
+- slug: ciudad-real
+  name: Ciudad Real
+  province: Ciudad Real
+  province_iso: ES-CR
+  community: castilla-la-mancha
+  lat: 38.98626
+  lon: -3.92907
+  timezone: Europe/Madrid
+  emma:
+  - ES164
+  - ES165
+  - ES166
+  - ES167
+- slug: cuenca
+  name: Cuenca
+  province: Cuenca
+  province_iso: ES-CU
+  community: castilla-la-mancha
+  lat: 40.07167
+  lon: -2.135
+  timezone: Europe/Madrid
+  emma:
+  - ES168
+  - ES169
+  - ES170
+- slug: guadalajara
+  name: Guadalajara
+  province: Guadalajara
+  province_iso: ES-GU
+  community: castilla-la-mancha
+  lat: 40.63333
+  lon: -3.16667
+  timezone: Europe/Madrid
+  emma:
+  - ES171
+  - ES172
+  - ES173
+- slug: toledo
+  name: Toledo
+  province: Toledo
+  province_iso: ES-TO
+  community: castilla-la-mancha
+  lat: 39.86667
+  lon: -4.03333
+  timezone: Europe/Madrid
+  emma:
+  - ES174
+  - ES175
+  - ES176
+  - ES177
+- slug: avila
+  name: Ávila
+  province: Ávila
+  province_iso: ES-AV
+  community: castilla-y-leon
+  lat: 40.65435
+  lon: -4.69622
+  timezone: Europe/Madrid
+  emma:
+  - ES137
+  - ES138
+  - ES139
+- slug: burgos
+  name: Burgos
+  province: Burgos
+  province_iso: ES-BU
+  community: castilla-y-leon
+  lat: 42.34083
+  lon: -3.69972
+  timezone: Europe/Madrid
+  emma:
+  - ES141
+  - ES142
+  - ES143
+  - ES144
+- slug: leon
+  name: León
+  province: León
+  province_iso: ES-LE
+  community: castilla-y-leon
+  lat: 42.59889
+  lon: -5.56694
+  timezone: Europe/Madrid
+  emma:
+  - ES145
+  - ES146
+  - ES147
+- slug: palencia
+  name: Palencia
+  province: Palencia
+  province_iso: ES-P
+  community: castilla-y-leon
+  lat: 42.01667
+  lon: -4.53333
+  timezone: Europe/Madrid
+  emma:
+  - ES148
+  - ES149
+- slug: salamanca
+  name: Salamanca
+  province: Salamanca
+  province_iso: ES-SA
+  community: castilla-y-leon
+  lat: 40.965
+  lon: -5.66417
+  timezone: Europe/Madrid
+  emma:
+  - ES150
+  - ES151
+  - ES152
+- slug: segovia
+  name: Segovia
+  province: Segovia
+  province_iso: ES-SG
+  community: castilla-y-leon
+  lat: 40.94806
+  lon: -4.11833
+  timezone: Europe/Madrid
+  emma:
+  - ES153
+  - ES154
+- slug: soria
+  name: Soria
+  province: Soria
+  province_iso: ES-SO
+  community: castilla-y-leon
+  lat: 41.76667
+  lon: -2.46667
+  timezone: Europe/Madrid
+  emma:
+  - ES155
+  - ES156
+  - ES157
+- slug: valladolid
+  name: Valladolid
+  province: Valladolid
+  province_iso: ES-VA
+  community: castilla-y-leon
+  lat: 41.65198
+  lon: -4.72856
+  timezone: Europe/Madrid
+  emma:
+  - ES158
+- slug: zamora
+  name: Zamora
+  province: Zamora
+  province_iso: ES-ZA
+  community: castilla-y-leon
+  lat: 41.50333
+  lon: -5.75556
+  timezone: Europe/Madrid
+  emma:
+  - ES159
+  - ES160
+- slug: barcelona
+  name: Barcelona
+  province: Barcelona
+  province_iso: ES-B
+  community: cataluna
+  lat: 41.3825
+  lon: 2.17694
+  timezone: Europe/Madrid
+  emma:
+  - ES178
+  - ES179
+  - ES180
+  - ES181
+  - ES869
+- slug: girona
+  name: Girona
+  province: Girona
+  province_iso: ES-GI
+  community: cataluna
+  lat: 41.98333
+  lon: 2.81667
+  timezone: Europe/Madrid
+  emma:
+  - ES182
+  - ES183
+  - ES184
+  - ES185
+  - ES870
+  - ES890
+- slug: lleida
+  name: Lleida
+  province: Lleida
+  province_iso: ES-L
+  community: cataluna
+  lat: 41.61667
+  lon: 0.63333
+  timezone: Europe/Madrid
+  emma:
+  - ES186
+  - ES187
+  - ES188
+- slug: tarragona
+  name: Tarragona
+  province: Tarragona
+  province_iso: ES-T
+  community: cataluna
+  lat: 41.1175
+  lon: 1.25278
+  timezone: Europe/Madrid
+  emma:
+  - ES189
+  - ES190
+  - ES191
+  - ES192
+  - ES193
+  - ES866
+  - ES867
+  - ES868
+- slug: ceuta
+  name: Ceuta
+  province: Ceuta
+  province_iso: ES-CE
+  community: ceuta
+  lat: 35.88667
+  lon: -5.3
+  timezone: Africa/Ceuta
+  emma:
+  - ES250
+  - ES853
+  - ES871
+- slug: alicante
+  name: Alicante
+  province: Alicante
+  province_iso: ES-A
+  community: comunitat-valenciana
+  lat: 38.34528
+  lon: -0.48306
+  timezone: Europe/Madrid
+  emma:
+  - ES239
+  - ES240
+  - ES241
+  - ES861
+  - ES862
+  - ES863
+- slug: castello-de-la-plana
+  name: Castelló de la Plana
+  province: Castellón
+  province_iso: ES-CS
+  community: comunitat-valenciana
+  lat: 39.98598
+  lon: -0.03744
+  timezone: Europe/Madrid
+  emma:
+  - ES242
+  - ES243
+  - ES244
+  - ES245
+  - ES864
+  - ES865
+- slug: valencia
+  name: València
+  province: Valencia
+  province_iso: ES-V
+  community: comunitat-valenciana
+  lat: 39.47
+  lon: -0.37639
+  timezone: Europe/Madrid
+  emma:
+  - ES246
+  - ES247
+  - ES248
+  - ES249
+- slug: badajoz
+  name: Badajoz
+  province: Badajoz
+  province_iso: ES-BA
+  community: extremadura
+  lat: 38.87789
+  lon: -6.97061
+  timezone: Europe/Madrid
+  emma:
+  - ES194
+  - ES195
+  - ES196
+  - ES197
+- slug: caceres
+  name: Cáceres
+  province: Cáceres
+  province_iso: ES-CC
+  community: extremadura
+  lat: 39.47306
+  lon: -6.37111
+  timezone: Europe/Madrid
+  emma:
+  - ES198
+  - ES199
+  - ES200
+  - ES201
+- slug: merida
+  name: Mérida
+  province: Badajoz
+  province_iso: ES-BA
+  community: extremadura
+  lat: 38.91583
+  lon: -6.33333
+  timezone: Europe/Madrid
+  emma:
+  - ES194
+  - ES195
+  - ES196
+  - ES197
+- slug: a-coruna
+  name: A Coruña
+  province: A Coruña
+  province_iso: ES-C
+  community: galicia
+  lat: 43.37111
+  lon: -8.39611
+  timezone: Europe/Madrid
+  emma:
+  - ES202
+  - ES203
+  - ES204
+  - ES205
+  - ES846
+  - ES847
+- slug: lugo
+  name: Lugo
+  province: Lugo
+  province_iso: ES-LU
+  community: galicia
+  lat: 43.01167
+  lon: -7.55722
+  timezone: Europe/Madrid
+  emma:
+  - ES206
+  - ES207
+  - ES208
+  - ES209
+  - ES845
+- slug: ourense
+  name: Ourense
+  province: Ourense
+  province_iso: ES-OR
+  community: galicia
+  lat: 42.33556
+  lon: -7.86406
+  timezone: Europe/Madrid
+  emma:
+  - ES210
+  - ES211
+  - ES212
+  - ES213
+  - ES214
+- slug: pontevedra
+  name: Pontevedra
+  province: Pontevedra
+  province_iso: ES-PO
+  community: galicia
+  lat: 42.43159
+  lon: -8.64367
+  timezone: Europe/Madrid
+  emma:
+  - ES215
+  - ES216
+  - ES217
+  - ES848
+  - ES849
+  - ES850
+- slug: santiago-de-compostela
+  name: Santiago de Compostela
+  province: A Coruña
+  province_iso: ES-C
+  community: galicia
+  lat: 42.88333
+  lon: -8.53333
+  timezone: Europe/Madrid
+  emma:
+  - ES202
+  - ES203
+  - ES204
+  - ES205
+  - ES846
+  - ES847
+- slug: logrono
+  name: Logroño
+  province: La Rioja
+  province_iso: ES-LO
+  community: la-rioja
+  lat: 42.46712
+  lon: -2.44541
+  timezone: Europe/Madrid
+  emma:
+  - ES237
+  - ES238
+- slug: madrid
+  name: Madrid
+  province: Madrid
+  province_iso: ES-M
+  community: madrid
+  lat: 40.41694
+  lon: -3.70333
+  timezone: Europe/Madrid
+  emma:
+  - ES218
+  - ES219
+  - ES220
+- slug: melilla
+  name: Melilla
+  province: Melilla
+  province_iso: ES-ML
+  community: melilla
+  lat: 35.29369
+  lon: -2.93833
+  timezone: Africa/Ceuta
+  emma:
+  - ES251
+  - ES872
+- slug: murcia
+  name: Murcia
+  province: Murcia
+  province_iso: ES-MU
+  community: murcia
+  lat: 37.98704
+  lon: -1.13004
+  timezone: Europe/Madrid
+  emma:
+  - ES221
+  - ES222
+  - ES223
+  - ES224
+  - ES225
+  - ES859
+  - ES860
+- slug: pamplona
+  name: Pamplona
+  province: Navarra
+  province_iso: ES-NA
+  community: navarra
+  lat: 42.81667
+  lon: -1.65
+  timezone: Europe/Madrid
+  emma:
+  - ES226
+  - ES227
+  - ES228
+  - ES229
+- slug: bilbao
+  name: Bilbao
+  province: Bizkaia
+  province_iso: ES-BI
+  community: pais-vasco
+  lat: 43.26306
+  lon: -2.935
+  timezone: Europe/Madrid
+  emma:
+  - ES235
+  - ES841
+- slug: donostia-san-sebastian
+  name: Donostia / San Sebastián
+  province: Gipuzkoa
+  province_iso: ES-SS
+  community: pais-vasco
+  lat: 43.32
+  lon: -1.98
+  timezone: Europe/Madrid
+  emma:
+  - ES233
+  - ES234
+  - ES840
+- slug: vitoria-gasteiz
+  name: Vitoria-Gasteiz
+  province: Álava
+  province_iso: ES-VI
+  community: pais-vasco
+  lat: 42.84667
+  lon: -2.67306
+  timezone: Europe/Madrid
+  emma:
+  - ES230
+  - ES231
+  - ES232
+  - ES236

@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+routes:
+  - { host: www.gdacs.org, query: { eventtype: TC }, fixture: tc.json }
+  # GDACS devuelve 404 cuando no hay eventos del tipo pedido
+  - { host: www.gdacs.org, status: 404, json: { message: "no events" } }

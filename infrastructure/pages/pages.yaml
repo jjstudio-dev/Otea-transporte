@@ -1,0 +1,135 @@
+# Edición Pages de Otea: GitHub Actions ingesta, exporta y publica (docs/ops/pages.md).
+# Las ciudades están en ciudades.yaml (generado con tools/pages_cities.py).
+
+site:
+  title: "Otea Transporte — Tu observatorio del entorno"
+  tagline: "Trenes, carreteras y cámaras, con las alertas que afectan al viaje."
+  base: /Otea-transporte/        # ruta de GitHub Pages: https://jjstudio-dev.github.io/Otea-transporte/ (distingue mayúsculas: igual que el repo)
+
+# Tema de esta edición: pages/edition.js lo lee de static.json (textos, lo que se oculta y los enlaces
+# a la familia). Se genera con ediciones.py; para cambiarlo, edita familia.yaml allí.
+edition:
+  id: transporte
+  name: Transporte
+  title: Otea Transporte
+  tagline: Trenes, carreteras y cámaras, con las alertas que afectan al viaje.
+  description: Otea Transporte — trenes en vivo, incidencias de carretera, cámaras y alertas que afectan al viaje,
+    con datos abiertos.
+  eyebrow: OTEA TRANSPORTE
+  headline: Muévete sabiendo lo que pasa en la red.
+  lead: 'Trenes de Renfe y FGC en vivo con sus retrasos, incidencias de carretera, cámaras de tráfico y las alertas
+    que afectan al viaje: avisos oficiales, nieve en la montaña, incendios, zonas inundables y apagones. Elige tu
+    ciudad y abre el mapa.'
+  covers:
+  - Trenes en vivo y puntualidad
+  - Incidencias de carretera
+  - Cámaras de tráfico
+  - Avisos oficiales
+  - Nieve en puertos de montaña
+  - Incendios cerca de la red
+  - Zonas inundables
+  - Apagones
+  landing: v2/mapa.html
+  v2:
+    title: Moverse con información
+    subtitle: Trenes, carreteras, cámaras y alertas de la red en un mapa.
+    hide:
+    - .weather-hero
+    - '#forecast'
+    - a.nav-item[href="#meteorologia"]
+    - a.nav-item[href="#clima"]
+  local_only:
+  - aviones en vivo (ADS-B) y su análisis
+  - posiciones cada minuto
+  - claves propias y API para tus apps
+  repo: https://github.com/jjstudio-dev/Otea-transporte
+  self:
+    id: transporte
+    name: Transporte
+    url: https://jjstudio-dev.github.io/Otea-transporte/
+    summary: Trenes de Renfe y FGC en vivo, incidencias de carretera, cámaras de tráfico y las alertas que afectan
+      a la red.
+  siblings:
+  - id: tiempo
+    name: Tiempo
+    url: https://jjstudio-dev.github.io/Otea-tiempo/
+    summary: Previsión de varios modelos, observaciones, aire, nieve, mar y satélite de 54 ciudades de España.
+  - id: alertas
+    name: Alertas
+    url: https://jjstudio-dev.github.io/Otea-alertas/
+    summary: Terremotos, incendios, inundaciones, ríos y embalses, nieve, espacio, apagones y radio, cerca de cada
+      ciudad.
+  parent:
+    id: global
+    name: Global
+    url: https://jjstudio-dev.github.io/Otea-global/
+    summary: Todas las capas, tus propias ubicaciones y tus claves, en tu servidor. Es el proyecto original, del
+      que cuelgan las ediciones temáticas.
+    install: https://github.com/jjstudio-dev/Otea-global#instalar
+
+# Plugins que no se ingieren en esta edición (se añaden a DT_DISABLED_PLUGINS). Los de otro tema siguen
+# en el código: activarlos aquí o instalar el proyecto completo (Otea Global) es solo cambiar esta lista.
+disabled_plugins:
+  - adsb-lol    # necesita servidor propio
+  - aemet
+  - air-watch    # necesita servidor propio
+  - aire
+  - app-api    # necesita servidor propio
+  - astro
+  - cams
+  - celestrak
+  - cems-rapid
+  - embalses
+  - emodnet-physics
+  - emsc-eq
+  - eonet
+  - espacio
+  - eumetview
+  - europa_plus    # necesita servidor propio
+  - extremos
+  - fm-emisores
+  - gdacs
+  - gibs
+  - incendios
+  - mar
+  - mareografos
+  - meshcore
+  - modelos    # necesita servidor propio
+  - ndbc
+  - nhc
+  - nowcast
+  - open-meteo
+  - rainviewer
+  - saih
+  - swpc
+  - swpc-scales
+  - usgs-eq
+
+# Tareas que no se lanzan en Pages
+skip_tasks:
+  - core.backup    # la copia es la rama data y la SQLite semanal de la Release
+
+# Ajustes de cada plugin: `pages_run.py setup` los valida y guarda como PUT /v1/admin/plugins/{id}/settings.
+# Esta edición no ingiere tiempo propio (sin Open-Meteo): el clima de «Mi ubicación» lo pide el navegador.
+plugin_settings:
+  camaras:
+    dgt: false
+    madrid: false
+    malaga: false
+
+# Privacidad (valores en privacy.local.yaml o en el secreto OTEA_PRIVACY, nunca en el repo): ningún lugar vigilado personal puede salir en el sitio ni en los datos abiertos
+# (tools/privacy_check.py). El id, el site_key y las coordenadas se buscan en todo el texto. El nombre solo
+# en los lugares vigilados (locations, static.json), porque el municipio puede salir en datos públicos ajenos
+# (calles, estaciones, incidencias) sin decir nada de nadie.
+privacy: {}                    # los lugares personales no se versionan: ver privacy.local.yaml / secreto OTEA_PRIVACY
+
+# Datos abiertos (tools/open_data.py)
+#   rama data:  datos/<tabla>/historico/<comunidad>/<ciudad>/<AAAA>.csv.gz   (antes de daily_files_from)
+#               datos/<tabla>/diario/<AAAA>/<MM>/<AAAA-MM-DD>.csv.gz          (desde daily_files_from)
+#   Releases:   predicciones del día (forecasts y forecast_issues), una Release por mes: crecen demasiado para git
+open_data:
+  git_tables: [locations, observations, events, series_points, tracks, track_points, snapshots, alerts]
+  release_tables: [forecasts, forecast_issues]
+  kv_prefixes: []
+  max_file_mb: 20
+  daily_files_from: "2026-10-01"

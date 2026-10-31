@@ -1,0 +1,57 @@
+# Catálogo de estaciones de esquí del addon nieve.
+# lat/lon: zona de la cota base (pie de pistas), contrastada con el modelo de elevación de Open-Meteo el
+# 21-10-2026. Cotas base y cima: las que publica cada estación, redondeadas. url: web oficial, donde está el parte
+# de pistas; null si no hay una fiable. Zonas: pirineo, centro-sur, norte, alpes.
+estaciones:
+  # ---------------------------------------------------------------- Pirineo y Andorra
+  - { id: baqueira, nombre: Baqueira Beret, pais: ES, zona: pirineo, lat: 42.6990, lon: 0.9330, base: 1500, cima: 2610, url: "https://www.baqueira.es" }
+  - { id: formigal, nombre: Formigal-Panticosa, pais: ES, zona: pirineo, lat: 42.7750, lon: -0.3630, base: 1510, cima: 2250, url: "https://www.aramon.com" }
+  - { id: cerler, nombre: Cerler, pais: ES, zona: pirineo, lat: 42.5880, lon: 0.5390, base: 1500, cima: 2630, url: "https://www.aramon.com" }
+  - { id: candanchu, nombre: Candanchú, pais: ES, zona: pirineo, lat: 42.7880, lon: -0.5300, base: 1530, cima: 2400, url: "https://www.candanchu.com" }
+  - { id: astun, nombre: Astún, pais: ES, zona: pirineo, lat: 42.8100, lon: -0.5050, base: 1660, cima: 2320, url: "https://www.astun.com" }
+  - { id: la-molina, nombre: La Molina, pais: ES, zona: pirineo, lat: 42.3370, lon: 1.9400, base: 1700, cima: 2540, url: "https://www.lamolina.cat" }
+  - { id: masella, nombre: Masella, pais: ES, zona: pirineo, lat: 42.3480, lon: 1.9050, base: 1600, cima: 2535, url: "https://www.masella.com" }
+  - { id: boi-taull, nombre: Boí Taüll, pais: ES, zona: pirineo, lat: 42.4760, lon: 0.8720, base: 2020, cima: 2750, url: "https://www.boitaullresort.com" }
+  - { id: port-aine, nombre: Port Ainé, pais: ES, zona: pirineo, lat: 42.4220, lon: 1.2070, base: 1650, cima: 2440, url: null }
+  - { id: espot, nombre: Espot, pais: ES, zona: pirineo, lat: 42.5620, lon: 1.0790, base: 1500, cima: 2320, url: null }
+  - { id: port-del-comte, nombre: Port del Comte, pais: ES, zona: pirineo, lat: 42.1780, lon: 1.5610, base: 1700, cima: 2400, url: null }
+  - { id: vall-de-nuria, nombre: Vall de Núria, pais: ES, zona: pirineo, lat: 42.3970, lon: 2.1530, base: 1960, cima: 2250, url: "https://www.valldenuria.cat" }
+  - { id: vallter, nombre: Vallter, pais: ES, zona: pirineo, lat: 42.4270, lon: 2.2650, base: 2150, cima: 2535, url: null }
+  - { id: grandvalira, nombre: Grandvalira, pais: AD, zona: pirineo, lat: 42.5420, lon: 1.7330, base: 1710, cima: 2640, url: "https://www.grandvalira.com" }
+  - { id: pal-arinsal, nombre: Pal Arinsal, pais: AD, zona: pirineo, lat: 42.5720, lon: 1.4840, base: 1550, cima: 2560, url: null }
+  - { id: ordino-arcalis, nombre: Ordino Arcalís, pais: AD, zona: pirineo, lat: 42.6340, lon: 1.4920, base: 1940, cima: 2625, url: null }
+  - { id: saint-lary, nombre: Saint-Lary-Soulan, pais: FR, zona: pirineo, lat: 42.8126, lon: 0.2947, base: 1680, cima: 2515, url: null }
+  - { id: font-romeu, nombre: Font-Romeu Pyrénées 2000, pais: FR, zona: pirineo, lat: 42.5250, lon: 2.0430, base: 1750, cima: 2213, url: null }
+  # ---------------------------------------------------------------- Sierra Nevada y centro
+  - { id: sierra-nevada, nombre: Sierra Nevada, pais: ES, zona: centro-sur, lat: 37.0956, lon: -3.3973, base: 2100, cima: 3300, url: "https://sierranevada.es" }
+  - { id: navacerrada, nombre: Puerto de Navacerrada, pais: ES, zona: centro-sur, lat: 40.7840, lon: -4.0110, base: 1700, cima: 2200, url: null }
+  - { id: valdesqui, nombre: Valdesquí, pais: ES, zona: centro-sur, lat: 40.8000, lon: -3.9640, base: 1860, cima: 2280, url: "https://www.valdesqui.es" }
+  - { id: la-pinilla, nombre: La Pinilla, pais: ES, zona: centro-sur, lat: 41.2030, lon: -3.4760, base: 1500, cima: 2270, url: "https://www.lapinilla.es" }
+  - { id: la-covatilla, nombre: La Covatilla, pais: ES, zona: centro-sur, lat: 40.3567, lon: -5.6902, base: 1990, cima: 2360, url: null }
+  - { id: javalambre, nombre: Javalambre, pais: ES, zona: centro-sur, lat: 40.1010, lon: -1.0150, base: 1650, cima: 2000, url: "https://www.aramon.com" }
+  - { id: valdelinares, nombre: Valdelinares, pais: ES, zona: centro-sur, lat: 40.3900, lon: -0.6050, base: 1700, cima: 2020, url: "https://www.aramon.com" }
+  # ---------------------------------------------------------------- Norte y cordillera Cantábrica
+  - { id: alto-campoo, nombre: Alto Campoo, pais: ES, zona: norte, lat: 43.0350, lon: -4.3850, base: 1650, cima: 2125, url: null }
+  - { id: valgrande-pajares, nombre: Valgrande-Pajares, pais: ES, zona: norte, lat: 42.9744, lon: -5.7776, base: 1350, cima: 1870, url: null }
+  - { id: fuentes-de-invierno, nombre: Fuentes de Invierno, pais: ES, zona: norte, lat: 43.0700, lon: -5.4220, base: 1500, cima: 1950, url: null }
+  - { id: san-isidro, nombre: San Isidro, pais: ES, zona: norte, lat: 43.0590, lon: -5.3640, base: 1500, cima: 2100, url: null }
+  - { id: leitariegos, nombre: Leitariegos, pais: ES, zona: norte, lat: 42.9970, lon: -6.4140, base: 1500, cima: 1800, url: null }
+  - { id: manzaneda, nombre: Manzaneda, pais: ES, zona: norte, lat: 42.2770, lon: -7.2930, base: 1500, cima: 1780, url: null }
+  - { id: valdezcaray, nombre: Valdezcaray, pais: ES, zona: norte, lat: 42.2540, lon: -2.9760, base: 1530, cima: 2125, url: null }
+  # ---------------------------------------------------------------- Alpes
+  - { id: val-thorens, nombre: Val Thorens (3 Vallées), pais: FR, zona: alpes, lat: 45.2980, lon: 6.5800, base: 2300, cima: 3230, url: "https://www.valthorens.com" }
+  - { id: tignes, nombre: "Tignes-Val d'Isère", pais: FR, zona: alpes, lat: 45.4680, lon: 6.9060, base: 1550, cima: 3456, url: null }
+  - { id: chamonix, nombre: Chamonix, pais: FR, zona: alpes, lat: 45.9237, lon: 6.8694, base: 1035, cima: 3842, url: "https://www.chamonix.com" }
+  - { id: les-deux-alpes, nombre: Les 2 Alpes, pais: FR, zona: alpes, lat: 45.0080, lon: 6.1220, base: 1300, cima: 3600, url: null }
+  - { id: alpe-d-huez, nombre: "Alpe d'Huez", pais: FR, zona: alpes, lat: 45.0920, lon: 6.0700, base: 1250, cima: 3330, url: null }
+  - { id: zermatt, nombre: Zermatt-Cervinia, pais: CH, zona: alpes, lat: 46.0207, lon: 7.7491, base: 1620, cima: 3883, url: "https://www.zermatt.ch" }
+  - { id: verbier, nombre: Verbier (4 Vallées), pais: CH, zona: alpes, lat: 46.0961, lon: 7.2286, base: 1500, cima: 3330, url: "https://www.verbier.ch" }
+  - { id: davos, nombre: Davos Klosters, pais: CH, zona: alpes, lat: 46.8027, lon: 9.8360, base: 1560, cima: 2844, url: "https://www.davos.ch" }
+  - { id: st-anton, nombre: St. Anton am Arlberg, pais: AT, zona: alpes, lat: 47.1297, lon: 10.2683, base: 1300, cima: 2811, url: null }
+  - { id: ischgl, nombre: Ischgl, pais: AT, zona: alpes, lat: 47.0120, lon: 10.2930, base: 1400, cima: 2872, url: "https://www.ischgl.com" }
+  - { id: soelden, nombre: Sölden, pais: AT, zona: alpes, lat: 46.9655, lon: 11.0076, base: 1350, cima: 3340, url: "https://www.soelden.com" }
+  - { id: hintertux, nombre: Glaciar de Hintertux, pais: AT, zona: alpes, lat: 47.1060, lon: 11.6810, base: 1500, cima: 3250, url: null }
+  - { id: kitzbuehel, nombre: Kitzbühel, pais: AT, zona: alpes, lat: 47.4467, lon: 12.3925, base: 800, cima: 2000, url: null }
+  - { id: cortina, nombre: "Cortina d'Ampezzo", pais: IT, zona: alpes, lat: 46.5405, lon: 12.1357, base: 1224, cima: 2930, url: null }
+  - { id: val-gardena, nombre: Val Gardena, pais: IT, zona: alpes, lat: 46.5560, lon: 11.7620, base: 1236, cima: 2518, url: "https://www.valgardena.it" }
+  - { id: livigno, nombre: Livigno, pais: IT, zona: alpes, lat: 46.5380, lon: 10.1350, base: 1816, cima: 2798, url: null }

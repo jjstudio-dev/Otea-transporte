@@ -1,0 +1,8 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Patrón de dos pasos de AEMET: la API devuelve una URL temporal 'datos' que se descarga después.
+routes:
+  - { host: opendata.aemet.es, path: /opendata/sh/, fixture: SINTETICA_observacion_convencional.json }
+  - host: opendata.aemet.es
+    path: /opendata/api/
+    json: { estado: 200, descripcion: exito, datos: "https://opendata.aemet.es/opendata/sh/replay" }

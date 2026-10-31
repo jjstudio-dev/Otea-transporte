@@ -1,0 +1,117 @@
+{
+ "$id": "https://dash-tiempo.local/schemas/position.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Objeto móvil: avión (ICAO hex), barco (MMSI), satélite (NORAD), globo o nodo de malla.",
+ "properties": {
+  "alt_m": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Alt M"
+  },
+  "at": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "At",
+   "type": "string"
+  },
+  "heading_deg": {
+   "anyOf": [
+    {
+     "maximum": 360,
+     "minimum": 0,
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Heading Deg"
+  },
+  "label": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Label"
+  },
+  "lat": {
+   "maximum": 90,
+   "minimum": -90,
+   "title": "Lat",
+   "type": "number"
+  },
+  "lon": {
+   "maximum": 180,
+   "minimum": -180,
+   "title": "Lon",
+   "type": "number"
+  },
+  "object_id": {
+   "maxLength": 64,
+   "minLength": 1,
+   "title": "Object Id",
+   "type": "string"
+  },
+  "object_type": {
+   "enum": [
+    "aircraft",
+    "vessel",
+    "satellite",
+    "balloon",
+    "mesh_node"
+   ],
+   "title": "Object Type",
+   "type": "string"
+  },
+  "properties": {
+   "additionalProperties": true,
+   "default": {},
+   "title": "Properties",
+   "type": "object"
+  },
+  "source": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Source",
+   "type": "string"
+  },
+  "speed_ms": {
+   "anyOf": [
+    {
+     "minimum": 0,
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Speed Ms"
+  }
+ },
+ "required": [
+  "source",
+  "object_type",
+  "object_id",
+  "at",
+  "lat",
+  "lon"
+ ],
+ "title": "PositionIn",
+ "type": "object"
+}

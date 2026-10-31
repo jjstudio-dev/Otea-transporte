@@ -1,0 +1,21 @@
+id: meteoalarm
+name: Meteoalarm (avisos oficiales de AEMET y Europa)
+version: 0.2.0
+core_api: ">=1.12,<2.0"
+category: weather
+description: >
+  Avisos meteorológicos oficiales vigentes y próximos (lluvia, viento, tormentas, nieve, calor, frío,
+  costeros, aludes…) con su nivel amarillo, naranja o rojo y su zona EMMA_ID. En España son los de AEMET.
+  Cada hora, en /v1/alerts (motor C-CAP).
+provides:
+  connectors: [warnings]
+  routes: false
+  widgets: [alerts]
+requires: { network: internet }
+permissions: { allowed_hosts: [feeds.meteoalarm.org] }
+offline: cached
+attribution: "MeteoAlarm (EUMETNET) · AEMET"
+freshness:
+  warnings: { fresh: 7200, stale: 21600 }
+web: { entry: web/index.js }
+coverage: { scope: countries, countries: [ES], label: "España (feed de Meteoalarm/AEMET; se pueden añadir países)" }

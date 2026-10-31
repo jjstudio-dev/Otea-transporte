@@ -1,0 +1,51 @@
+id: gibs
+name: NASA GIBS (satélite diario)
+version: 0.2.0
+category: imagery
+description: Relieve Blue Marble, color real VIIRS/MODIS del día anterior, banda nocturna (apagones), Black Marble, lluvia IMERG cada 30 min, temperatura del mar, aerosoles/calima y nieve.
+requires: { network: internet }
+permissions: { allowed_hosts: [gibs.earthdata.nasa.gov] }
+offline: cached
+attribution: "NASA GIBS / EOSDIS"
+
+tile_layers:
+  - { id: gibs.bluemarble, title: "Relieve y batimetría (Blue Marble)", group: base, kind: xyz, max_zoom: 8,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
+      ttl_s: 31536000, attribution: "NASA Blue Marble" }
+  - { id: gibs.viirs_noaa20, title: "Satélite del día (VIIRS NOAA-20, 250 m)", group: satellite, kind: xyz, max_zoom: 9,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_NOAA20_CorrectedReflectance_TrueColor/default/{time}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, attribution: "NASA GIBS (VIIRS NOAA-20)" }
+  - { id: gibs.modis_terra, title: "Satélite del día (MODIS Terra)", group: satellite, kind: xyz, max_zoom: 9,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/{time}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, attribution: "NASA GIBS (MODIS Terra)" }
+  - { id: gibs.night, title: "Luces de noche (VIIRS Day/Night Band, apagones)", group: satellite, kind: xyz, max_zoom: 8,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_SNPP_DayNightBand_At_Sensor_Radiance/default/{time}/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, attribution: "NASA GIBS (VIIRS DNB)" }
+  - { id: gibs.blackmarble, title: "Black Marble (luces de referencia 2016)", group: satellite, kind: xyz, max_zoom: 8,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",
+      ttl_s: 31536000, attribution: "NASA Black Marble" }
+  # Verificado el 2026-10-20 en el GetCapabilities de epsg3857/best (formato, TileMatrixSet y retraso real)
+  - { id: gibs.imerg_30min, title: "Lluvia por satélite (GPM IMERG, 30 min)", group: precip, kind: xyz, max_zoom: 6,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/IMERG_Precipitation_Rate_30min/default/{time}/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png",
+      time: datetime, time_step_s: 1800, time_lag_s: 18000, ttl_s: 2592000, opacity: 0.8,
+      attribution: "NASA GIBS (GPM IMERG Early, mm/h estimados)" }
+  - { id: gibs.sst, title: "Temperatura del mar (GHRSST MUR)", group: ocean, kind: xyz, max_zoom: 7,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GHRSST_L4_MUR_Sea_Surface_Temperature/default/{time}/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 172800, ttl_s: 2592000, opacity: 0.8,
+      attribution: "NASA GIBS (GHRSST MUR L4, JPL)" }
+  - { id: gibs.sst_anomaly, title: "Anomalía de temperatura del mar (GHRSST MUR)", group: ocean, kind: xyz, max_zoom: 7,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies/default/{time}/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 172800, ttl_s: 2592000, opacity: 0.8,
+      attribution: "NASA GIBS (GHRSST MUR L4, JPL)" }
+  - { id: gibs.aod, title: "Aerosoles y calima (MODIS AOD)", group: air, kind: xyz, max_zoom: 6,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Combined_Value_Added_AOD/default/{time}/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, opacity: 0.7,
+      attribution: "NASA GIBS (MODIS Terra+Aqua AOD)" }
+  - { id: gibs.aerosol_index, title: "Índice de aerosoles: humo y polvo (OMPS)", group: air, kind: xyz, max_zoom: 6,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/OMPS_Aerosol_Index/default/{time}/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, opacity: 0.7,
+      attribution: "NASA GIBS (Suomi NPP OMPS)" }
+  - { id: gibs.snow, title: "Cobertura de nieve (VIIRS NOAA-20)", group: snow, kind: xyz, max_zoom: 8,
+      url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_NOAA20_NDSI_Snow_Cover/default/{time}/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",
+      time: date, time_step_s: 86400, time_lag_s: 86400, ttl_s: 2592000, opacity: 0.8,
+      attribution: "NASA GIBS (VIIRS NOAA-20 NDSI)" }

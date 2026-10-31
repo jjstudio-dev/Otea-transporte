@@ -1,0 +1,23 @@
+id: incendios
+name: Incendios (riesgo EFFIS e incendio hacia ti)
+version: 0.1.0
+category: hazards
+core_api: ">=1.12,<2.0"
+description: >
+  Índice meteorológico de peligro de incendio (FWI) del día y áreas quemadas de la temporada del Sistema Europeo de
+  Información de Incendios Forestales (EFFIS, Copernicus) en el mapa. En «Lo importante cerca», el foco de FIRMS más
+  cercano de las últimas 24 h y si el viento previsto lo empuja hacia la ubicación. Usa los focos del addon firms y
+  el viento del addon open-meteo.
+requires: { network: internet }
+permissions: { allowed_hosts: [maps.effis.emergency.copernicus.eu] }
+offline: cached
+attribution: "EFFIS · Copernicus Emergency Management Service"
+coverage: { scope: bbox, bbox: [-25.0, 25.0, 45.0, 72.0], label: "Europa y Mediterráneo (EFFIS)" }
+tile_layers:
+  - { id: incendios.fwi, title: "Peligro meteorológico de incendio (FWI, EFFIS)", group: alerts, kind: wms, tile_size: 512,
+      max_zoom: 9, url: "https://maps.effis.emergency.copernicus.eu/effis", wms_layers: mf010.fwi,
+      wms_version: "1.1.1", time: date, time_step_s: 86400, ttl_s: 86400, attribution: "EFFIS · Copernicus",
+      opacity: 0.6 }
+  - { id: incendios.quemado, title: "Áreas quemadas de la temporada (EFFIS)", group: alerts, kind: wms, tile_size: 512,
+      max_zoom: 14, url: "https://maps.effis.emergency.copernicus.eu/effis", wms_layers: modis.ba.poly.season,
+      wms_version: "1.1.1", ttl_s: 21600, attribution: "EFFIS · Copernicus", opacity: 0.85 }

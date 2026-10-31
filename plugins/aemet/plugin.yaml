@@ -1,0 +1,27 @@
+id: aemet
+name: AEMET OpenData
+version: 0.2.0
+core_api: ">=1.12,<2.0"
+category: weather
+description: >
+  Observación real horaria de ~900 estaciones de AEMET (temperatura, humedad, lluvia, viento, presión,
+  nieve…). Base de la verificación de modelos. Pendiente: avisos CAP, radar y rayos.
+provides: { connectors: [observacion_convencional], routes: true, route_scope: read:weather }
+requires:
+  network: internet
+  secrets: [aemet_api_key]
+# El core avisa antes de que caduque. La fecha sale de la propia key (JWT `exp`); si no la trae, se
+# estima con lifetime_days desde que se guardó. Desde el 16-07-2026 caducan a los 3 meses y no se renuevan solas.
+secrets_info:
+  aemet_api_key:
+    label: AEMET OpenData
+    renew_url: https://opendata.aemet.es/centrodedescargas/altaUsuario
+    lifetime_days: 90
+    notes: "Llega por correo al pedirla. Las keys antiguas sin caducidad se retiran desde el 15-10-2026."
+permissions: { allowed_hosts: [opendata.aemet.es] }
+offline: cached
+attribution: "Fuente: AEMET"
+# TTL de frescura: observación horaria
+freshness:
+  observacion_convencional: { fresh: 5400, stale: 21600 }
+coverage: { scope: countries, countries: [ES], label: "España (estaciones de AEMET)" }

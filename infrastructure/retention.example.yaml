@@ -1,0 +1,33 @@
+# Retención por tabla. Cópialo como retention.yaml en la carpeta de configuración
+# (%LOCALAPPDATA%\DashTiempo\config o ~/.local/share/dash-tiempo/config), en la carpeta de datos
+# (/app/data en Docker, el único volumen escribible) o donde indique DT_RETENTION_FILE.
+# Compruébalo con `dash-tiempo doctor` y `GET /v1/retention`.
+#
+# Por defecto se guarda TODO (b). Solo hay estas reglas de serie:
+#   track_points    30 días (DT_SQLITE_TRACK_RETENTION_DAYS)
+#   ingest_runs     90 días
+#   snapshots       30 días después de caducar
+#   forecasts y forecast_issues: sacrificables a 365 días (solo si el disco pasa de act_used)
+#
+# Una tabla de este fichero sustituye a su regla por defecto.
+#   keep_days:         se purga cada noche lo anterior a N días (null = indefinido)
+#   sacrificable_days: solo cuando el disco pasa de act_used, se purga lo anterior a N días
+# Tablas: observations, forecasts, forecast_issues, events, series_points, track_points, ingest_runs, snapshots.
+# Las purgas no se propagan por el cursor de sincronización (/v1/x/app-api/sync): solo desaparecen filas viejas.
+
+tables:
+  track_points:    { keep_days: 30 }
+  ingest_runs:     { keep_days: 90 }
+  snapshots:       { keep_days: 30 }
+  forecasts:       { keep_days: null, sacrificable_days: 365 }
+  forecast_issues: { keep_days: null, sacrificable_days: 365 }
+  # observations:  { keep_days: null }           # el historial ERA5 desde 1940 ocupa poco: déjalo
+  # events:        { keep_days: null, sacrificable_days: 3650 }
+
+# Tope de la caché de teselas (data/tiles). Cada noche se borran las más antiguas hasta bajar de aquí;
+# con el disco por encima de act_used, hasta la mitad. null = sin tope.
+tiles: { max_gb: 5 }
+
+# Fracción USADA del disco de datos: warn avisa (doctor, /v1/ready, bus disk.state_changed);
+# act aplica las reglas sacrificables. Por encima del 97 % (o < 200 MB libres) /v1/ready responde 503.
+disk: { warn_used: 0.75, act_used: 0.90 }

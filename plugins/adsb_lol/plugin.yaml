@@ -1,0 +1,24 @@
+id: adsb-lol
+name: Aviones (adsb.lol)
+version: 0.2.0
+core_api: ">=1.12,<2.0"
+category: tracking
+description: >
+  Aviones en vivo sobre la Península, Baleares, Estrecho y Canarias, con el ritmo que permite el cupo de
+  api.adsb.lol (500 peticiones al día por IP el 21-10-2026: unos 11 min entre sondeos). Guarda todas las
+  posiciones, marca militares (dbFlags) e integridad GNSS degradada, y calcula métricas por región.
+  Rutas origen→destino de adsbdb solo en caché (sus términos prohíben almacenarlas).
+provides:
+  connectors: [positions]
+  routes: true
+  route_scope: read:tracks
+requires: { network: internet }
+permissions: { allowed_hosts: [api.adsb.lol, api.adsbdb.com] }
+offline: none
+attribution: "adsb.lol (ODbL)"
+# TTL de frescura: el intervalo depende del cupo (de 1 a ~12 min)
+freshness:
+  adsb.lol/positions: { fresh: 900, stale: 3600 }
+# Parte web en tiempo de ejecución: capas y widgets
+web: { entry: web/index.js }
+coverage: { scope: bbox, bbox: [-12.0, 25.0, 6.5, 45.0], label: "Península, Baleares y Canarias" }

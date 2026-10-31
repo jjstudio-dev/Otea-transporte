@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otea · Mapa</title>
+  <link rel="stylesheet" href="vendor/cesium-1.120.0/Widgets/widgets.css">
+  <link rel="stylesheet" href="vendor/maplibre-gl-5.0.0/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+<div id="view3d" role="application" aria-label="Mapa 3D"></div>
+<div id="view2d" class="hidden" role="application" aria-label="Mapa 2D"></div>
+
+<aside id="controls" class="mpanel" aria-label="Capas del mapa">
+  <div class="mhead"><h1>Otea <small>· <a href="index.html">panel</a></small></h1>
+    <button id="panelToggle" aria-expanded="true" aria-controls="controlsBody">Capas</button></div>
+  <div id="controlsBody">
+    <div class="seg" id="viewSeg"><button data-v="3d" class="on">3D Cesium</button><button data-v="2d">2D MapLibre</button></div>
+    <h3>Base</h3>
+    <div class="seg" id="profileSeg" role="group" aria-label="Perfil del mapa base"><button data-p="satelite">Satélite</button>
+      <button data-p="terreno">Terreno</button><button data-p="claro">Mapa claro</button></div>
+    <small id="profileNote"></small>
+    <div class="seg" id="yearSeg" role="group" aria-label="Año del mosaico Sentinel-2" hidden></div>
+    <details class="mgroup" id="qualityGroup"><summary>Calidad y detalle</summary>
+      <div class="seg" id="qualitySeg" role="group" aria-label="Calidad del mapa"><button data-q="balanced">Automática</button>
+        <button data-q="battery">Ahorro</button><button data-q="max">Alta</button></div>
+      <small id="qualityNote" class="mnote"></small>
+      <div class="lyr"><input type="checkbox" id="detailChk"><label for="detailChk">Ortofoto PNOA de cerca (España)</label></div>
+      <small id="detailNote" class="mnote"></small>
+    </details>
+    <div id="layerList"></div>
+    <div class="row" style="margin-top:6px"><button id="playBtn">▶ Animar</button><small id="playInfo"></small></div>
+    <details class="mgroup" id="ovGroup" open><summary>Sobre el mapa <span class="n" id="ovCount"></span></summary>
+      <div id="overlayList"></div></details>
+    <details class="mgroup only3d" id="extraGroup"><summary>Sensor y ciudades 3D</summary>
+      <h3>Modo de sensor</h3>
+      <div class="seg" id="sensorSeg"><button data-s="none" class="on">Normal</button><button data-s="nvg">NVG</button>
+        <button data-s="flir">FLIR</button><button data-s="crt">CRT</button></div>
+      <h3>Ciudades 3D (Google, token Cesium ion)</h3>
+      <input type="text" id="ionToken" placeholder="Token de Cesium ion (opcional)" aria-label="Token de Cesium ion" style="width:100%">
+    </details>
+    <p><small id="status" role="status"></small></p>
+  </div>
+</aside>
+
+<aside id="info" class="mpanel empty" aria-label="Detalle" aria-live="polite"><div class="mhead"><h3>Detalle</h3>
+  <button class="mclose" id="infoClose" aria-label="Cerrar el detalle y quitar la selección">✕</button></div>
+  <div id="infoBody" class="muted">Haz clic en el mapa, un avión, un terremoto o un satélite.</div></aside>
+<div id="mapTools" role="toolbar" aria-label="Navegación del mapa">
+  <button id="goWorld" title="Ver el mundo entero">Mundo</button>
+  <button id="goHome" title="Ir a tu primera ubicación">Mi zona</button>
+  <button id="goNorth" title="Orientar al norte"><span class="needle" aria-hidden="true">▲</span> Norte</button>
+  <a id="goAr" class="btn" href="ar.html" title="Ver el cielo con la cámara: Sol, Luna, ISS y viento">Cielo AR</a>
+</div>
+<div id="timeChip" role="status" aria-live="off" hidden></div>
+<div id="imageryNote" role="status" aria-live="off" hidden></div>
+<div id="attrib"></div>
+
+<!-- Librerías propias del repositorio (THIRD_PARTY_NOTICES.md): nada se carga de un CDN -->
+<script src="js/vendor-config.js"></script>
+<script src="vendor/cesium-1.120.0/Cesium.js"></script>
+<script src="vendor/maplibre-gl-5.0.0/maplibre-gl-csp.js"></script>
+<script src="vendor/satellite.js-5.0.0/satellite.min.js"></script>
+<script type="module" src="js/map.js"></script>
+</body>
+</html>

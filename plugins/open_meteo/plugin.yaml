@@ -1,0 +1,47 @@
+id: open-meteo
+name: Open-Meteo
+version: 0.5.0
+core_api: ">=1.12,<2.0"
+category: weather
+description: >
+  Tiempo actual, previsión de 8 modelos (ECMWF IFS y AIFS, ICON-EU, GFS, AROME HD, ARPEGE, UKMO,
+  best_match) guardando cada emisión nueva, aire y polen (CAMS), histórico ERA5 diario desde 1940 y
+  horario del último año, caudal de ríos GloFAS (Flood API) y geocodificación. El mar (oleaje, mareas y
+  corrientes) está en el addon `mar`.
+provides:
+  connectors: [current, forecast, air_quality, archive, flood, geocoding]
+  routes: true
+  route_scope: read:weather
+  widgets: [now, forecast, air, cape, history]
+requires:
+  network: internet
+permissions:
+  allowed_hosts:
+    - api.open-meteo.com
+    - archive-api.open-meteo.com
+    - air-quality-api.open-meteo.com
+    - geocoding-api.open-meteo.com
+    - flood-api.open-meteo.com
+offline: cached
+license_policies: [CC-BY-4.0]
+attribution: "Weather data by Open-Meteo.com"
+# TTL de frescura, en segundos
+freshness:
+  current: { fresh: 900, stale: 3600 }
+  air_quality: { fresh: 3600, stale: 21600 }
+  forecast: { fresh: 3600, stale: 21600 }
+  archive: { fresh: 172800, stale: 604800 }
+  flood: { fresh: 172800, stale: 432000 }
+# Parte web en tiempo de ejecución: capas y widgets
+web: { entry: web/index.js }
+# Ritmo y cuota. Por defecto, lo de siempre; la edición Pages (54 ciudades) los baja en su pages.yaml
+settings:
+  current_every_min: { type: integer, label: "Tiempo actual: cada", unit: min, default: 15, min: 15, max: 1440 }
+  forecast_every_min: { type: integer, label: "Previsión: cada", unit: min, default: 60, min: 60, max: 1440 }
+  air_every_min: { type: integer, label: "Aire y polen: cada", unit: min, default: 60, min: 60, max: 1440 }
+  models: { type: string, label: "Modelos de previsión", default: "",
+            help: "Separados por comas (p. ej. best_match,ecmwf_ifs025,icon_eu). Vacío: los 8" }
+  backfill_every_min: { type: integer, label: "Histórico ERA5: comprobar cada", unit: min, default: 1440,
+                        min: 60, max: 10080 }
+  backfill_daily_budget: { type: integer, label: "Histórico ERA5: presupuesto diario", unit: llamadas ponderadas,
+                           default: 0, min: 0, max: 10000, help: "0: sin límite. Al agotarlo sigue al día siguiente" }

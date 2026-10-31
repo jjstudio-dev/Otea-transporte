@@ -1,0 +1,3 @@
+# Este plugin no hace peticiones: analiza la lista de aviones que publican las fuentes ADS-B.
+# adsb_lol_point_madrid.json es una respuesta real de adsb.lol (19-10-2026), copia de plugins/adsb_lol/fixtures.
+routes: []

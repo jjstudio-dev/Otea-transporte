@@ -1,0 +1,38 @@
+{
+  "head" : {
+    "vars" : [ "pop", "popDate", "area", "ele", "image", "descr" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "840792"
+      },
+      "popDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "134.65"
+      },
+      "ele" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "image" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Vue%20sur%20la%20ville%20depuis%20la%20Tour%20du%20Miguelete%20%288277318710%29.jpg"
+      },
+      "descr" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "ciudad y municipio de España, capital de la Comunidad Valenciana"
+      }
+    } ]
+  }
+}

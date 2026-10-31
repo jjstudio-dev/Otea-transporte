@@ -1,0 +1,37 @@
+id: eonet
+name: NASA EONET
+version: 0.1.0
+category: hazards
+description: Eventos naturales abiertos en el mundo (incendios, tormentas, volcanes, hielo, polvo…).
+requires: { network: internet }
+permissions: { allowed_hosts: [eonet.gsfc.nasa.gov] }
+offline: cached
+attribution: "NASA EONET"
+
+components:
+  - id: open
+    kind: events
+    schedule: "*/30 * * * *"
+    run_on_start: true
+    request:
+      url: "https://eonet.gsfc.nasa.gov/api/v3/events/geojson"
+      params: { status: open, days: 60 }
+    items: features
+    map:
+      external_id: { template: "{properties.id}-{properties.date}" }   # un evento tiene una posición por fecha
+      type:
+        path: properties.categories[0].id
+        map: { wildfires: fire, volcanoes: volcano, severeStorms: storm, floods: flood, earthquakes: earthquake,
+               drought: drought, dustHaze: dust, seaLakeIce: ice, landslides: landslide, snow: snow,
+               tempExtremes: temperature, manmade: manmade, waterColor: water }
+        default: other
+      title: properties.title
+      magnitude: properties.magnitudeValue
+      magnitude_unit: properties.magnitudeUnit
+      lon: geometry.coordinates[0]
+      lat: geometry.coordinates[1]
+      # Algunos eventos (icebergs, polígonos) traen geometryDates en lugar de date
+      started_at: { paths: [properties.date, "properties.geometryDates[0]"], format: iso }
+      url: properties.link
+      geometry: geometry
+    properties: { event_id: properties.id, category: "properties.categories[0].title", source: "properties.sources[0].id" }

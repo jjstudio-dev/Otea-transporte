@@ -1,0 +1,618 @@
+{
+ "source": "Turisme Comunitat Valenciana",
+ "url": "https://www.comunitatvalenciana.com/es/webcams",
+ "generated": "2026-10-29",
+ "count": 61,
+ "cameras": [
+  {
+   "id": "cv-ademuz-1",
+   "name": "Ademuz",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 40.06086,
+   "lon": -1.285808,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/ademuz/webcams/ademuz-1"
+  },
+  {
+   "id": "cv-albaida-1",
+   "name": "Albaida",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.8417,
+   "lon": -0.51951,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/albaida/webcams/albaida-1"
+  },
+  {
+   "id": "cv-alcala-de-xivert-alcossebre-1",
+   "name": "Alcalà de Xivert / Alcossebre",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.25235,
+   "lon": 0.285959,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/alcala-de-xivert-alcossebre/webcams/alcala-de-xivert-alcossebre-1"
+  },
+  {
+   "id": "cv-alcoy-1",
+   "name": "Alcoi / Alcoy",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.69763,
+   "lon": -0.473099,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/alcoi-alcoy/webcams/alcoy-1"
+  },
+  {
+   "id": "cv-alicante-centro",
+   "name": "Alicante Centro",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.34497,
+   "lon": -0.4811,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/alacant-alicante/webcams/alicante-centro"
+  },
+  {
+   "id": "cv-alicante-explanada",
+   "name": "Alicante Explanada",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.34308,
+   "lon": -0.48406,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/alacant-alicante/webcams/alicante-explanada"
+  },
+  {
+   "id": "cv-alicante-puerto",
+   "name": "Alicante Puerto",
+   "kind": "puerto",
+   "province": "Alicante",
+   "lat": 38.34393,
+   "lon": -0.479107,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/alacant-alicante/webcams/alicante-puerto"
+  },
+  {
+   "id": "cv-altea-maritimo",
+   "name": "Altea Marítimo",
+   "kind": "puerto",
+   "province": "Alicante",
+   "lat": 38.59749,
+   "lon": -0.049401,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/altea/webcams/altea-maritimo"
+  },
+  {
+   "id": "cv-altea-villa-gadea",
+   "name": "ALTEA - HOTEL SH VILLA GADEA",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.62062,
+   "lon": -0.026618,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/altea/webcams/altea-villa-gadea"
+  },
+  {
+   "id": "cv-benicarlo-1",
+   "name": "Benicarló",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.41293,
+   "lon": 0.43161,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/benicarlo/webcams/benicarlo-1"
+  },
+  {
+   "id": "cv-benicassim-palasiet",
+   "name": "BENICÀSSIM PALASIET",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.05699,
+   "lon": 0.08892,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/benicassim-benicasim/webcams/benicassim-palasiet"
+  },
+  {
+   "id": "cv-benicassim-vela",
+   "name": "Benicàssim (Vela)",
+   "kind": "playa",
+   "province": "Castellón",
+   "lat": 40.04507,
+   "lon": 0.063676,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/benicassim-benicasim/webcams/benicassim-vela"
+  },
+  {
+   "id": "cv-benidorm-playa-de-levante",
+   "name": "Benidorm: Webcam en Playa de Levante",
+   "kind": "playa",
+   "province": "Alicante",
+   "lat": 38.5348,
+   "lon": -0.130012,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/benidorm/webcams/benidorm-playa-de-levante"
+  },
+  {
+   "id": "cv-benissa-1",
+   "name": "Benissa",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.65931,
+   "lon": 0.085166,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/benissa/webcams/benissa-1"
+  },
+  {
+   "id": "cv-bocairent-1",
+   "name": "Bocairent",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.76786,
+   "lon": -0.60973,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/bocairent/webcams/bocairent-1"
+  },
+  {
+   "id": "cv-borriol-1",
+   "name": "Borriol",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.03731,
+   "lon": -0.052528,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/borriol/webcams/borriol-1"
+  },
+  {
+   "id": "cv-bunyol",
+   "name": "Buñol",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.41824,
+   "lon": -0.79066,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/bunol/webcams/bunyol"
+  },
+  {
+   "id": "cv-burriana",
+   "name": "Burriana",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 39.85858,
+   "lon": -0.069566,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/borriana-burriana/webcams/burriana"
+  },
+  {
+   "id": "cv-callosa-d-en-sarria",
+   "name": "Callosa d'en Sarrià",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.65229,
+   "lon": -0.122121,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/callosa-den-sarria/webcams/callosa-d-en-sarria"
+  },
+  {
+   "id": "cv-calp-club-nautico",
+   "name": "Calp (Club Náutico)",
+   "kind": "puerto",
+   "province": "Alicante",
+   "lat": 38.63861,
+   "lon": 0.071572,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/calp/webcams/calp-club-nautico"
+  },
+  {
+   "id": "cv-calp-playa-de-la-fossa",
+   "name": "Calp Playa de la Fossa",
+   "kind": "playa",
+   "province": "Alicante",
+   "lat": 38.64872,
+   "lon": 0.075016,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/calp/webcams/calp-playa-de-la-fossa"
+  },
+  {
+   "id": "cv-canet-d-en-berenguer",
+   "name": "Canet d'en Berenguer",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.67973,
+   "lon": -0.203431,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/canet-den-berenguer/webcams/canet-d-en-berenguer"
+  },
+  {
+   "id": "cv-castillo-de-cullera-1",
+   "name": "CASTILLO DE CULLERA",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.16641,
+   "lon": -0.25008,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/cullera/webcams/castillo-de-cullera-1"
+  },
+  {
+   "id": "cv-denia-puerto",
+   "name": "Dénia Puerto",
+   "kind": "puerto",
+   "province": "Alicante",
+   "lat": 38.84105,
+   "lon": 0.114176,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/denia/webcams/denia-puerto"
+  },
+  {
+   "id": "cv-el-campello-1",
+   "name": "El Campello",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.4288,
+   "lon": -0.388706,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/el-campello/webcams/el-campello-1"
+  },
+  {
+   "id": "cv-el-castell-de-guadalest-1",
+   "name": "El Castell de Guadalest",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.67623,
+   "lon": -0.19843,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/el-castell-de-guadalest/webcams/el-castell-de-guadalest-1"
+  },
+  {
+   "id": "cv-el-grao-de-castellon",
+   "name": "El Grao de Castellón: Descúbrelo",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 39.97137,
+   "lon": 0.013529,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/castello-de-la-plana/webcams/el-grao-de-castellon"
+  },
+  {
+   "id": "cv-elx-bimilenario",
+   "name": "Elx/Elche",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.27924,
+   "lon": -0.703017,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/elx-elche/webcams/elx-bimilenario"
+  },
+  {
+   "id": "cv-elx-la-marina",
+   "name": "Elx La Marina",
+   "kind": "playa",
+   "province": "Alicante",
+   "lat": 38.1491,
+   "lon": -0.65286,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/elx-elche/webcams/elx-la-marina"
+  },
+  {
+   "id": "cv-forcall-1",
+   "name": "Forcall",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.64595,
+   "lon": -0.199642,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/forcall/webcams/forcall-1"
+  },
+  {
+   "id": "cv-gandia-1",
+   "name": "Gandia",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.99907,
+   "lon": -0.15787,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/gandia/webcams/gandia-1"
+  },
+  {
+   "id": "cv-guardamar-del-segura-1",
+   "name": "Guardamar del Segura",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.08806,
+   "lon": -0.647088,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/guardamar-del-segura/webcams/guardamar-del-segura-1"
+  },
+  {
+   "id": "cv-jerica-1",
+   "name": "Jérica",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 39.91274,
+   "lon": -0.572469,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/jerica/webcams/jerica-1"
+  },
+  {
+   "id": "cv-l-alfas-del-pi",
+   "name": "L'Alfàs del Pi",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.57451,
+   "lon": -0.064749,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/lalfas-del-pi/webcams/l-alfas-del-pi"
+  },
+  {
+   "id": "cv-la-pobla-de-farnals-1",
+   "name": "La Pobla de Farnals",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.56271,
+   "lon": -0.284218,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/la-pobla-de-farnals/webcams/la-pobla-de-farnals-1"
+  },
+  {
+   "id": "cv-la-vila-joiosa",
+   "name": "La Vila Joiosa",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.50834,
+   "lon": -0.22053,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/la-vila-joiosa-villajoyosa/webcams/la-vila-joiosa"
+  },
+  {
+   "id": "cv-lliria-1",
+   "name": "Llíria",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.62521,
+   "lon": -0.595,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/lliria/webcams/lliria-1"
+  },
+  {
+   "id": "cv-oliva-puerto",
+   "name": "Oliva Puerto",
+   "kind": "puerto",
+   "province": "Valencia",
+   "lat": 38.93111,
+   "lon": -0.095787,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/oliva/webcams/oliva-puerto"
+  },
+  {
+   "id": "cv-ontinyent-plaza-mayor",
+   "name": "ONTINYENT PLAZA MAYOR",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.82109,
+   "lon": -0.609559,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/ontinyent/webcams/ontinyent-plaza-mayor"
+  },
+  {
+   "id": "cv-orihuela-2",
+   "name": "Orihuela Centro",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.08608,
+   "lon": -0.945929,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/orihuela/webcams/orihuela-2"
+  },
+  {
+   "id": "cv-oropesa-del-mar-1",
+   "name": "Orpesa - Oropesa del Mar",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.08441,
+   "lon": 0.14146,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/orpesa-oropesa-del-mar/webcams/oropesa-del-mar-1"
+  },
+  {
+   "id": "cv-peniscola-1",
+   "name": "Asómate a nuestra webcam en Peñíscola",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.36048,
+   "lon": 0.40333,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/peniscola-peniscola/webcams/peniscola-1"
+  },
+  {
+   "id": "cv-pilar-de-la-horadada-1",
+   "name": "Pilar de la Horadada",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 37.86829,
+   "lon": -0.758722,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/pilar-de-la-horadada/webcams/pilar-de-la-horadada-1"
+  },
+  {
+   "id": "cv-piles-2",
+   "name": "Piles",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.9491,
+   "lon": -0.114219,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/piles/webcams/piles-2"
+  },
+  {
+   "id": "cv-requena-1",
+   "name": "Requena",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.48588,
+   "lon": -1.101165,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/requena/webcams/requena-1"
+  },
+  {
+   "id": "cv-sant-mateu-1",
+   "name": "SANT MATEU",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.46549,
+   "lon": 0.180099,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/sant-mateu/webcams/sant-mateu-1"
+  },
+  {
+   "id": "cv-santa-pola-gran-playa",
+   "name": "Club Windsurf Santa Pola",
+   "kind": "playa",
+   "province": "Alicante",
+   "lat": 38.19131,
+   "lon": -0.56958,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/santa-pola/webcams/santa-pola-gran-playa"
+  },
+  {
+   "id": "cv-segorbe-1",
+   "name": "Segorbe",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 39.85005,
+   "lon": -0.48948,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/segorbe/webcams/segorbe-1"
+  },
+  {
+   "id": "cv-torreblanca-1",
+   "name": "Torreblanca",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.19378,
+   "lon": 0.22268,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/torreblanca/webcams/torreblanca-1"
+  },
+  {
+   "id": "cv-utiel-virgen-del-remedio",
+   "name": "Webcam en Utiel: Virgen del Remedio",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.62808,
+   "lon": -1.13744,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/utiel/webcams/utiel-virgen-del-remedio"
+  },
+  {
+   "id": "cv-valencia-el-saler",
+   "name": "Valencia El Saler",
+   "kind": "playa",
+   "province": "Valencia",
+   "lat": 39.32128,
+   "lon": -0.301867,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/valencia/webcams/valencia-el-saler"
+  },
+  {
+   "id": "cv-valencia-jardin-del-turia",
+   "name": "Valencia - Jardín del Turia",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.46484,
+   "lon": -0.358611,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/valencia/webcams/valencia-jardin-del-turia"
+  },
+  {
+   "id": "cv-valencia-las-arenas",
+   "name": "València Playa Las Arenas (Hostal Miramar)",
+   "kind": "playa",
+   "province": "Valencia",
+   "lat": 39.4643,
+   "lon": -0.323217,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/valencia/webcams/valencia-las-arenas"
+  },
+  {
+   "id": "cv-valencia-plaza-ayuntamiento",
+   "name": "Asómate a la webcam de la Plaza del Ayuntamiento en València",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.47082,
+   "lon": -0.37648,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/valencia/webcams/valencia-plaza-ayuntamiento"
+  },
+  {
+   "id": "cv-valencia-sh-valencia-palace",
+   "name": "Valencia - SH Valencia Palace",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 39.46755,
+   "lon": -0.3601,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/valencia/webcams/valencia-sh-valencia-palace"
+  },
+  {
+   "id": "cv-villahermosa-del-rio-1",
+   "name": "Villahermosa del Río",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.20222,
+   "lon": -0.417877,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/villahermosa-del-rio/webcams/villahermosa-del-rio-1"
+  },
+  {
+   "id": "cv-vinaros-2",
+   "name": "Vinaròs",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 40.46959,
+   "lon": 0.47784,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/vinaros/webcams/vinaros-2"
+  },
+  {
+   "id": "cv-xabia-parador-de-javea",
+   "name": "Webcam en Jávea: Parador de Jávea",
+   "kind": "ciudad",
+   "province": "Alicante",
+   "lat": 38.77605,
+   "lon": 0.18995,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/xabia-javea/webcams/xabia-parador-de-javea"
+  },
+  {
+   "id": "cv-xabia-port",
+   "name": "Xàbia Port",
+   "kind": "puerto",
+   "province": "Alicante",
+   "lat": 38.79385,
+   "lon": 0.181901,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/xabia-javea/webcams/xabia-port"
+  },
+  {
+   "id": "cv-xativa-1",
+   "name": "Xàtiva",
+   "kind": "ciudad",
+   "province": "Valencia",
+   "lat": 38.98802,
+   "lon": -0.519037,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/valencia/xativa/webcams/xativa-1"
+  },
+  {
+   "id": "cv-xilxes-1",
+   "name": "Xilxes",
+   "kind": "ciudad",
+   "province": "Castellón",
+   "lat": 39.76745,
+   "lon": -0.155386,
+   "approx": false,
+   "url": "https://www.comunitatvalenciana.com/es/castello-castellon/chilches-xilxes/webcams/xilxes-1"
+  }
+ ]
+}

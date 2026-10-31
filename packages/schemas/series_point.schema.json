@@ -1,0 +1,76 @@
+{
+ "$id": "https://dash-tiempo.local/schemas/series_point.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Valor de una serie escalar (índice Kp, nivel de un embalse, recuento…).",
+ "properties": {
+  "at": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "At",
+   "type": "string"
+  },
+  "kind": {
+   "default": "observed",
+   "enum": [
+    "observed",
+    "forecast",
+    "estimate",
+    "derived"
+   ],
+   "title": "Kind",
+   "type": "string"
+  },
+  "region": {
+   "default": "global",
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Region",
+   "type": "string"
+  },
+  "series_key": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Series Key",
+   "type": "string"
+  },
+  "source": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Source",
+   "type": "string"
+  },
+  "unit": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Unit"
+  },
+  "value": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "title": "Value"
+  }
+ },
+ "required": [
+  "source",
+  "series_key",
+  "at",
+  "value"
+ ],
+ "title": "SeriesPointIn",
+ "type": "object"
+}

@@ -1,0 +1,131 @@
+name: dash-tiempo
+
+# Modo por defecto: API (con la web) + planificador interno + historial en SQLite (volumen dashdata).
+# Imagen: se construye en local (python tasks.py up) o se descarga de GHCR con DT_IMAGE=ghcr.io/<usuario>/otea:<versión>.
+# Perfil `timescale` (pendiente de validar): PostgreSQL/TimescaleDB/PostGIS + Redis + worker arq.
+
+x-python-env: &python-env
+  DT_ENV: ${DT_ENV:-dev}
+  DT_DATA_DIR: /app/data
+  DT_STORAGE_BACKEND: ${DT_STORAGE_BACKEND:-sqlite}
+  DT_SCHEDULER: ${DT_SCHEDULER:-inprocess}
+  DT_DB_HOST: db
+  DT_DB_PASSWORD_FILE: /run/secrets/db_password
+  DT_REDIS_URL: redis://redis:6379/0
+  DT_CONTACT: ${DT_CONTACT:-admin@localhost}
+  DT_DISABLED_PLUGINS: ${DT_DISABLED_PLUGINS:-[]}
+  # Seguridad: dentro del contenedor se escucha en 0.0.0.0, así que la autenticación es obligatoria.
+  # Primera vez: docker compose exec api dash-tiempo user set-password
+  DT_BIND: 0.0.0.0
+  DT_AUTH: ${DT_AUTH:-auto}
+  DT_CORS_ORIGINS: ${DT_CORS_ORIGINS:-[]}
+
+services:
+  api:
+    build: { context: .., dockerfile: infrastructure/docker/python.Dockerfile }
+    image: ${DT_IMAGE:-dash-tiempo:local}
+    environment: *python-env
+    volumes:
+      - dashdata:/app/data             # historial SQLite, copias diarias y caché de teselas
+      - ../secrets:/run/secrets:ro     # keys de proveedores (aemet_api_key, …)
+      - ../plugins-user:/app/plugins-user:ro   # tus plugins además de los integrados (opcional)
+    read_only: true                    # hardening (E7): solo /app/data y /tmp son escribibles
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    networks: [edge]                   # salida a Internet para las fuentes
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v1/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+    restart: unless-stopped
+
+  gateway:
+    image: caddy:2.8-alpine
+    ports:
+      # Por defecto solo este equipo. LAN o VPN: DT_HTTP_LISTEN=0.0.0.0 o la IP de Tailscale
+      - "${DT_HTTP_LISTEN:-127.0.0.1}:${DT_HTTP_PORT:-8080}:80"
+    environment:
+      DT_SITE_ADDRESS: ${DT_SITE_ADDRESS:-:80}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    read_only: true
+    tmpfs: [/tmp, /config]
+    networks: [edge]
+    depends_on:
+      api: { condition: service_healthy }
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------- perfil timescale (futuro)
+  db:
+    profiles: [timescale]
+    # PostgreSQL 16 + TimescaleDB + PostGIS. Versión fijada.
+    image: timescale/timescaledb-ha:pg16.15-ts2.30.1
+    command: ["postgres", "-c", "timezone=UTC"]
+    environment:
+      POSTGRES_DB: dash
+      POSTGRES_USER: dash
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+      PGDATA: /home/postgres/pgdata/data
+    secrets: [db_password]
+    volumes: [pgdata:/home/postgres/pgdata]
+    networks: [private]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dash -d dash"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    profiles: [timescale]
+    image: redis:7-alpine
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+    networks: [private]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  migrate:
+    profiles: [timescale]
+    image: ${DT_IMAGE:-dash-tiempo:local}
+    command: ["dash-tiempo", "db", "upgrade"]   # migraciones dentro de dash_core
+    environment: *python-env
+    secrets: [db_password]
+    networks: [private]
+    depends_on:
+      db: { condition: service_healthy }
+    restart: "no"
+
+  worker:
+    profiles: [timescale]
+    image: ${DT_IMAGE:-dash-tiempo:local}
+    command: ["arq", "dash_worker.main.WorkerSettings"]
+    environment: *python-env
+    secrets: [db_password]
+    networks: [egress, private]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    restart: unless-stopped
+
+networks:
+  edge: {}
+  egress: {}
+  private:
+    internal: true                     # BD y Redis sin salida ni entrada externa
+
+volumes:
+  dashdata: {}
+  pgdata: {}
+  caddy_data: {}
+
+secrets:
+  db_password:
+    file: ../secrets/db_password.txt

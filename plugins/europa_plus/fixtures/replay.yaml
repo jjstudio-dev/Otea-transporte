@@ -1,0 +1,81 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide, y las de los plugins se leen por orden
+# alfabético: `europa_plus` va antes que `meteoalarm`, `nowcast` y `open_meteo`, así que cada regla es lo bastante
+# específica para no quitarles sus peticiones (el `current` exacto de este addon; un feed por país, sin el de España,
+# que sirve `meteoalarm`). Alemania lleva su feed real; el resto, el de Francia (sin avisos vigentes).
+routes:
+  - host: api.open-meteo.com
+    path: /v1/forecast
+    query: { current: "temperature_2m,weather_code,wind_speed_10m,wind_gusts_10m" }
+    fixture: open_meteo_lote_6_capitales_2026-10-29.json
+    content_type: application/json
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-austria, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-belgium, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-bosnia-herzegovina, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-bulgaria, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-croatia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-cyprus, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-czechia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-denmark, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-estonia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-finland, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-france, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-germany, fixture: meteoalarm_germany_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-greece, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-hungary, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-iceland, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-ireland, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-italy, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-latvia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-lithuania, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-luxembourg, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-malta, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-moldova, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-montenegro, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-netherlands, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-norway, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-poland, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-portugal, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-romania, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-serbia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-slovakia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-slovenia, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-sweden, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-switzerland, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-ukraine, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }
+  - { host: feeds.meteoalarm.org, path: /api/v1/warnings/feeds-united-kingdom, fixture: meteoalarm_france_2026-10-29_recorte.json,
+      content_type: application/json }

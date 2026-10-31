@@ -1,0 +1,52 @@
+id: gdacs
+name: GDACS (alertas de desastres)
+version: 0.1.0
+category: hazards
+description: >
+  Alertas globales de la ONU/CE: ciclones, terremotos, inundaciones, volcanes, sequías e incendios.
+  Se guarda el centroide de cada episodio con su nivel de alerta.
+requires: { network: internet }
+permissions: { allowed_hosts: [www.gdacs.org] }
+offline: cached
+attribution: "GDACS (UN, European Commission)"
+
+_map: &gdacs_map
+  external_id: { template: "{properties.eventtype}-{properties.eventid}-{properties.episodeid}" }
+  type:
+    path: properties.eventtype
+    map: { EQ: earthquake, TC: tropical_cyclone, FL: flood, VO: volcano, DR: drought, WF: fire }
+    default: disaster
+  title: properties.name
+  magnitude: properties.severitydata.severity
+  magnitude_unit: properties.severitydata.severityunit
+  lon: geometry.coordinates[0]
+  lat: geometry.coordinates[1]
+  started_at: { path: properties.fromdate, format: iso }
+  updated_at: { path: properties.datemodified, format: iso }
+  url: properties.url.report
+_props: &gdacs_props
+  alert: properties.alertlevel
+  country: properties.country
+  severity: properties.severitydata.severitytext
+  current: properties.iscurrent
+_filter: &gdacs_filter { path: geometry.type, equals: Point }
+
+components:
+  - { id: tc, kind: events, schedule: "*/30 * * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: TC } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }
+  - { id: eq, kind: events, schedule: "5,35 * * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: EQ } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }
+  - { id: fl, kind: events, schedule: "10 * * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: FL } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }
+  - { id: vo, kind: events, schedule: "15 * * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: VO } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }
+  - { id: wf, kind: events, schedule: "20 * * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: WF } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }
+  - { id: dr, kind: events, schedule: "25 */6 * * *", run_on_start: true, items: features, filter: *gdacs_filter,
+      request: { url: "https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP", params: { eventtype: DR } }, empty_on_status: [404],
+      map: *gdacs_map, properties: *gdacs_props }

@@ -1,0 +1,12 @@
+# Respuestas reales de la monitorización de nivel del mar de la COI/UNESCO (VLIZ), capturadas el 2026-10-27:
+# la lista de estaciones recortada a España (49 códigos y solo los campos usados: las fechas centinela 1970 y 9999 rompen `shift`) y 24 h de datos de Valencia (`vale`) y del Port de
+# Barcelona (`barc2`, con cuatro sensores: el plugin se queda con el de la lista). Las demás estaciones no
+# tienen datos en la fixture: reciben una lista vacía (regla genérica al final) y el plugin las omite.
+routes:
+  - { host: www.ioc-sealevelmonitoring.org, path: /service.php, query: { query: stationlist },
+      fixture: ioc_stationlist_ESP_2026-10-27.json, shift: true }
+  - { host: www.ioc-sealevelmonitoring.org, path: /service.php, query: { query: data, code: vale },
+      fixture: ioc_data_vale_2026-10-26.json, shift: true }
+  - { host: www.ioc-sealevelmonitoring.org, path: /service.php, query: { query: data, code: barc2 },
+      fixture: ioc_data_barc2_2026-10-26.json, shift: true }
+  - { host: www.ioc-sealevelmonitoring.org, path: /service.php, query: { query: data }, json: [] }

@@ -1,0 +1,85 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]" pip-audit
+      - run: ruff check .
+      - run: pytest -q
+      - run: pip-audit --skip-editable
+
+  # Prueba de instalación: wheel en un venv limpio, init y serve en modo replay (sin red) y smoke
+  install:
+    strategy:
+      matrix: { os: [ubuntu-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    env:
+      DT_HOME: ${{ github.workspace }}/../dt-home
+      DT_HTTP_REPLAY: fixtures
+      DT_PORT: "8000"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip wheel . --no-deps -w dist
+      - run: python -m venv ../clean && ../clean/${{ matrix.os == 'windows-latest' && 'Scripts' || 'bin' }}/pip install dist/*.whl
+      - name: init, doctor y serve
+        run: |
+          BIN=../clean/${{ matrix.os == 'windows-latest' && 'Scripts' || 'bin' }}
+          cd ..
+          $BIN/dash-tiempo init
+          $BIN/dash-tiempo doctor --offline
+          ($BIN/dash-tiempo serve > serve.log 2>&1 &)
+          for i in $(seq 1 60); do curl -fs http://127.0.0.1:8000/v1/health && break; sleep 1; done
+      - name: smoke
+        run: |
+          curl -fs "http://127.0.0.1:8000/v1/geocode?q=Valencia" | python -c "import json,sys,urllib.request; v=json.load(sys.stdin)['data'][0]; b=json.dumps({k:v[k] for k in ('name','lat','lon','country','admin1','timezone')}).encode(); urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8000/v1/locations',data=b,headers={'content-type':'application/json'}))"
+          sleep 10
+          python tools/smoke_api.py
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p secrets && printf dash > secrets/db_password.txt && cp .env.example .env
+      - run: docker compose -f infrastructure/compose.yaml --env-file .env up -d --build
+      - name: healthy en menos de 2 minutos
+        run: |
+          for i in $(seq 1 24); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' dash-tiempo-api-1)" = healthy ] && exit 0; sleep 5
+          done
+          docker compose -f infrastructure/compose.yaml logs api; exit 1
+
+  integration:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: timescale/timescaledb-ha:pg16.15-ts2.30.1
+        env: { POSTGRES_DB: dash, POSTGRES_USER: dash, POSTGRES_PASSWORD: dash }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U dash -d dash" --health-interval 5s --health-retries 20
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+    env:
+      DT_DB_HOST: localhost
+      DT_DB_PASSWORD: dash
+      DT_REDIS_URL: redis://localhost:6379/0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev,postgres,redis]"
+      - run: dash-tiempo db upgrade
+        env: { DT_STORAGE_BACKEND: postgres }
+      - run: pytest -q -m integration

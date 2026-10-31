@@ -1,0 +1,33 @@
+id: trenes
+name: Trenes (Renfe)
+version: 0.2.0
+core_api: ">=1.12,<2.0"
+category: tracking
+description: >
+  Trenes de Renfe y FGC en vivo sobre el mapa: Cercanías, Rodalies y Feve, y Alta Velocidad, Larga y Media distancia.
+  Posición, línea, retraso y cancelaciones desde los feeds GTFS-RT abiertos de Renfe (sin clave, CC BY 4.0,
+  refresco de ~30 s). Calcula métricas de puntualidad por producto y por núcleo de Cercanías. Los nombres de
+  parada salen del GTFS estático de Renfe, que se descarga una vez al día.
+provides:
+  connectors: [positions, static, alerts]
+  routes: true
+  route_scope: read:tracks
+requires: { network: internet }
+permissions: { allowed_hosts: [gtfsrt.renfe.com, ssl.renfe.com, dadesobertes.fgc.cat] }
+offline: none
+attribution: "Renfe Operadora (CC BY 4.0) · Ferrocarrils de la Generalitat de Catalunya (CC BY 4.0)"
+freshness:
+  renfe/positions: { fresh: 180, stale: 900 }
+  renfe/static: { fresh: 129600, stale: 345600 }
+  renfe/alerts: { fresh: 600, stale: 3600 }
+settings:
+  radius_km: { type: number, label: "Radio de las paradas con aviso", unit: km, default: 25, min: 1, max: 150,
+               help: "Avisos de una estación a menos de esta distancia de alguna ubicación; los de línea salen si la ubicación está en el núcleo" }
+  delay_alert_min: { type: number, label: "Retraso generalizado: p90 desde", unit: min, default: 15, min: 3, max: 120,
+                     help: "Un núcleo de Cercanías genera aviso cuando el 10 % de sus trenes más retrasados llega a este retraso" }
+  min_trains: { type: integer, label: "Trenes medidos mínimos por núcleo", default: 8, min: 3, max: 100 }
+  cancelled_trips: { type: integer, label: "Cancelaciones simultáneas para registrar incidencia", default: 10, min: 2, max: 500 }
+  stale_feed_h: { type: number, label: "Feed de avisos desfasado desde", unit: h, default: 72, min: 1, max: 720,
+                  help: "Si alerts.json lleva más horas sin actualizarse, sus avisos graves se rebajan a amarillo y no crean incidencias" }
+web: { entry: web/index.js }
+coverage: { scope: bbox, bbox: [-18.5, 27.3, 4.5, 43.9], label: "España (red de Renfe)" }

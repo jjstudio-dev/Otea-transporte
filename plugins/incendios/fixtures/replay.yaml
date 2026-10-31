@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# effis_fwi_2026-10-21_z5_15_12.png es una tesela real del FWI (21-10-2026, z5) que documenta el formato; el replay
+# sirve un PNG transparente para todas.
+routes:
+  - { host: maps.effis.emergency.copernicus.eu, path: /effis, builtin: png_1px }

@@ -1,0 +1,17 @@
+id: apagones
+name: Apagones (luz e Internet)
+version: 0.1.0
+category: energy
+core_api: ">=1.12,<2.0"
+description: >
+  Caída brusca de la demanda eléctrica peninsular frente a la prevista de REE (huella de un apagón; usa las series
+  del addon ree) y cortes de Internet por provincia en España detectados por IODA (Georgia Tech) en las últimas 6
+  horas. Salen en «Lo importante cerca» para las ubicaciones afectadas.
+requires: { network: internet }
+permissions: { allowed_hosts: [api.ioda.inetintel.cc.gatech.edu] }
+provides: { routes: true, route_scope: read:weather }
+offline: cached
+attribution: "IODA (Georgia Tech) · Red Eléctrica"
+coverage: { scope: countries, countries: [ES], label: "España (luz: sistema peninsular)" }
+freshness:
+  internet: { fresh: 1800, stale: 7200 }

@@ -1,0 +1,19 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# nhc_json_sample.json es la muestra oficial del NHC (formato real); current_storms_2026-10-20.json, la
+# respuesta real de ese día (sin ciclones activos). Los KMZ son los reales de los avisos que cita la muestra
+# (descargados el 21-10-2026); el ep092023 de la muestra no trae cono ni trayectoria.
+routes:
+  - { host: www.nhc.noaa.gov, path: /CurrentStorms.json, fixture: nhc_json_sample.json }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL062023_011adv_CONE.kmz, fixture: AL062023_011adv_CONE.kmz,
+      content_type: application/vnd.google-earth.kmz }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL062023_011adv_TRACK.kmz,
+      fixture: AL062023_011adv_TRACK.kmz, content_type: application/vnd.google-earth.kmz }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL082023_006adv_CONE.kmz, fixture: AL082023_006adv_CONE.kmz,
+      content_type: application/vnd.google-earth.kmz }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL082023_006adv_TRACK.kmz,
+      fixture: AL082023_006adv_TRACK.kmz, content_type: application/vnd.google-earth.kmz }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL092023_003adv_CONE.kmz, fixture: AL092023_003adv_CONE.kmz,
+      content_type: application/vnd.google-earth.kmz }
+  - { host: www.nhc.noaa.gov, path: /storm_graphics/api/AL092023_003adv_TRACK.kmz,
+      fixture: AL092023_003adv_TRACK.kmz, content_type: application/vnd.google-earth.kmz }

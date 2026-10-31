@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Otea · Cielo AR</title>
+  <link rel="stylesheet" href="css/ar.css">
+</head>
+<body>
+<video id="cam" playsinline muted autoplay></video>
+
+<div id="hud" hidden>
+  <div id="horizon" aria-hidden="true"></div>
+  <div id="marks"></div>
+  <div id="heading" role="status" aria-live="off"></div>
+  <div id="wind" hidden><span id="windArrow" aria-hidden="true">↑</span><span id="windText"></span></div>
+  <div id="panel">
+    <p id="where"></p>
+    <ul id="objects"></ul>
+    <label class="fov">Ángulo de la cámara <input type="range" id="fov" min="30" max="90" value="50" aria-label="Ángulo de visión de la cámara"> <output id="fovOut">50°</output></label>
+    <p id="status" role="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<main id="start">
+  <h1>Cielo AR</h1>
+  <p>Apunta el móvil al cielo y ve dónde están ahora el Sol, la Luna y la Estación Espacial, con el rumbo del viento.</p>
+  <p class="muted">Usa la cámara, la brújula y tu posición, solo en este dispositivo: no se envía ninguna imagen. Sin sensores (ordenador), arrastra para girar.</p>
+  <button id="go">Activar cámara y brújula</button>
+  <p id="startMsg" role="status" aria-live="polite"></p>
+  <a href="mapa.html">← Volver al mapa</a>
+</main>
+
+<script type="module" src="js/ar.js"></script>
+</body>
+</html>

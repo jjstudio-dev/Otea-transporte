@@ -1,0 +1,19 @@
+id: ree
+name: Red Eléctrica (REData)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: energy
+description: >
+  Sistema eléctrico peninsular: precio PVPC y del mercado spot (hoy y mañana), demanda real cada 5 min y
+  prevista, y fracción renovable diaria de la generación. API pública de Red Eléctrica, sin key.
+provides:
+  routes: false
+requires: { network: internet }
+permissions: { allowed_hosts: [apidatos.ree.es] }
+offline: cached
+attribution: "Red Eléctrica (REData, apidatos.ree.es)"
+freshness:
+  prices: { fresh: 7200, stale: 86400 }
+  demand: { fresh: 1800, stale: 7200 }
+  balance: { fresh: 172800, stale: 604800 }
+coverage: { scope: countries, countries: [ES], label: "Sistema eléctrico peninsular de España" }

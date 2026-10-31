@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Captura real del 20-10-2026 (50 activaciones, la primera EMSR935: inundación en Alicante-Valencia).
+routes:
+  - { host: rapidmapping.emergency.copernicus.eu, path: /backend/dashboard-api/public-activations-info/,
+      fixture: public_activations_info_2026-10-20.json }

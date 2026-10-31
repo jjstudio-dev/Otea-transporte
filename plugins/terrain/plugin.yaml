@@ -1,0 +1,17 @@
+id: terrain
+name: Relieve 3D (Terrarium)
+version: 0.1.0
+category: imagery
+core_api: ">=1.12,<2.0"
+description: >
+  Relieve para el globo 3D sin key: teselas de altura Terrarium de AWS Open Data (Mapzen Terrain Tiles, hasta el
+  nivel 15, ~5 m en zoom máximo), servidas por el proxy de teselas del core: quedan en caché y funcionan sin red.
+  El mapa las decodifica (altura = R·256 + G + B/256 − 32768 m). Se activa y se ajusta en Ajustes → Apariencia.
+requires: { network: internet }
+permissions: { allowed_hosts: [s3.amazonaws.com] }
+offline: cached
+attribution: "Terrain Tiles (AWS Open Data): SRTM, GMTED2010, ETOPO1 y otras fuentes"
+tile_layers:
+  - { id: terrain.terrarium, title: "Relieve (alturas Terrarium)", group: terrain, kind: xyz, max_zoom: 15,
+      url: "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png", ttl_s: 31536000,
+      attribution: "Terrain Tiles (AWS Open Data)" }

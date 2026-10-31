@@ -1,0 +1,6 @@
+# Captura histórica real; mantener fechas para comprobar la caducidad en dev-replay.
+routes:
+  - host: erddap.emodnet-physics.eu
+    path: /erddap/tabledap/ERD_EP_SLEV_NRT_60m.json
+    fixture: slev_2023-09-17.json
+    shift: false

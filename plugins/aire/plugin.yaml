@@ -1,0 +1,14 @@
+id: aire
+name: Calidad del aire (capa del mapa, modelo CAMS)
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Capa del mapa y archivo `/v1/x/aire/mapa` con el índice europeo de calidad del aire (EAQI) y las concentraciones
+  de PM2,5, PM10, NO₂, ozono y polvo de cada ubicación, a partir del modelo CAMS de Copernicus que ya guarda el
+  addon open-meteo. Es un MODELO, no una medición: no sale de sensores. Cálculo local, sin red.
+requires: { network: none }
+provides: { routes: true, route_scope: read:weather, widgets: [] }
+offline: full
+attribution: "Modelo CAMS (Copernicus Atmosphere Monitoring Service) vía Open-Meteo; índice EAQI de la Agencia Europea de Medio Ambiente"
+web: { entry: web/index.js }

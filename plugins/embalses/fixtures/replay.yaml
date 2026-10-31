@@ -1,0 +1,8 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# La base real es un Access de 222 MB: no cabe como fixture ni se puede recortar sin Access. El replay sirve un zip con
+# bd_embalses_2026-10-20_recorte.json, un recorte real (Júcar y Segura, semanas 40-44 de cada año y todo 2026) con
+# las mismas columnas que devuelve access-parser; el lector del plugin acepta ese formato.
+routes:
+  - { host: www.miteco.gob.es, path: /content/dam/miteco/es/agua/, fixture: bd_embalses_2026-10-20_recorte.zip,
+      content_type: application/zip }

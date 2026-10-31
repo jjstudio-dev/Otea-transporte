@@ -1,0 +1,8 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+routes:
+  - { host: services.swpc.noaa.gov, path: /products/noaa-planetary-k-index.json, fixture: kp_3h.json }
+  - { host: services.swpc.noaa.gov, path: /json/planetary_k_index_1m.json, fixture: kp_1m.json }
+  - { host: services.swpc.noaa.gov, path: /products/summary/solar-wind-speed.json, fixture: solar_wind_speed.json }
+  - { host: services.swpc.noaa.gov, path: /products/summary/solar-wind-mag-field.json, fixture: solar_wind_mag.json }
+  - { host: services.swpc.noaa.gov, path: /json/goes/primary/xrays-6-hour.json, fixture: xrays_6h.json }

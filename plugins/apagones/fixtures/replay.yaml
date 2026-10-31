@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Captura real del 21-10-2026: 50 eventos de corte por provincia de España en 30 días (IODA).
+routes:
+  - { host: api.ioda.inetintel.cc.gatech.edu, path: /v2/outages/events, fixture: ioda_events_es_2026-10-21.json }

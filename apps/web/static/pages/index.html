@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142320">
+  <meta name="description" content="Otea — Tu observatorio del entorno. Tiempo, avisos y riesgos de toda España, con datos abiertos.">
+  <title>Otea — Tu observatorio del entorno</title>
+  <link rel="icon" href="v2/assets/mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="pages/home.css">
+  <script src="v2/theme-boot.js"></script>
+  <script type="module" src="pages/home.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header class="top">
+    <a class="brand" href="./" aria-label="Otea, inicio"><img src="v2/assets/mark.svg" alt="" width="34" height="34"><span>otea<span class="dot">.</span></span></a>
+    <nav class="top-links" aria-label="Otras vistas">
+      <a href="v2/">Panel</a>
+      <a href="v2/mapa.html">Mapa</a>
+      <a href="clasica/">Vista clásica</a>
+      <a id="dataLink" href="#datos">Datos abiertos</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">TU OBSERVATORIO DEL ENTORNO</p>
+      <h1>Observar a distancia, descubrir qué ocurre alrededor.</h1>
+      <p class="lead">Tiempo de varios modelos, avisos oficiales, terremotos, incendios, ríos y embalses de toda España.
+        Elige tu comunidad y tu ciudad, o usa tu ubicación para ver lo de tu punto exacto.</p>
+      <div class="actions">
+        <button id="here" class="primary" type="button">Usar mi ubicación</button>
+        <form id="searchForm" class="search" role="search">
+          <label class="sr" for="search">Buscar un lugar</label>
+          <input id="search" type="search" placeholder="Buscar un pueblo, una ciudad o una dirección…" autocomplete="off" minlength="2">
+          <button type="submit">Buscar</button>
+        </form>
+      </div>
+      <ul id="results" class="results" aria-live="polite"></ul>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <section class="spain" aria-labelledby="mapTitle">
+      <div class="map-card">
+        <h2 id="mapTitle">Comunidades</h2>
+        <svg id="map" viewBox="0 0 1000 760" role="img" aria-label="Mapa de España por comunidades"></svg>
+        <p class="legend"><span class="lv yellow"></span>amarillo <span class="lv orange"></span>naranja <span class="lv red"></span>rojo · avisos vigentes</p>
+      </div>
+      <div class="list-card">
+        <h2 id="listTitle">Elige una comunidad</h2>
+        <ul id="communities" class="communities"></ul>
+        <ul id="cities" class="cities" hidden></ul>
+      </div>
+    </section>
+
+    <section id="datos" class="about">
+      <h2>Datos abiertos y privacidad</h2>
+      <p>Otea es código libre y no comercial. Esta web se actualiza sola cada 30 minutos con GitHub Actions y sus datos
+        se publican en abierto (CSV por día y por ciudad). <a id="repoLink" href="#">Ver los datos</a>.</p>
+      <p>Si usas tu ubicación, se queda en tu navegador: solo se envía a Open-Meteo para pedir la previsión de ese punto.</p>
+      <p class="fresh" id="fresh"></p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,682 @@
+[
+ {
+  "public_key": "38bdf11c35861469dbfaf80d8f4f4d41fe441204c416eae1489af286ffbf6bd8",
+  "type": 2,
+  "adv_name": "O`Petón🗼",
+  "last_advert": "2026-03-20T19:53:49.000Z",
+  "adv_lat": 43.2328,
+  "adv_lon": -8.40842,
+  "inserted_date": "2026-03-23T20:07:26.000Z",
+  "updated_date": "2026-03-23T20:07:26.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://110038bdf11c35861469dbfaf80d8f4f4d41fe441204c416eae1489af286ffbf6bd8ddb3bd694867870cef9c87b850c5c8ddfe6d0e771a56b5936ccd2bf9c0435cdd725c50085ac98d7cdddfc8ba3def8a17dc35f25ca59eb3127d0a114ad176e37bb16576069220ae93029cb27fff4f60506574c3b36ef09f97bc",
+  "source": "app",
+  "inserted_by": "c78898ee0934c6b6352d5e28fef2692f4f9f286aad7b0007aa3a3faaa76cb850",
+  "updated_by": null
+ },
+ {
+  "public_key": "f06225a9ebc4f6e792f3498a6aecd38a4d9014ff063d01cfdd671a3e21a47a19",
+  "type": 2,
+  "adv_name": "NAVARLIK MUTILVA EA2DTN",
+  "last_advert": "2026-01-29T14:56:10.000Z",
+  "adv_lat": 42.7993,
+  "adv_lon": -1.61827,
+  "inserted_date": "2026-01-29T15:58:27.000Z",
+  "updated_date": "2026-01-29T15:58:27.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100f06225a9ebc4f6e792f3498a6aecd38a4d9014ff063d01cfdd671a3e21a47a191a837b6941de3ef2f3ecee351874553de01f486e1a92de0a2acc2f0a7a7d0c6c7413c83daa8a527f9cc4f39c93985ecf4d178598ed41e3b38705edab5c6e03b2a2477e0792c3108d02a54ee7ff4e415641524c494b204d5554494c56412045413244544e",
+  "source": "app",
+  "inserted_by": "a59c6ff2cdc33e7cff14988514715d64ad95a6d3bc294780c113f27cd1eb7860",
+  "updated_by": null
+ },
+ {
+  "public_key": "1cbe7f6e78dfe1c04c9cf4ce2919be01dfe12694db2d73613c36a4e913e5c40d",
+  "type": 2,
+  "adv_name": "Vilalba-Roman",
+  "last_advert": "2026-10-16T20:40:26.000Z",
+  "adv_lat": 43.2977,
+  "adv_lon": -7.59701,
+  "inserted_date": "2026-10-01T16:48:13.000Z",
+  "updated_date": "2026-10-16T22:40:01.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://11073c73611d4a64371cbe7f6e78dfe1c04c9cf4ce2919be01dfe12694db2d73613c36a4e913e5c40ddaa7d26abb422c02ea80b90f353d5a8dddf82b20ce95f1977f800e7918d12f068efa5fdfdfc3b0f0a48ff0c0396dbb7f4b6e67137548d25e17be867757a7fd5c8a75560492cbab940230148cff56696c616c62612d526f6d616e",
+  "source": "uploader",
+  "inserted_by": "2974816d28bd6ed0127b8f5941132d68e7abc60abcdbb14bf519623081804924",
+  "updated_by": "a96707046af187d82de4ec181e439f7d804e5c2ecd5a0f7b8826c0bcf514d2fe"
+ },
+ {
+  "public_key": "69fc22a7e3aed0f953ec98991180b8b5adae6427384982b68899062e5eec8bd5",
+  "type": 2,
+  "adv_name": "CT.B Montgat R8/O",
+  "last_advert": "2026-10-29T09:22:05.000Z",
+  "adv_lat": 41.4653,
+  "adv_lon": 2.27629,
+  "inserted_date": "2026-10-14T10:58:22.000Z",
+  "updated_date": "2026-10-29T10:21:07.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://114147d369fc22a7e3aed0f953ec98991180b8b5adae6427384982b68899062e5eec8bd54d1ee36a2b185e22307ae9329347211e0ca356e2bcdc27e128c9878b9676e1be207aab439021f8fc13211b9ec27eec2b8d4a0a8bc3573f73aad9ac585667349e3d3fac0892f0b57802c3bb220043542e42204d6f6e746761742052382f4f",
+  "source": "uploader",
+  "inserted_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533",
+  "updated_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533"
+ },
+ {
+  "public_key": "3105ffdeb024ffd95d02ba59c3585e85dbdbd68ed90dc5b6bd5cd5f52d9de6ca",
+  "type": 2,
+  "adv_name": "Jane-Repeater",
+  "last_advert": "2024-07-01T09:52:35.000Z",
+  "adv_lat": 36.9237,
+  "adv_lon": -3.46048,
+  "inserted_date": "2026-03-05T09:18:18.000Z",
+  "updated_date": "2026-03-05T09:18:18.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 8,
+   "sf": 8
+  },
+  "link": "meshcore://11003105ffdeb024ffd95d02ba59c3585e85dbdbd68ed90dc5b6bd5cd5f52d9de6ca83988266dbe393d2cb2a484c5936e42b7d18c1fcf90329d03b961b7bb8a2fae8d80fce5eef1ed691df6201901435b6244a45d6d1f9c523f0aaa0bc3dc06561343dcc780a921c6933028332cbff4a616e652d5265706561746572",
+  "source": "app",
+  "inserted_by": "c9594c83280e6eb25e666a9c067fb966fdadda441e2edff4f04d1c138d1634ba",
+  "updated_by": null
+ },
+ {
+  "public_key": "cfe716440f125a472a2ff7047c886c25bb4747c229e6e5bad5a9b5cec389b201",
+  "type": 2,
+  "adv_name": "ES-BON Repeater 1",
+  "last_advert": "2026-10-13T17:09:58.000Z",
+  "adv_lat": 41.9702,
+  "adv_lon": 2.67648,
+  "inserted_date": "2026-08-27T01:06:59.000Z",
+  "updated_date": "2026-10-12T15:10:27.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://11019ccfe716440f125a472a2ff7047c886c25bb4747c229e6e5bad5a9b5cec389b2010682ce6a0dc6d8397760aab7d987d17667cdf5ad2dbb6dd8a64d5e096eb77c4f191985f34ba509226bfef9151b2152106e00185133ca38a522bf736254956578391c950392f9698002ffd6280045532d424f4e2052657065617465722031",
+  "source": "uploader",
+  "inserted_by": "cbff478072206da83ee48d432ffe03f6c66228a8f1931d7f736ad247dc14c072",
+  "updated_by": "e829ed7a42f9e8f11c711b42c2276435818f399b5a443c93fa3d5f1db15c5f89"
+ },
+ {
+  "public_key": "bb15cb3658872312870f67c8da5626559959142776294c9929cfb24d17243fb9",
+  "type": 2,
+  "adv_name": "ES-CB Peñacastillo",
+  "last_advert": "2026-10-29T14:04:13.000Z",
+  "adv_lat": 43.4437,
+  "adv_lon": -3.85688,
+  "inserted_date": "2026-10-15T01:31:08.000Z",
+  "updated_date": "2026-10-29T15:11:40.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 8,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://1141c90ebb15cb3658872312870f67c8da5626559959142776294c9929cfb24d17243fb96d60e36a8121d5791728dba2a176c7ec91219fd25df83b646e578ab32f68d32f742fd6e4cface0461db8cf74f887a95e55ca2ee36028a99734c191da9ce8b89e486b0f0f9201e696021226c5ff45532d4342205065c3b16163617374696c6c6f",
+  "source": "uploader",
+  "inserted_by": "fd7f288bf6ef28fad0533671f825d0305ec0f673a8747f6e9a70d0fd486206a9",
+  "updated_by": "ac123feb4f9d50629bbadfd4a2003099c6dd10ccce879be7d59908c264977bbc"
+ },
+ {
+  "public_key": "c65f666182d63a629b0913c3fc3ade267f8a70da1542bd46219bf89da257d4e9",
+  "type": 2,
+  "adv_name": "LU-1-ORIBIO",
+  "last_advert": "2025-12-16T21:40:04.000Z",
+  "adv_lat": 42.7797,
+  "adv_lon": -7.3195,
+  "inserted_date": "2025-12-17T11:11:56.000Z",
+  "updated_date": "2025-12-18T13:32:37.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100c65f666182d63a629b0913c3fc3ade267f8a70da1542bd46219bf89da257d4e9c4df4169e1d7dbb8d9acccf78282c7b02a8569577e5b493b8c28c70255c1a708f015a7f16541879f416e7f5f87ba1337bc601904517cf4d2ee7c5de42c25ff0602d8510e9216c48c02345090ff4c552d312d4f524942494f",
+  "source": "app",
+  "inserted_by": "bfceb5f5270c2b43aab01028fbfe9eb8a2ff843bb460869828201c36f976dd1b",
+  "updated_by": "7e4ccc6b163b127f077c22679c336c62ead662652e0cdfdc3e8f6bba8e30688c"
+ },
+ {
+  "public_key": "9d11df873b1ac3f7fcb4cd1b7a52c0a563352cb2239c32e62bb100790d8a85c3",
+  "type": 2,
+  "adv_name": "Fene-Romariz",
+  "last_advert": "2026-10-18T03:39:30.000Z",
+  "adv_lat": 43.4574,
+  "adv_lon": -8.17826,
+  "inserted_date": "2026-09-02T00:32:37.000Z",
+  "updated_date": "2026-10-17T01:41:01.000Z",
+  "params": {
+   "freq": 433.375,
+   "cr": 5,
+   "sf": 9,
+   "bw": 62.5
+  },
+  "link": "meshcore://114a5af13c8173c86132d868d4439133f948eb317d059d11df873b1ac3f7fcb4cd1b7a52c0a563352cb2239c32e62bb100790d8a85c3925bd46ab69d5099d0231b827696d458b12e66f16b10f6555173734c62cff10914bbc2eec43bd70457387af7c30622e48671503274b077ade2e20229882e16e0cc024d0592a61b9702a83583ff46656e652d526f6d6172697a",
+  "source": "uploader",
+  "inserted_by": "3936481389e25d2d5770435819653d86edacb88180e17ce0ebf3e46c869a6bfa",
+  "updated_by": "abb0f771fb19af82822adfad45d48826a4ce5ba13576d9a827d642c61804b5ec"
+ },
+ {
+  "public_key": "586814e170dae89210b1a662c9a3b19a434a3239c6eed47f68f2d443fcb44aaf",
+  "type": 2,
+  "adv_name": "MadMesh002 SanSe E.",
+  "last_advert": "2026-10-28T17:04:02.000Z",
+  "adv_lat": 40.5655,
+  "adv_lon": -3.60629,
+  "inserted_date": "2026-10-27T21:04:44.000Z",
+  "updated_date": "2026-10-28T18:05:45.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 5,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://1183ebda1c7461733ffa5e586814e170dae89210b1a662c9a3b19a434a3239c6eed47f68f2d443fcb44aaf1239e26acecc335f91a720978956b1ed43c4760194ae979de733a2fd3b9fcbcfe5e18401a1e323c18524463e043239180aecd6737f21ae2e60bc1b2fc0547b993fdc390392e8fa6a02eef8c8ff4d61644d6573683030322053616e536520452e",
+  "source": "uploader",
+  "inserted_by": "8863ddfa53f146c5b4b341c38f8327fc70b3e7f988b856240f06cab556c7ea5a",
+  "updated_by": "d340608e9913889a14b2e292e087455a188acc3442840b9dcf57b6323549c4be"
+ },
+ {
+  "public_key": "27779e0e9b8722142433b080dd08c146f8f76441e3ff8f61ca44730976fa005c",
+  "type": 2,
+  "adv_name": "VillaVallecas RPT",
+  "last_advert": "2026-10-28T18:28:25.000Z",
+  "adv_lat": 40.3805,
+  "adv_lon": -3.60329,
+  "inserted_date": "2025-12-30T11:12:29.000Z",
+  "updated_date": "2026-10-28T19:28:33.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 5,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://11821a3dbd3ffa5e27779e0e9b8722142433b080dd08c146f8f76441e3ff8f61ca44730976fa005cd94ce26a36cab4da0129c78cb3d1961ef5e6b789c8007582430e8e9999a35e96caefe6997c40b25692c3e205b0a82ccb3ff605e4e84099bafdaac4c6894d08533f343503924d286802a804c9ff56696c6c6156616c6c6563617320525054",
+  "source": "uploader",
+  "inserted_by": "d6b0089287028b79a10f2f0d7f1da8b6fd7dea4add7f55245ac6bc7b4ba702eb",
+  "updated_by": "d340608e9913889a14b2e292e087455a188acc3442840b9dcf57b6323549c4be"
+ },
+ {
+  "public_key": "cac4e67e4c487f52ca9abd129bcc994a40c53b4dd224be35891162ca72b59977",
+  "type": 2,
+  "adv_name": "A Pastoriza☀️Solar",
+  "last_advert": "2026-03-01T20:22:11.000Z",
+  "adv_lat": 43.2692,
+  "adv_lon": -7.30593,
+  "inserted_date": "2026-01-06T09:37:55.000Z",
+  "updated_date": "2026-03-01T21:22:16.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100cac4e67e4c487f52ca9abd129bcc994a40c53b4dd224be35891162ca72b5997703aea4690807505fde561e5626660e73488f3e620811ccb01e70cde540114e2c9969e8fa76b557be51f085088beaab220023f6dd041f78bf2e37ac8238e33cd140b8ac0b92573c9402358590ff4120506173746f72697a61e29880efb88f536f6c6172",
+  "source": "app",
+  "inserted_by": "491b0e124627c9d61ea1cf07cc3ca759d31bf6be37db4320a22b7f83ca0acdb5",
+  "updated_by": "07f1ea703b3f92e5fb24d7afba0c2ccdf1248d607126e576747bbb45fe23bc49"
+ },
+ {
+  "public_key": "0e45b2dfec9fe39f90f2f0c50760b812c5416aed485f147bd54f7a6194eb90c2",
+  "type": 2,
+  "adv_name": "Tony_Rep",
+  "last_advert": "2026-10-29T08:03:41.000Z",
+  "adv_lat": 41.4394,
+  "adv_lon": 2.19142,
+  "inserted_date": "2026-01-09T20:02:32.000Z",
+  "updated_date": "2026-10-29T09:04:21.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://114147d30e45b2dfec9fe39f90f2f0c50760b812c5416aed485f147bd54f7a6194eb90c2ed0be36a910c6fbde463f0cb80f530a7798a18b29f41dfa50256c732846c2a086f841864b329ce15e22e0bbe0bc4c1e10dc6d695f2d4941f1ceb4fd2543d7760dc1b930192a750780239702100546f6e795f526570",
+  "source": "uploader",
+  "inserted_by": "94ec54fdd9f51653f09e24ee4c14e2837ef961e564e24dca5129ab2633f92f25",
+  "updated_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533"
+ },
+ {
+  "public_key": "a12204d3bafdc767c3a95f638f34462049036e1daa162157158387587837446a",
+  "type": 2,
+  "adv_name": "Bonmati - Rpt 2",
+  "last_advert": "2026-10-28T01:58:33.000Z",
+  "adv_lat": 41.9694,
+  "adv_lon": 2.67951,
+  "inserted_date": "2026-10-14T11:16:43.000Z",
+  "updated_date": "2026-10-28T02:58:08.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://11419c1ca12204d3bafdc767c3a95f638f34462049036e1daa162157158387587837446ad964e16ad60f3c258dc18dccb02715d3ee26ed477493fb853120fe57abe3a3eed4fc761edfd406164de29c4e1002dc4432f33471d27ad6e38629633367a35ce2fe23bb0392f9668002d1e22800426f6e6d617469202d205270742032",
+  "source": "uploader",
+  "inserted_by": "e829ed7a42f9e8f11c711b42c2276435818f399b5a443c93fa3d5f1db15c5f89",
+  "updated_by": "e829ed7a42f9e8f11c711b42c2276435818f399b5a443c93fa3d5f1db15c5f89"
+ },
+ {
+  "public_key": "d3ccd220d360b5e32e227739c4bbacb51bf74c084fb8d28a22cdb674c9658ba2",
+  "type": 1,
+  "adv_name": "BandieraNera",
+  "last_advert": "2026-03-15T07:34:00.000Z",
+  "adv_lat": 40.3697,
+  "adv_lon": -3.60772,
+  "inserted_date": "2026-03-15T08:34:02.000Z",
+  "updated_date": "2026-03-15T08:34:02.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 5,
+   "sf": 8
+  },
+  "link": "meshcore://1100d3ccd220d360b5e32e227739c4bbacb51bf74c084fb8d28a22cdb674c9658ba2f86eb669b50ecc2c70ffaa7e4fdf82d52b45d700dabc6928d5aeb26556d4b5189923434dbb0ef9162c5bcf9b60e49e03227a5f8f29def0adab96c4968e890c27aafdf2009131fe670253f3c8ff42616e64696572614e657261",
+  "source": "app",
+  "inserted_by": "d3ccd220d360b5e32e227739c4bbacb51bf74c084fb8d28a22cdb674c9658ba2",
+  "updated_by": null
+ },
+ {
+  "public_key": "02907a5bdca6a7577d2f11ced9bf8ce2d256af0729baee2459fe8557a04e7a26",
+  "type": 1,
+  "adv_name": "MarcFBlau",
+  "last_advert": "2026-01-26T12:55:53.000Z",
+  "adv_lat": 41.5396,
+  "adv_lon": 1.86774,
+  "inserted_date": "2026-01-26T13:55:53.000Z",
+  "updated_date": "2026-01-26T13:55:53.000Z",
+  "params": {
+   "freq": 869.525,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://110002907a5bdca6a7577d2f11ced9bf8ce2d256af0729baee2459fe8557a04e7a26697277691478bf5487578100dc55e5f5c3743f8c732a2f749a33466d3a78a4fc05a169b15f12945aab2fd343f3aeb3464696b66153fbd1dd2771d8abdd23532a26f5ce00911ed87902d97f1c004d61726346426c6175",
+  "source": "app",
+  "inserted_by": "02907a5bdca6a7577d2f11ced9bf8ce2d256af0729baee2459fe8557a04e7a26",
+  "updated_by": null
+ },
+ {
+  "public_key": "d9a570c31a35213106d6bf705ba507573626e145cea1451210ea7a189758a9d5",
+  "type": 1,
+  "adv_name": "Jcmega 🇪🇦",
+  "last_advert": "2025-12-18T11:48:37.000Z",
+  "adv_lat": 42.522,
+  "adv_lon": -7.51091,
+  "inserted_date": "2025-12-18T12:48:38.000Z",
+  "updated_date": "2025-12-18T12:48:38.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100d9a570c31a35213106d6bf705ba507573626e145cea1451210ea7a189758a9d525f8436960f728c4a2d5d7ec43d461399249a007ec1a141bc77b28f228c3bd4dea860d0c1a00ea56eb1fd259fcb8e6cde3a602571071683f2813f02d0a06e6f6c1f6530c91b9d5880282648dff4a636d65676120f09f87aaf09f87a6",
+  "source": "app",
+  "inserted_by": "d9a570c31a35213106d6bf705ba507573626e145cea1451210ea7a189758a9d5",
+  "updated_by": null
+ },
+ {
+  "public_key": "8e63763de5be65a09ce3890d8860b4b31987da9f77b5be64f5d7ad8a3d2394ad",
+  "type": 1,
+  "adv_name": "☘️Trèbol",
+  "last_advert": "2026-01-22T11:50:31.000Z",
+  "adv_lat": 41.5437,
+  "adv_lon": 1.75581,
+  "inserted_date": "2026-01-22T12:50:32.000Z",
+  "updated_date": "2026-01-22T12:50:32.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://11008e63763de5be65a09ce3890d8860b4b31987da9f77b5be64f5d7ad8a3d2394ad171d7269dc54046c00b5cb960f91d0b4ec8fd7f0326a7f62aae079e03131919934d010925a3737cbb58e9937fbab643c0d2954ede9cbfe322debecae0691218084385f079104e87902a4ca1a00e29898efb88f5472c3a8626f6c",
+  "source": "app",
+  "inserted_by": "8e63763de5be65a09ce3890d8860b4b31987da9f77b5be64f5d7ad8a3d2394ad",
+  "updated_by": null
+ },
+ {
+  "public_key": "7d443aa583a217ff16e5259d40b57c1bc930591d81f43af48dcc055d31dadd2d",
+  "type": 1,
+  "adv_name": "Alfa_Aleja",
+  "last_advert": "2025-11-14T10:58:00.000Z",
+  "adv_lat": 41.4644,
+  "adv_lon": 2.27369,
+  "inserted_date": "2025-11-14T11:57:32.000Z",
+  "updated_date": "2025-11-14T11:58:01.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://11007d443aa583a217ff16e5259d40b57c1bc930591d81f43af48dcc055d31dadd2d48191769137acbb82c8d708f377d6b11a0350d0ae87ae00eae12d13fbcb14a1e754bce1c7616e3a473a1e949f693b3bfe27bd493dc601f714466f7e3b6ef535aa802010c9176b2780296b12200416c66615f416c656a61",
+  "source": "app",
+  "inserted_by": "7d443aa583a217ff16e5259d40b57c1bc930591d81f43af48dcc055d31dadd2d",
+  "updated_by": "7d443aa583a217ff16e5259d40b57c1bc930591d81f43af48dcc055d31dadd2d"
+ },
+ {
+  "public_key": "38e9acccc96b8f0be918e5b8f9263f59eb046274a4adaa79f19f5b0c79a59dc4",
+  "type": 1,
+  "adv_name": "CAYA🇪🇦",
+  "last_advert": "2026-01-07T12:28:27.000Z",
+  "adv_lat": 42.2554,
+  "adv_lon": -7.38186,
+  "inserted_date": "2026-01-07T13:28:30.000Z",
+  "updated_date": "2026-01-07T13:28:30.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://110038e9acccc96b8f0be918e5b8f9263f59eb046274a4adaa79f19f5b0c79a59dc47b5f5e69685e77e6f41c1dd8b1513fae2224237a46b6a6106139c691090914b73abd0b669ae9726e190798fbf9641f99e4f2d675df6bf9835d94e198d53bd7ed786b97029147c484029f5c8fff43415941f09f87aaf09f87a6",
+  "source": "app",
+  "inserted_by": "38e9acccc96b8f0be918e5b8f9263f59eb046274a4adaa79f19f5b0c79a59dc4",
+  "updated_by": null
+ },
+ {
+  "public_key": "8bc81e6fd023a0756a0632a247018940d55d79edbf6fab393e47928290e469ab",
+  "type": 3,
+  "adv_name": "VILAGARCIA Room",
+  "last_advert": "2026-05-01T14:37:57.000Z",
+  "adv_lat": 42.5967,
+  "adv_lon": -8.76382,
+  "inserted_date": "2026-05-01T16:48:17.000Z",
+  "updated_date": "2026-05-01T16:48:17.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://11008bc81e6fd023a0756a0632a247018940d55d79edbf6fab393e47928290e469abe5d6f46959441c6ae711c2fae70b754e318a91203641aaf6bf395b7559b80ca4a5fef4d2af85d1175d025e7215e4ee2efcde5e3c77ca23e324b4d3150ff388a6a7cfd0059334f9890254467aff56494c4147415243494120526f6f6d",
+  "source": "app",
+  "inserted_by": "6d2f1f1de74c92704d2657d52a2cf36bf87e11a1d6db098b337148446d40315a",
+  "updated_by": null
+ },
+ {
+  "public_key": "0d1933f84eb0ad2fc132b0506636b4795c872a4161fc6bcbb08fec603fb23be1",
+  "type": 3,
+  "adv_name": "JM Room V4",
+  "last_advert": "2024-12-28T19:00:37.000Z",
+  "adv_lat": 41.4056,
+  "adv_lon": 2.1706,
+  "inserted_date": "2026-04-23T09:18:04.000Z",
+  "updated_date": "2026-10-29T05:23:54.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://1102e7470d1933f84eb0ad2fc132b0506636b4795c872a4161fc6bcbb08fec603fb23be1e55870675e38f0ccaaa1611ea3d4d9caf1107cf7c02faa0ad7c505e217fa45f45048310bb5b53af4bbeab26df1225f8c042fcd2fa0a46b42e19a96833340ab19c0dfd2089382cc7702e81e21004a4d20526f6f6d205634",
+  "source": "uploader",
+  "inserted_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533",
+  "updated_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533"
+ },
+ {
+  "public_key": "d9e016ef08c777c568775a7725f15972ad31d375729688354b88354cefa9a55c",
+  "type": 3,
+  "adv_name": "olesa-fgc room",
+  "last_advert": "2026-08-11T05:06:18.000Z",
+  "adv_lat": 41.5418,
+  "adv_lon": 1.88845,
+  "inserted_date": "2026-08-11T15:07:16.000Z",
+  "updated_date": "2026-08-11T15:07:16.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1140d9e016ef08c777c568775a7725f15972ad31d375729688354b88354cefa9a55ceac97a6ad4c1a98c4bc9d14dd9de8e8a275a2f4e1e19b5db0c66caf57c733404e192aa5e7a89d9809e207be5183cbe1b80d0442af9afa00efe62f5fb40b05c293cff2609939ee07902c2d01c006f6c6573612d66676320726f6f6d",
+  "source": "app",
+  "inserted_by": "38806b17c2d7808b7c9124b9ea2a888f8e7868343d45f7a4a84300e2ea1a985a",
+  "updated_by": null
+ },
+ {
+  "public_key": "f05c3cac175a39b56164446ddc9cca08dbf8c8240922d54e44c2600a434a0db2",
+  "type": 4,
+  "adv_name": "PMicro Sensor FRazz",
+  "last_advert": "2026-10-29T10:14:47.000Z",
+  "adv_lat": 41.4134,
+  "adv_lon": 2.18498,
+  "inserted_date": "2026-10-28T20:14:14.000Z",
+  "updated_date": "2026-10-29T11:17:16.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://11030bbd47f05c3cac175a39b56164446ddc9cca08dbf8c8240922d54e44c2600a434a0db2a72ae36a966302820b4f44e98ad5c374771c0dbace875d4a46b43112da49092956cf8f852027e8432ef935f972a1cc91919b28974ad62420abb7cf368f65060c231c9b059433eb770218572100504d6963726f2053656e736f72204652617a7a",
+  "source": "uploader",
+  "inserted_by": "3c4724ac8394b24e3d2948cd16eed4f804472f1104ce61c588fc11ab9efedd8c",
+  "updated_by": "5ea42f0de7446c905e323f1c5cea31207780a1d5f13c0a7184ab95d3ce241533"
+ },
+ {
+  "public_key": "f3aed1605f28a4275aefaa11724955483db7c395fc4e3d7fe477acf86049be67",
+  "type": 2,
+  "adv_name": "FR30 Alès Nord Test",
+  "last_advert": "2024-05-22T20:52:32.000Z",
+  "adv_lat": 44.1735,
+  "adv_lon": 4.08502,
+  "inserted_date": "2026-08-09T11:33:46.000Z",
+  "updated_date": "2026-10-28T22:42:33.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 8,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://10f97500004380c7106ad81af3aed1605f28a4275aefaa11724955483db7c395fc4e3d7fe477acf86049be6730774e6620ea60a890208454fca19d9b7c1f3b489c925bb64d3bb9ba1b30f61c5bf8b78c898f0854812877cdc37877ab902485a7066fc8deda1b32a6dc51eed4b8df1b0a92e208a2021d553e004652333020416cc3a873204e6f72642054657374",
+  "source": "uploader",
+  "inserted_by": "c5d4490583bfe4fe77aece4cc4d4a57150f5c2aa129ad9a1f675a4531092b73c",
+  "updated_by": "b56ff707a752f45db847f940c82d7576b0d75dbe609c51caacebccccef65d24d"
+ },
+ {
+  "public_key": "e5798e632914cbef6e79dadec73ea0a648e6ba2ef5425785bd7f68841e7ffa41",
+  "type": 2,
+  "adv_name": "SA.SMG Tubarão Vermelh",
+  "last_advert": "2024-09-30T19:05:50.000Z",
+  "adv_lat": 39.0256,
+  "adv_lon": -8.79361,
+  "inserted_date": "2026-08-18T20:36:56.000Z",
+  "updated_date": "2026-09-07T11:32:13.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100e5798e632914cbef6e79dadec73ea0a648e6ba2ef5425785bd7f68841e7ffa41ae12fb66f7c71393109441ea9b6265b9a4cf46fee31b1d2519df8b20812ab3bc545d93836d18123d28d38395aa58389967cba95c6ae8c5359178d2465ea9311d73a15a0892987b5302f6d179ff53412e534d47205475626172c3a36f205665726d656c68",
+  "source": "app",
+  "inserted_by": "50053834a7f94e45affc3f42dd5bf0c879a42638b4d53573b997d49eca275d38",
+  "updated_by": "50053834a7f94e45affc3f42dd5bf0c879a42638b4d53573b997d49eca275d38"
+ },
+ {
+  "public_key": "64f585743aa121e9e52832f07c4980e47df14ed49b75000818dd961c0b808591",
+  "type": 2,
+  "adv_name": "LI.VFX PSI X",
+  "last_advert": "2024-06-14T04:55:51.000Z",
+  "adv_lat": 38.8604,
+  "adv_lon": -9.07507,
+  "inserted_date": "2026-09-26T17:10:47.000Z",
+  "updated_date": "2026-10-29T12:46:24.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://120064f585743aa121e9e52832f07c4980e47df14ed49b75000818dd961c0b80859177e96b668a170b52bab44530c258e68a73c0131f1970640c2cd8226c3c8c2d33ccbc80a3b8fecec4f46a0e6dce6aed7134af0345c78f294688ea1d3eb31d9c7ec79006079284f65002828675ff4c492e564658205053492058",
+  "source": "uploader",
+  "inserted_by": "2aa6afb7295b8f123cdd8da57933652cbbec3dbb3dd04ed222d64d27e8f39ec3",
+  "updated_by": "16bcf01c6f33559e8ba593b01dc99e5361b6a9508143cb96649e886988310cd8"
+ },
+ {
+  "public_key": "b2fa90e42682d684f5c577d35f8b21a719589b2a5dceb18e8a1696e767fc0ecc",
+  "type": 2,
+  "adv_name": "LI.LSB Carnide-S G4/8",
+  "last_advert": "2026-10-29T04:20:15.000Z",
+  "adv_lat": 38.7643,
+  "adv_lon": -9.1814,
+  "inserted_date": "2025-07-19T00:06:48.000Z",
+  "updated_date": "2026-10-29T05:20:31.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 6,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://110267c1b2fa90e42682d684f5c577d35f8b21a719589b2a5dceb18e8a1696e767fc0ecc8fd7e26a2150a9c23fbfeb63cea915e04fe1d93cb4dddf2964d9955507e4cda2b20dbd6e933884f9b17817cb0ed8d6e33cc2c5cfeea062b3a1a4f6c05ab5529fe0af7f04920d7f4f0228e773ff4c492e4c5342204361726e6964652d532047342f38",
+  "source": "uploader",
+  "inserted_by": "c07fc59b61e6b0a1e0e30f8f5183c4323e9116f31ba6829ad6ec5aa8900af6e0",
+  "updated_by": "c0ebae76e82c64efbba4e4183257b7c928ad673bc97aa186ba907c8badc43962"
+ },
+ {
+  "public_key": "6dc53e7d0d70960283207191c6b3c7b797814a009d261af6476c608efd870b13",
+  "type": 2,
+  "adv_name": "Zfields Repeater",
+  "last_advert": "2024-11-21T07:00:56.000Z",
+  "adv_lat": 50.9843,
+  "adv_lon": 4.45214,
+  "inserted_date": "2026-04-20T04:11:45.000Z",
+  "updated_date": "2026-10-29T05:35:27.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 8,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://1104454755916dc53e7d0d70960283207191c6b3c7b797814a009d261af6476c608efd870b13b8e83e67f1821ab674e88624e99780a06005f9c5b5dfc4162a631c2e881dd6aa86469dcdea6e625a0941fea7faccb0832016ef38233b67eb7cce4cbef0f85054dfadb505928df5090327ef43005a6669656c6473205265706561746572",
+  "source": "uploader",
+  "inserted_by": "d3d852f6d60fe29abab7f4a1d79d08c0151ebab98bca2d93c8f221d9c34be793",
+  "updated_by": "beb442f6f6abe0bd60daa455eddc15e3747c3afacb4900e97937c7f08fb822be"
+ },
+ {
+  "public_key": "d300595e6bc01301f2fcd27fc63536385b1c2492b33ec05242802cc17e2e1055",
+  "type": 2,
+  "adv_name": "🗿Bellevue Hill",
+  "last_advert": "2024-05-28T20:52:35.000Z",
+  "adv_lat": -33.8834,
+  "adv_lon": 151.257,
+  "inserted_date": "2026-05-14T01:53:08.000Z",
+  "updated_date": "2026-10-29T13:51:49.000Z",
+  "params": {
+   "freq": 915.075,
+   "cr": 5,
+   "sf": 9,
+   "bw": 125
+  },
+  "link": "meshcore://1144deaf8202fae7e597d300595e6bc01301f2fcd27fc63536385b1c2492b33ec05242802cc17e2e10553360566633a3d7fefe7c53ff38e8f37c5bf5e218281885865d70bec4362bb50f577bd3f18a134b6f81b65f9297541cee8868b2c2b110fa866ae9675cd49fab07a5f9b60d9220fbfafdeafe0309f09f97bf42656c6c657675652048696c6c",
+  "source": "uploader",
+  "inserted_by": "d007e1ab4a78b8a4aef4b395108c4bfadb0d5c778fb204db7795933d07b7258d",
+  "updated_by": "db06a155a10262935b0294f6099f3a99bbd98164b719223438620a695f9e1875"
+ },
+ {
+  "public_key": "0f3c0886105b3fb58ecfa71fb1fa0119d35b0ba8cdddea04d99feebe1f7645bb",
+  "type": 2,
+  "adv_name": "de.he.di 2 reewaale.net",
+  "last_advert": "2024-06-19T08:52:33.000Z",
+  "adv_lat": 49.8871,
+  "adv_lon": 8.94347,
+  "inserted_date": "2026-07-26T17:16:48.000Z",
+  "updated_date": "2026-10-25T03:49:37.000Z",
+  "params": {
+   "freq": 869.618,
+   "cr": 8,
+   "sf": 8,
+   "bw": 62.5
+  },
+  "link": "meshcore://10774e000082cef22edccd7d0f3c0886105b3fb58ecfa71fb1fa0119d35b0ba8cdddea04d99feebe1f7645bb71b87266998a04ad16fcd05a29758ab1e38d45dd93845a0483b6547911b7f5e41700508213df2003026ffbab3b280e4ac2ce8da9109f5e45daa4a8b5d1a25939c696bd04925a37f9027077880064652e68652e64692032207265657761616c652e6e6574",
+  "source": "uploader",
+  "inserted_by": "55117786dbfcc2702117f589823d0b7c622831b77e47cfaec8f98b1d77322504",
+  "updated_by": "cdcc39d3794c93d983f7eb325da8202c6d698e78a80cdb9bb720d0700f390a15"
+ },
+ {
+  "public_key": "705411fc2bea647c5cadf6c969f4f683cfc72c3951aff76b49ef36d46ae10bec",
+  "type": 2,
+  "adv_name": "🍀R_Teston_Solar",
+  "last_advert": "2026-10-28T07:30:48.000Z",
+  "adv_lat": 43.8684,
+  "adv_lon": -79.541,
+  "inserted_date": "2026-08-25T18:14:43.000Z",
+  "updated_date": "2026-10-28T08:30:57.000Z",
+  "params": {
+   "freq": 910.525,
+   "cr": 5,
+   "sf": 7,
+   "bw": 62.5
+  },
+  "link": "meshcore://1186deefe825733c352c308bfcfc0be6d9067cae705411fc2bea647c5cadf6c969f4f683cfc72c3951aff76b49ef36d46ae10becb8b2e16a54f7cd04b6184dff9d88934930621c7fa9f1c26263420dcd85c7c23cafe0b5fbe1c1cd93d8fd63a41ba91df327f72903d2b3adbb63a6b0fa09b300e999a2c6019204619d020c4d42fbf09f8d80525f546573746f6e5f536f6c6172",
+  "source": "uploader",
+  "inserted_by": "3415733a412ffbbe2322714d9af2d065b30d49745c05a0338677203cf361d18f",
+  "updated_by": "3415733a412ffbbe2322714d9af2d065b30d49745c05a0338677203cf361d18f"
+ },
+ {
+  "public_key": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "type": 2,
+  "adv_name": "sin posición",
+  "last_advert": "2026-03-20T19:53:49.000Z",
+  "adv_lat": 0,
+  "adv_lon": 0,
+  "inserted_date": "2026-03-23T20:07:26.000Z",
+  "updated_date": "2026-03-23T20:07:26.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://110038bdf11c35861469dbfaf80d8f4f4d41fe441204c416eae1489af286ffbf6bd8ddb3bd694867870cef9c87b850c5c8ddfe6d0e771a56b5936ccd2bf9c0435cdd725c50085ac98d7cdddfc8ba3def8a17dc35f25ca59eb3127d0a114ad176e37bb16576069220ae93029cb27fff4f60506574c3b36ef09f97bc",
+  "source": "app",
+  "inserted_by": "c78898ee0934c6b6352d5e28fef2692f4f9f286aad7b0007aa3a3faaa76cb850",
+  "updated_by": null
+ },
+ {
+  "public_key": "012f75220373cea57e3a1e8f01fb9178058f096ad6fda3be3b0588c40d9f74d1",
+  "type": 1,
+  "adv_name": "Jcmega 🇪🇦",
+  "last_advert": "2026-01-22T14:35:57.000Z",
+  "adv_lat": 42.5155,
+  "adv_lon": -7.51493,
+  "inserted_date": "2026-01-22T15:36:00.000Z",
+  "updated_date": "2026-01-22T15:36:00.000Z",
+  "params": {
+   "freq": 869.618,
+   "bw": 62.5,
+   "cr": 6,
+   "sf": 7
+  },
+  "link": "meshcore://1100012f75220373cea57e3a1e8f01fb9178058f096ad6fda3be3b0588c40d9f74d1dd437269639802691b4d70613209cf24ee90890e9fd2e79ccfbc84a7d0d2932a6a861179d94d8e322ff9cf8cea63733ec5dbe6d4beabbf139af7383ecef8aeca30180b02915ebc8802d2548dff4a636d65676120f09f87aaf09f87a6",
+  "source": "app",
+  "inserted_by": "012f75220373cea57e3a1e8f01fb9178058f096ad6fda3be3b0588c40d9f74d1",
+  "updated_by": null
+ }
+]

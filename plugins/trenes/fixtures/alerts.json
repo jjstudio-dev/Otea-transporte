@@ -1,0 +1,400 @@
+{
+ "header": {
+  "gtfsRealtimeVersion": "2.0",
+  "timestamp": "1791358372"
+ },
+ "entity": [
+  {
+   "id": "AVISO_483553",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1774611420"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "10T0114C9"
+     },
+     {
+      "routeId": "10T0116C9"
+     },
+     {
+      "routeId": "10T0025C9"
+     },
+     {
+      "routeId": "10T0026C9"
+     },
+     {
+      "routeId": "10T0113C9"
+     },
+     {
+      "routeId": "10T0115C9"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "#MadC9 Por obras de reforma integral en la línea C-9, se encuentra suspendido el servicio de trenes entre las estaciones de Cercedilla-Puerto de Navacerrada-Los Cotos. Se ha establecido un servicio especial de autobuses con reserva de plaza.",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_512648",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1789039200"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "40T0042C3"
+     },
+     {
+      "routeId": "40T0044C3"
+     },
+     {
+      "routeId": "40T0033C3"
+     },
+     {
+      "routeId": "40T0060C3"
+     },
+     {
+      "routeId": "40T0007C3"
+     },
+     {
+      "routeId": "40T0062C3"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "#LÍNEA C3. SERVICIO ALTERNATIVO POR AUTOBÚS entre las estaciones de Valencia Font de Sant Lluis y Valencia Sant Isidre por obras de mejora en la infraestructura desde el 13 de septiembre. Los viajeros con título de transporte SUMA y destino València, también pueden realizar transbordo en València Sant Isidre con Metro. Consulte los horarios en: https://renfe.com/es/es/cercanias/cercanias-valencia/horarios#/buscar",
+       "language": "es"
+      },
+      {
+       "text": "#LÍNIA C3. SERVEI ALTERNATIU PER AUTOBÚS entre les estacions de València Font de Sant Lluis i València Sant Isidre per obres de millora en la infraestructura des de el 13 de setembre. Els viatgers amb títol de transport SUMA i destí València, també poden realitzar transbord a València Sant Isidre amb Metro. Consulte els horaris en: https://renfe.com/es/es/cercanias/cercanias-valencia/horarios#/buscar",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_518337",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1791357780"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "51T0244R3"
+     },
+     {
+      "routeId": "51T0015R3"
+     },
+     {
+      "routeId": "51T0233R3"
+     },
+     {
+      "routeId": "51T0135R3"
+     },
+     {
+      "routeId": "51T0222R3"
+     },
+     {
+      "routeId": "51T0039R3"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "Circulación ferroviaria entre La Garriga - Puigcerdà/La Tor de Querol con afectaciones. Servicio alternativo por carretera entre Ripoll - Puigcerdà i Fabra i Puig - Puigcerdà.",
+       "language": "es"
+      },
+      {
+       "text": "Circulació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol amb afectacions. S'estableix un servei alternatiu per carretera entre Ripoll i Puigcerdà i entre Fabra i Puig i Puigcerdà.",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_518348",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1791355080"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "51T0146R1"
+     },
+     {
+      "routeId": "51T0002R1"
+     },
+     {
+      "routeId": "51T0157R1"
+     },
+     {
+      "routeId": "51T0148R1"
+     },
+     {
+      "routeId": "51T0159R1"
+     },
+     {
+      "routeId": "51T0246R1"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "Circulación ferroviaria entre L'Hospitalet de Llobregat y Blanes fuera de su horario habitual. Se establece un servicio alternativo por carretera entre Blanes y Maçanet-Massanes",
+       "language": "es"
+      },
+      {
+       "text": "Circulació ferroviària entre L'Hospitalet de Llobregat i Blanes fora del seu horari habitual. S'estableix un servei alternatiu per carretera entre Blanes i Maçanet-Massanes.",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_517064",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1790866800"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "10T0042C8"
+     },
+     {
+      "routeId": "10T0044C8"
+     },
+     {
+      "routeId": "10T0046C8"
+     },
+     {
+      "routeId": "10T0090C8"
+     },
+     {
+      "routeId": "10T0040C8"
+     },
+     {
+      "routeId": "10T0041C8"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "#MadC8b Por obras de mejora en la infraestructura, del 10 al 12 de octubre, los trenes no prestan servicio entre Villalba de Guadarrama y Cercedilla. Se dispone de un servicio especial de autobús con parada en estaciones intermedias. ",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_516750",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1790758620"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "10T0035C5"
+     },
+     {
+      "routeId": "10T0048C5"
+     },
+     {
+      "routeId": "10T0101C5"
+     },
+     {
+      "routeId": "10T0018C5"
+     },
+     {
+      "routeId": "10T0036C5"
+     },
+     {
+      "routeId": "10T0047C5"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "#MadC5 Por obras de mejora en la infraestructura, los fines de semana del 3-4, 17-18 y 24-25 de octubre entre las 00:30h y las 10:00h, los trenes inician y finalizan su recorrido en Atocha. ",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_518335",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1791356520"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "10T0011C4"
+     },
+     {
+      "routeId": "10T0068C4"
+     },
+     {
+      "routeId": "10T0095C4"
+     },
+     {
+      "routeId": "10T0067C4"
+     },
+     {
+      "routeId": "10T0012C4"
+     },
+     {
+      "routeId": "10T0096C4"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "#MadC4b Por reajuste de servicio, tren con salida de Colmenar Viejo a las 09:05h, y destino Parla, hoy inicia su recorrido en la estación de Tres Cantos a las 09:11h, aproximadamente. Siguiente tren con origen Colmenar Viejo, y destino Parla, tiene prevista su salida a las 09:18h, aproximadamente.",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AVISO_516334",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1790585520"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "45T0002C1"
+     },
+     {
+      "routeId": "45T0001C1"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "Pruebas, disculpen las molestias",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "INFO_516422",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1790662320"
+     }
+    ],
+    "informedEntity": [
+     {
+      "routeId": "60T0001C1"
+     },
+     {
+      "routeId": "60T0023C3"
+     },
+     {
+      "routeId": "60T0012C4"
+     },
+     {
+      "routeId": "60T0018C5"
+     },
+     {
+      "routeId": "60T0005C3"
+     },
+     {
+      "routeId": "60T0016C4"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "SAN MAMES. Luis Briñas irtenbidea. 1. trenbideko eskailerak mekanikoak zerbitzuz kanpo daude. // Salida Luis Briñas. Escaleras mecánicas de vía 1 se encuentran fuera de servicio.",
+       "language": "es"
+      },
+      {
+       "text": "SAN MAMES. Luis Briñas irtenbidea. 1. trenbideko eskailerak mekanikoak zerbitzuz kanpo daude. // Salida Luis Briñas. Escaleras mecánicas de vía 1 se encuentran fuera de servicio.",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "INFO_518355",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1791357480"
+     }
+    ],
+    "informedEntity": [
+     {
+      "stopId": "70100"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "Ascensor de Vicálvaro, que da acceso a vías 1 y 3, sentido Chamartín, El Escorial, Cercedilla y Príncipe Pío, se encuentra fuera de servicio",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "INFO_518353",
+   "alert": {
+    "activePeriod": [
+     {
+      "start": "1791356580"
+     }
+    ],
+    "informedEntity": [
+     {
+      "stopId": "35001"
+     }
+    ],
+    "descriptionText": {
+     "translation": [
+      {
+       "text": "Ascensor de la estación de Leganés que da acceso del vestíbulo a la vía 1 y 3 sentido Móstoles - El Soto, se encuentra fuera de servicio. ",
+       "language": "es"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

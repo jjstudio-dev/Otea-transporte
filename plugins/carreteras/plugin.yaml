@@ -1,0 +1,18 @@
+id: carreteras
+name: Carreteras (DGT)
+version: 0.1.0
+category: city
+core_api: ">=1.12,<2.0"
+description: >
+  Incidencias en las carreteras de España de la DGT (DATEX II v3, cada 10 minutos): carreteras cortadas,
+  inundaciones, desprendimientos, accidentes y firme dañado, con coordenadas (mapa y Riesgos). Las de cerca de tus
+  ubicaciones salen en «Lo importante cerca». No incluye País Vasco ni Cataluña.
+requires: { network: internet }
+permissions: { allowed_hosts: [nap.dgt.es] }
+offline: cached
+attribution: "Dirección General de Tráfico (DGT) · Punto de Acceso Nacional"
+coverage: { scope: countries, countries: [ES], label: "Carreteras de España salvo País Vasco y Cataluña" }
+settings:
+  radius_km: { type: number, label: "Incidencias a menos de", unit: km, default: 30, min: 2, max: 200 }
+freshness:
+  incidencias: { fresh: 1800, stale: 7200 }

@@ -1,0 +1,84 @@
+id: swpc
+name: NOAA SWPC (clima espacial)
+version: 0.2.0
+core_api: ">=1.5,<2.0"
+category: space
+description: >
+  Índice Kp planetario (3 h y de 1 minuto), viento solar en tiempo real (velocidad, Bt y Bz) y flujo de
+  rayos X de GOES (fulguraciones). Base para auroras, GNSS y apagones de radio HF.
+requires: { network: internet }
+permissions: { allowed_hosts: [services.swpc.noaa.gov] }
+offline: cached
+attribution: "NOAA Space Weather Prediction Center"
+
+components:
+  - id: kp_3h
+    kind: series
+    schedule: "*/15 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json" }
+    items: ""
+    map:
+      series_key: { value: swpc.kp }
+      at: { path: time_tag, format: iso }
+      value: Kp
+      unit: { value: Kp }
+  - id: kp_1m
+    kind: series
+    schedule: "*/10 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json" }
+    items: ""
+    map:
+      series_key: { value: swpc.kp_1m }
+      at: { path: time_tag, format: iso }
+      value: estimated_kp
+      unit: { value: Kp }
+  # Verificados el 2026-10-20: los resúmenes pesan < 100 bytes; el producto rtsw de 1 min pesa 2,6 MB (no se usa)
+  - id: solar_wind_speed
+    kind: series
+    schedule: "*/5 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/products/summary/solar-wind-speed.json" }
+    items: ""
+    map:
+      series_key: { value: swpc.solar_wind_speed }
+      at: { path: time_tag, format: iso }
+      value: { path: proton_speed, scale: 1000 }
+      unit: { value: m/s }
+  - id: imf_bt
+    kind: series
+    schedule: "*/5 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/products/summary/solar-wind-mag-field.json" }
+    items: ""
+    map:
+      series_key: { value: swpc.imf_bt }
+      at: { path: time_tag, format: iso }
+      value: bt
+      unit: { value: nT }
+  - id: imf_bz
+    kind: series
+    schedule: "*/5 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/products/summary/solar-wind-mag-field.json" }
+    items: ""
+    map:
+      series_key: { value: swpc.imf_bz }
+      at: { path: time_tag, format: iso }
+      value: bz_gsm
+      unit: { value: nT }
+  - id: xray_flux
+    kind: series
+    schedule: "*/15 * * * *"
+    run_on_start: true
+    request: { url: "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json" }
+    items: ""
+    filter: { path: energy, equals: "0.1-0.8nm" }     # canal largo: escala de fulguraciones A/B/C/M/X
+    map:
+      series_key: { value: swpc.xray_flux_long }
+      at: { path: time_tag, format: iso }
+      value: flux
+      unit: { value: W/m2 }
+# Parte web en tiempo de ejecución: capas y widgets
+web: { entry: web/index.js }

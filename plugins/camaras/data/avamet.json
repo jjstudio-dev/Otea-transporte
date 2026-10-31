@@ -1,0 +1,3032 @@
+{
+ "source": "AVAMET meteoXarxa",
+ "url": "https://www.avamet.org/mxo-webcams.php",
+ "generated": "2026-10-29",
+ "count": 336,
+ "stations": [
+  {
+   "id": "c01m038e01",
+   "name": "Castellfort",
+   "altitude_m": 1181,
+   "comarca": "els Ports",
+   "webcams": 4,
+   "lat": 40.50233,
+   "lon": -0.19081
+  },
+  {
+   "id": "c01m061e01",
+   "name": "Forcall",
+   "altitude_m": 692,
+   "comarca": "els Ports",
+   "webcams": 2,
+   "lat": 40.64257,
+   "lon": -0.19841
+  },
+  {
+   "id": "c01m068e01",
+   "name": "Herbers",
+   "altitude_m": 753,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.71879,
+   "lon": -0.00353
+  },
+  {
+   "id": "c01m080e01",
+   "name": "Morella · centro",
+   "altitude_m": 980,
+   "comarca": "els Ports",
+   "webcams": 2,
+   "lat": 40.619,
+   "lon": -0.1
+  },
+  {
+   "id": "c01m080e03",
+   "name": "Morella · Fàbrica Giner",
+   "altitude_m": 766,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.61941,
+   "lon": -0.13273
+  },
+  {
+   "id": "c01m083e01",
+   "name": "Olocau del Rey · la Magdalena (Electra del Maestrazgo)",
+   "altitude_m": 1152,
+   "comarca": "els Ports",
+   "webcams": 3,
+   "lat": 40.64104,
+   "lon": -0.33015
+  },
+  {
+   "id": "c01m091e01",
+   "name": "Portell de Morella",
+   "altitude_m": 1074,
+   "comarca": "els Ports",
+   "webcams": 3,
+   "lat": 40.5325,
+   "lon": -0.2625
+  },
+  {
+   "id": "c01m112e01",
+   "name": "la Todolella",
+   "altitude_m": 792,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.64831,
+   "lon": -0.24701
+  },
+  {
+   "id": "c01m127e01",
+   "name": "Vallibona",
+   "altitude_m": 644,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.60324,
+   "lon": 0.04596
+  },
+  {
+   "id": "c01m129e02",
+   "name": "Vilafranca",
+   "altitude_m": 1132,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.42831,
+   "lon": -0.25883
+  },
+  {
+   "id": "c01m129e03",
+   "name": "Vilafranca · la Pobla del Bellestar",
+   "altitude_m": 1140,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.46374,
+   "lon": -0.3112
+  },
+  {
+   "id": "c01m129e05",
+   "name": "Vilafranca · Pla de Mossorro",
+   "altitude_m": 1163,
+   "comarca": "els Ports",
+   "webcams": 1,
+   "lat": 40.39891,
+   "lon": -0.25788
+  },
+  {
+   "id": "c01m141e01",
+   "name": "Sorita",
+   "altitude_m": 626,
+   "comarca": "els Ports",
+   "webcams": 2,
+   "lat": 40.7277,
+   "lon": -0.1697
+  },
+  {
+   "id": "c02m001e05",
+   "name": "Atzeneta del Maestrat · Pla de Meanes",
+   "altitude_m": 393,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.25489,
+   "lon": -0.13307
+  },
+  {
+   "id": "c02m001e06",
+   "name": "Atzeneta del Maestrat · el Castell",
+   "altitude_m": 502,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.19685,
+   "lon": -0.20285
+  },
+  {
+   "id": "c02m003e03",
+   "name": "Albocàsser",
+   "altitude_m": 525,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.35653,
+   "lon": 0.02331
+  },
+  {
+   "id": "c02m014e04",
+   "name": "Ares del Maestrat · la Vall de Catí (Electra del Maestrazgo)",
+   "altitude_m": 690,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.40092,
+   "lon": -0.0424
+  },
+  {
+   "id": "c02m014e05",
+   "name": "Ares del Maestrat · (Electra del Maestrazgo)",
+   "altitude_m": 1197,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.45639,
+   "lon": -0.13179
+  },
+  {
+   "id": "c02m025e02",
+   "name": "Benafigos",
+   "altitude_m": 945,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 4,
+   "lat": 40.27666,
+   "lon": -0.20938
+  },
+  {
+   "id": "c02m042e02",
+   "name": "Catí",
+   "altitude_m": 661,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 2,
+   "lat": 40.4719,
+   "lon": 0.0217
+  },
+  {
+   "id": "c02m042e03",
+   "name": "Catí · l′Avellà",
+   "altitude_m": 934,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.50528,
+   "lon": -0.00028
+  },
+  {
+   "id": "c02m042e04",
+   "name": "Catí · Venta de l'Aire (Electra del Maestrazgo)",
+   "altitude_m": 600,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.5218,
+   "lon": 0.06422
+  },
+  {
+   "id": "c02m042e05",
+   "name": "Catí · Mas del Puig Cabrer",
+   "altitude_m": 625,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.48904,
+   "lon": 0.07769
+  },
+  {
+   "id": "c02m051e03",
+   "name": "Culla · Observatori Astronòmic",
+   "altitude_m": 1058,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 2,
+   "lat": 40.32673,
+   "lon": -0.1667
+  },
+  {
+   "id": "c02m103e02",
+   "name": "la Serratella · Ajuntament",
+   "altitude_m": 781,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.31315,
+   "lon": 0.03037
+  },
+  {
+   "id": "c02m103e03",
+   "name": "la Serratella · Sant Joan Nepomucé",
+   "altitude_m": 937,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 3,
+   "lat": 40.32095,
+   "lon": 0.02388
+  },
+  {
+   "id": "c02m111e02",
+   "name": "Tírig",
+   "altitude_m": 463,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.42332,
+   "lon": 0.07626
+  },
+  {
+   "id": "c02m134e01",
+   "name": "Vilar de Canes",
+   "altitude_m": 670,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 1,
+   "lat": 40.35856,
+   "lon": -0.06575
+  },
+  {
+   "id": "c02m139e01",
+   "name": "Vistabella del Maestrat · Sant Joan de Penyagolosa",
+   "altitude_m": 1285,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 2,
+   "lat": 40.25111,
+   "lon": -0.35583
+  },
+  {
+   "id": "c02m139e04",
+   "name": "Vistabella del Maestrat",
+   "altitude_m": 1249,
+   "comarca": "l′Alt Maestrat",
+   "webcams": 2,
+   "lat": 40.29361,
+   "lon": -0.29278
+  },
+  {
+   "id": "c03m027e06",
+   "name": "Benicarló · Caixa Benicarló",
+   "altitude_m": 14,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.41819,
+   "lon": 0.42506
+  },
+  {
+   "id": "c03m036e01",
+   "name": "Canet lo Roig",
+   "altitude_m": 331,
+   "comarca": "el Baix Maestrat",
+   "webcams": 3,
+   "lat": 40.55058,
+   "lon": 0.2427
+  },
+  {
+   "id": "c03m037e02",
+   "name": "Castell de Cabres",
+   "altitude_m": 1150,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.66124,
+   "lon": 0.04171
+  },
+  {
+   "id": "c03m044e01",
+   "name": "Cervera del Maestre",
+   "altitude_m": 288,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.45473,
+   "lon": 0.27716
+  },
+  {
+   "id": "c03m052e02",
+   "name": "Xert",
+   "altitude_m": 447,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.52158,
+   "lon": 0.15938
+  },
+  {
+   "id": "c03m052e03",
+   "name": "Xert · la Mola (Electra del Maestrazgo)",
+   "altitude_m": 799,
+   "comarca": "el Baix Maestrat",
+   "webcams": 4,
+   "lat": 40.53731,
+   "lon": 0.16545
+  },
+  {
+   "id": "c03m052e04",
+   "name": "Xert · Ptda. Mas d'en Sanç",
+   "altitude_m": 453,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.52138,
+   "lon": 0.18053
+  },
+  {
+   "id": "c03m070e01",
+   "name": "la Jana · la Pedrera",
+   "altitude_m": 330,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.50846,
+   "lon": 0.25665
+  },
+  {
+   "id": "c03m089e02",
+   "name": "Peníscola · Gran Hotel Peñiscola",
+   "altitude_m": 2,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.39194,
+   "lon": 0.41306
+  },
+  {
+   "id": "c03m089e07",
+   "name": "Peníscola · Caixa Benicarló",
+   "altitude_m": 1,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.35912,
+   "lon": 0.40175
+  },
+  {
+   "id": "c03m089e08",
+   "name": "Peníscola · Serra d'Irta/el Pebret",
+   "altitude_m": 8,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.30723,
+   "lon": 0.35116
+  },
+  {
+   "id": "c03m093e04",
+   "name": "la Pobla de Benifassà · Coratxà",
+   "altitude_m": 1231,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.69006,
+   "lon": 0.0844
+  },
+  {
+   "id": "c03m093e05",
+   "name": "la Pobla de Benifassà · Fredes",
+   "altitude_m": 1089,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.70548,
+   "lon": 0.17128
+  },
+  {
+   "id": "c03m093e07",
+   "name": "el Ballestar",
+   "altitude_m": 715,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.66399,
+   "lon": 0.17591
+  },
+  {
+   "id": "c03m096e01",
+   "name": "Rossell · Ajuntament",
+   "altitude_m": 475,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.61868,
+   "lon": 0.22145
+  },
+  {
+   "id": "c03m096e02",
+   "name": "Rossell · la Vila",
+   "altitude_m": 490,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.61909,
+   "lon": 0.22527
+  },
+  {
+   "id": "c03m096e03",
+   "name": "Rossell · les Cases del Riu",
+   "altitude_m": 392,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.63526,
+   "lon": 0.26422
+  },
+  {
+   "id": "c03m096e04",
+   "name": "Rossell · Bel",
+   "altitude_m": 957,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.62408,
+   "lon": 0.1632
+  },
+  {
+   "id": "c03m098e02",
+   "name": "la Salzadella",
+   "altitude_m": 339,
+   "comarca": "el Baix Maestrat",
+   "webcams": 2,
+   "lat": 40.41718,
+   "lon": 0.17505
+  },
+  {
+   "id": "c03m099e01",
+   "name": "Sant Jordi",
+   "altitude_m": 175,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.50992,
+   "lon": 0.33099
+  },
+  {
+   "id": "c03m099e02",
+   "name": "Sant Jordi · Panoràmica Golf",
+   "altitude_m": 160,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.55501,
+   "lon": 0.37568
+  },
+  {
+   "id": "c03m100e07",
+   "name": "Sant Mateu · portal de Xert",
+   "altitude_m": 326,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.46808,
+   "lon": 0.17868
+  },
+  {
+   "id": "c03m138e03",
+   "name": "Vinaròs · Club Náutico",
+   "altitude_m": 2,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.46441,
+   "lon": 0.47267
+  },
+  {
+   "id": "c03m138e05",
+   "name": "Vinaròs · Ajuntament-Pirulí",
+   "altitude_m": 2,
+   "comarca": "el Baix Maestrat",
+   "webcams": 1,
+   "lat": 40.47034,
+   "lon": 0.47781
+  },
+  {
+   "id": "c04m005e01",
+   "name": "l′Alcora · IES Ximén d′Urrea",
+   "altitude_m": 248,
+   "comarca": "l′Alcalatén",
+   "webcams": 1,
+   "lat": 40.07161,
+   "lon": -0.20767
+  },
+  {
+   "id": "c04m005e02",
+   "name": "l′Alcora · Araya",
+   "altitude_m": 328,
+   "comarca": "l′Alcalatén",
+   "webcams": 1,
+   "lat": 40.06656,
+   "lon": -0.27324
+  },
+  {
+   "id": "c04m005e05",
+   "name": "l′Alcora · Tossal de les Foies CR L'Alcora",
+   "altitude_m": 415,
+   "comarca": "l′Alcalatén",
+   "webcams": 4,
+   "lat": 40.05797,
+   "lon": -0.22944
+  },
+  {
+   "id": "c04m049e01",
+   "name": "Costur",
+   "altitude_m": 425,
+   "comarca": "l′Alcalatén",
+   "webcams": 1,
+   "lat": 40.12041,
+   "lon": -0.17359
+  },
+  {
+   "id": "c04m055e02",
+   "name": "Xodos",
+   "altitude_m": 1074,
+   "comarca": "l′Alcalatén",
+   "webcams": 4,
+   "lat": 40.24502,
+   "lon": -0.28642
+  },
+  {
+   "id": "c04m060e01",
+   "name": "Figueroles",
+   "altitude_m": 356,
+   "comarca": "l′Alcalatén",
+   "webcams": 1,
+   "lat": 40.11623,
+   "lon": -0.23589
+  },
+  {
+   "id": "c04m072e01",
+   "name": "Llucena",
+   "altitude_m": 585,
+   "comarca": "l′Alcalatén",
+   "webcams": 3,
+   "lat": 40.13935,
+   "lon": -0.27935
+  },
+  {
+   "id": "c05m009e03",
+   "name": "Almassora · Platja de la Torre",
+   "altitude_m": 4,
+   "comarca": "la Plana Alta",
+   "webcams": 2,
+   "lat": 39.9202,
+   "lon": -0.00488
+  },
+  {
+   "id": "c05m028e04",
+   "name": "Benicàssim · las Villas",
+   "altitude_m": 7,
+   "comarca": "la Plana Alta",
+   "webcams": 4,
+   "lat": 40.03417,
+   "lon": 0.03861
+  },
+  {
+   "id": "c05m028e05",
+   "name": "Benicàssim · Hotel Voramar",
+   "altitude_m": 1,
+   "comarca": "la Plana Alta",
+   "webcams": 2,
+   "lat": 40.05747,
+   "lon": 0.08478
+  },
+  {
+   "id": "c05m028e07",
+   "name": "Benicàssim · Cim del Bartolo",
+   "altitude_m": 729,
+   "comarca": "la Plana Alta",
+   "webcams": 3,
+   "lat": 40.08525,
+   "lon": 0.03176
+  },
+  {
+   "id": "c05m028e08",
+   "name": "Benicàssim · Camí la Ratlla",
+   "altitude_m": 0,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.02294,
+   "lon": 0.02754
+  },
+  {
+   "id": "c05m031e07",
+   "name": "Borriol · centro",
+   "altitude_m": 195,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.04244,
+   "lon": -0.07158
+  },
+  {
+   "id": "c05m033e03",
+   "name": "Cabanes · Mas del Corretger",
+   "altitude_m": 187,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.09366,
+   "lon": 0.06081
+  },
+  {
+   "id": "c05m040e14",
+   "name": "Castelló de la Plana · Grup Sant Agustí",
+   "altitude_m": 28,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.00179,
+   "lon": -0.04847
+  },
+  {
+   "id": "c05m040e17",
+   "name": "Castelló de la Plana · IES Francesc Ribalta",
+   "altitude_m": 26,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 39.98857,
+   "lon": -0.03993
+  },
+  {
+   "id": "c05m040e19",
+   "name": "Castelló de la Plana · el Grau RCN Castelló",
+   "altitude_m": 2,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 39.97006,
+   "lon": 0.01485
+  },
+  {
+   "id": "c05m041e09",
+   "name": "Castelló de la Plana · Illes Columbretes",
+   "altitude_m": 42,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 39.89845,
+   "lon": 0.68439
+  },
+  {
+   "id": "c05m050e01",
+   "name": "les Coves de Vinromà · Carrer Nou",
+   "altitude_m": 186,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.31139,
+   "lon": 0.12111
+  },
+  {
+   "id": "c05m050e04",
+   "name": "les Coves de Vinromà · Casc antic",
+   "altitude_m": 202,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.31173,
+   "lon": 0.12218
+  },
+  {
+   "id": "c05m085e03",
+   "name": "Oropesa del Mar · Torre Bellver",
+   "altitude_m": 22,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.05864,
+   "lon": 0.09959
+  },
+  {
+   "id": "c05m085e04",
+   "name": "Oropesa del Mar · Club Náutico",
+   "altitude_m": 2,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.07493,
+   "lon": 0.13319
+  },
+  {
+   "id": "c05m094e02",
+   "name": "la Pobla Tornesa",
+   "altitude_m": 297,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.09848,
+   "lon": 0.00052
+  },
+  {
+   "id": "c05m105e08",
+   "name": "la Serra d′en Galceran",
+   "altitude_m": 744,
+   "comarca": "la Plana Alta",
+   "webcams": 3,
+   "lat": 40.26997,
+   "lon": -0.01972
+  },
+  {
+   "id": "c05m105e09",
+   "name": "la Serra d′en Galceran · els Ivarsos",
+   "altitude_m": 314,
+   "comarca": "la Plana Alta",
+   "webcams": 2,
+   "lat": 40.22781,
+   "lon": -0.07785
+  },
+  {
+   "id": "c05m117e01",
+   "name": "Torreblanca · Torrenostra PN el Prat",
+   "altitude_m": 0,
+   "comarca": "la Plana Alta",
+   "webcams": 2,
+   "lat": 40.1932,
+   "lon": 0.21967
+  },
+  {
+   "id": "c05m120e01",
+   "name": "la Torre d′en Doménec",
+   "altitude_m": 308,
+   "comarca": "la Plana Alta",
+   "webcams": 1,
+   "lat": 40.2617,
+   "lon": 0.0692
+  },
+  {
+   "id": "c05m128e02",
+   "name": "Vilafamés · Centre Històric",
+   "altitude_m": 350,
+   "comarca": "la Plana Alta",
+   "webcams": 4,
+   "lat": 40.1145,
+   "lon": -0.05428
+  },
+  {
+   "id": "c05m132e02",
+   "name": "Vilanova d′Alcolea",
+   "altitude_m": 349,
+   "comarca": "la Plana Alta",
+   "webcams": 2,
+   "lat": 40.23104,
+   "lon": 0.0728
+  },
+  {
+   "id": "c06m007e02",
+   "name": "Alfondeguilla",
+   "altitude_m": 216,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.83797,
+   "lon": -0.26864
+  },
+  {
+   "id": "c06m011e05",
+   "name": "Almenara · Motor el Blau",
+   "altitude_m": 22,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.74261,
+   "lon": -0.22816
+  },
+  {
+   "id": "c06m016e01",
+   "name": "Artana",
+   "altitude_m": 262,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.89137,
+   "lon": -0.25799
+  },
+  {
+   "id": "c06m021e02",
+   "name": "Betxí",
+   "altitude_m": 98,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.92835,
+   "lon": -0.19721
+  },
+  {
+   "id": "c06m032e09",
+   "name": "Burriana · El Puerto Club Náutico",
+   "altitude_m": 1,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.86328,
+   "lon": -0.07404
+  },
+  {
+   "id": "c06m057e02",
+   "name": "Eslida",
+   "altitude_m": 342,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.88301,
+   "lon": -0.30931
+  },
+  {
+   "id": "c06m074e01",
+   "name": "la Llosa",
+   "altitude_m": 30,
+   "comarca": "la Plana Baixa",
+   "webcams": 2,
+   "lat": 39.76865,
+   "lon": -0.20657
+  },
+  {
+   "id": "c06m077e02",
+   "name": "Moncofa",
+   "altitude_m": 6,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.8072,
+   "lon": -0.14559
+  },
+  {
+   "id": "c06m077e03",
+   "name": "Moncofa · Riu Belcaire",
+   "altitude_m": 6,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.7994,
+   "lon": -0.15677
+  },
+  {
+   "id": "c06m082e04",
+   "name": "Nules · Platja de Nules l'Estany",
+   "altitude_m": 2,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.83386,
+   "lon": -0.10986
+  },
+  {
+   "id": "c06m084e07",
+   "name": "Onda · Calvari",
+   "altitude_m": 222,
+   "comarca": "la Plana Baixa",
+   "webcams": 3,
+   "lat": 39.95287,
+   "lon": -0.25364
+  },
+  {
+   "id": "c06m108e01",
+   "name": "Suera · Res. Espadà",
+   "altitude_m": 320,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.94904,
+   "lon": -0.33111
+  },
+  {
+   "id": "c06m109e01",
+   "name": "Tales",
+   "altitude_m": 232,
+   "comarca": "la Plana Baixa",
+   "webcams": 3,
+   "lat": 39.94917,
+   "lon": -0.30722
+  },
+  {
+   "id": "c06m126e03",
+   "name": "la Vall d′Uixó",
+   "altitude_m": 123,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.82324,
+   "lon": -0.23296
+  },
+  {
+   "id": "c06m126e04",
+   "name": "la Vall d′Uixó · les Coves de Sant Josep",
+   "altitude_m": 134,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.82441,
+   "lon": -0.25302
+  },
+  {
+   "id": "c06m135e04",
+   "name": "Vila-real · Urb. Madrigal",
+   "altitude_m": 54,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.94886,
+   "lon": -0.10445
+  },
+  {
+   "id": "c06m135e07",
+   "name": "Vila-real · la Llum de Tol",
+   "altitude_m": 64,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.96856,
+   "lon": -0.14715
+  },
+  {
+   "id": "c06m135e08",
+   "name": "Vila-real · Plaça Dos de Maig",
+   "altitude_m": 42,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.94161,
+   "lon": -0.10101
+  },
+  {
+   "id": "c06m136e01",
+   "name": "la Vilavella · Carrer Barranc",
+   "altitude_m": 50,
+   "comarca": "la Plana Baixa",
+   "webcams": 4,
+   "lat": 39.85934,
+   "lon": -0.18606
+  },
+  {
+   "id": "c06m136e02",
+   "name": "la Vilavella · Ptda. Forns",
+   "altitude_m": 115,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.87132,
+   "lon": -0.20306
+  },
+  {
+   "id": "c06m136e03",
+   "name": "la Vilavella · Ajuntament",
+   "altitude_m": 45,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.85881,
+   "lon": -0.18458
+  },
+  {
+   "id": "c06m901e02",
+   "name": "les Alqueries",
+   "altitude_m": 25,
+   "comarca": "la Plana Baixa",
+   "webcams": 1,
+   "lat": 39.8978,
+   "lon": -0.115
+  },
+  {
+   "id": "c07m008e01",
+   "name": "Algimia de Almonacid",
+   "altitude_m": 480,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.91387,
+   "lon": -0.44245
+  },
+  {
+   "id": "c07m010e01",
+   "name": "Almedíjar",
+   "altitude_m": 410,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.87296,
+   "lon": -0.40716
+  },
+  {
+   "id": "c07m012e02",
+   "name": "Altura · Ayuntamiento",
+   "altitude_m": 391,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.8514,
+   "lon": -0.51065
+  },
+  {
+   "id": "c07m022e01",
+   "name": "Bejís",
+   "altitude_m": 780,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.91002,
+   "lon": -0.70652
+  },
+  {
+   "id": "c07m043e01",
+   "name": "Caudiel",
+   "altitude_m": 633,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.94814,
+   "lon": -0.56871
+  },
+  {
+   "id": "c07m056e01",
+   "name": "Chóvar · Agua de Chóvar",
+   "altitude_m": 390,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.8489,
+   "lon": -0.3253
+  },
+  {
+   "id": "c07m065e01",
+   "name": "Gaibiel",
+   "altitude_m": 517,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.92636,
+   "lon": -0.49522
+  },
+  {
+   "id": "c07m071e01",
+   "name": "Jérica · Los Novales",
+   "altitude_m": 439,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.91,
+   "lon": -0.53278
+  },
+  {
+   "id": "c07m090e02",
+   "name": "Pina de Montalgrao",
+   "altitude_m": 1030,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 40.02096,
+   "lon": -0.65459
+  },
+  {
+   "id": "c07m097e01",
+   "name": "Sacañet",
+   "altitude_m": 1015,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.85134,
+   "lon": -0.71474
+  },
+  {
+   "id": "c07m097e02",
+   "name": "Sacañet · Canales",
+   "altitude_m": 1170,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.85311,
+   "lon": -0.76022
+  },
+  {
+   "id": "c07m104e01",
+   "name": "Soneja",
+   "altitude_m": 275,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.81509,
+   "lon": -0.43113
+  },
+  {
+   "id": "c07m115e01",
+   "name": "El Toro · Lavadero",
+   "altitude_m": 1000,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.98164,
+   "lon": -0.74598
+  },
+  {
+   "id": "c07m115e05",
+   "name": "El Toro · la Nava",
+   "altitude_m": 1481,
+   "comarca": "l′Alt Palància",
+   "webcams": 1,
+   "lat": 39.92605,
+   "lon": -0.83093
+  },
+  {
+   "id": "c07m115e06",
+   "name": "El Toro · Calle Mayor",
+   "altitude_m": 1005,
+   "comarca": "l′Alt Palància",
+   "webcams": 2,
+   "lat": 39.98219,
+   "lon": -0.7486
+  },
+  {
+   "id": "c08m015e01",
+   "name": "Argelita",
+   "altitude_m": 311,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.05596,
+   "lon": -0.34982
+  },
+  {
+   "id": "c08m017e01",
+   "name": "Ayódar",
+   "altitude_m": 380,
+   "comarca": "l′Alt Millars",
+   "webcams": 1,
+   "lat": 39.99904,
+   "lon": -0.37629
+  },
+  {
+   "id": "c08m041e01",
+   "name": "Castillo de Villamalefa · Cedramán",
+   "altitude_m": 615,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.15759,
+   "lon": -0.38587
+  },
+  {
+   "id": "c08m046e01",
+   "name": "Cirat",
+   "altitude_m": 374,
+   "comarca": "l′Alt Millars",
+   "webcams": 1,
+   "lat": 40.05611,
+   "lon": -0.46389
+  },
+  {
+   "id": "c08m059e01",
+   "name": "Fanzara",
+   "altitude_m": 222,
+   "comarca": "l′Alt Millars",
+   "webcams": 3,
+   "lat": 40.01851,
+   "lon": -0.31642
+  },
+  {
+   "id": "c08m064e01",
+   "name": "Fuentes de Ayódar",
+   "altitude_m": 544,
+   "comarca": "l′Alt Millars",
+   "webcams": 1,
+   "lat": 40.0219,
+   "lon": -0.42018
+  },
+  {
+   "id": "c08m073e02",
+   "name": "Ludiente",
+   "altitude_m": 435,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.08691,
+   "lon": -0.37027
+  },
+  {
+   "id": "c08m078e01",
+   "name": "Montán",
+   "altitude_m": 535,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.03558,
+   "lon": -0.55384
+  },
+  {
+   "id": "c08m092e01",
+   "name": "Puebla de Arenoso",
+   "altitude_m": 615,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.10378,
+   "lon": -0.59121
+  },
+  {
+   "id": "c08m116e02",
+   "name": "Torralba del Pinar",
+   "altitude_m": 747,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 39.99124,
+   "lon": -0.437
+  },
+  {
+   "id": "c08m118e01",
+   "name": "Torrechiva",
+   "altitude_m": 403,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.05138,
+   "lon": -0.39533
+  },
+  {
+   "id": "c08m131e01",
+   "name": "Villamalur",
+   "altitude_m": 637,
+   "comarca": "l′Alt Millars",
+   "webcams": 1,
+   "lat": 39.96425,
+   "lon": -0.39455
+  },
+  {
+   "id": "c08m133e01",
+   "name": "Villanueva de Viver",
+   "altitude_m": 891,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.0593,
+   "lon": -0.64624
+  },
+  {
+   "id": "c08m142e02",
+   "name": "Zucaina · Masico Blanco",
+   "altitude_m": 877,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.12215,
+   "lon": -0.46297
+  },
+  {
+   "id": "c08m142e03",
+   "name": "Zucaina",
+   "altitude_m": 812,
+   "comarca": "l′Alt Millars",
+   "webcams": 2,
+   "lat": 40.13189,
+   "lon": -0.41856
+  },
+  {
+   "id": "c08m142e04",
+   "name": "Zucaina · La Hoya",
+   "altitude_m": 790,
+   "comarca": "l′Alt Millars",
+   "webcams": 1,
+   "lat": 40.12833,
+   "lon": -0.42214
+  },
+  {
+   "id": "c09m088e01",
+   "name": "Casas Bajas",
+   "altitude_m": 685,
+   "comarca": "el Racó d′Ademús",
+   "webcams": 1,
+   "lat": 40.02064,
+   "lon": -1.2604
+  },
+  {
+   "id": "c09m092e02",
+   "name": "Castielfabib · Arroyo Cerezo",
+   "altitude_m": 1312,
+   "comarca": "el Racó d′Ademús",
+   "webcams": 2,
+   "lat": 40.12136,
+   "lon": -1.42029
+  },
+  {
+   "id": "c09m201e01",
+   "name": "Puebla de San Miguel",
+   "altitude_m": 1110,
+   "comarca": "el Racó d′Ademús",
+   "webcams": 1,
+   "lat": 40.04434,
+   "lon": -1.14166
+  },
+  {
+   "id": "c10m036e02",
+   "name": "Alpuente · La Torre",
+   "altitude_m": 1205,
+   "comarca": "la Serrania",
+   "webcams": 1,
+   "lat": 39.96613,
+   "lon": -1.02186
+  },
+  {
+   "id": "c10m041e01",
+   "name": "Aras de los Olmos",
+   "altitude_m": 945,
+   "comarca": "la Serrania",
+   "webcams": 1,
+   "lat": 39.92472,
+   "lon": -1.13361
+  },
+  {
+   "id": "c10m241e01",
+   "name": "Titaguas · Cosmofísica",
+   "altitude_m": 826,
+   "comarca": "la Serrania",
+   "webcams": 2,
+   "lat": 39.8667,
+   "lon": -1.0836
+  },
+  {
+   "id": "c10m258e01",
+   "name": "Villar del Arzobispo",
+   "altitude_m": 544,
+   "comarca": "la Serrania",
+   "webcams": 2,
+   "lat": 39.73511,
+   "lon": -0.83276
+  },
+  {
+   "id": "c11m070e03",
+   "name": "Bétera",
+   "altitude_m": 91,
+   "comarca": "el Camp de Túria",
+   "webcams": 1,
+   "lat": 39.59309,
+   "lon": -0.46408
+  },
+  {
+   "id": "c11m116e02",
+   "name": "l′Eliana · centre",
+   "altitude_m": 100,
+   "comarca": "el Camp de Túria",
+   "webcams": 3,
+   "lat": 39.56486,
+   "lon": -0.52888
+  },
+  {
+   "id": "c11m178e03",
+   "name": "Nàquera",
+   "altitude_m": 218,
+   "comarca": "el Camp de Túria",
+   "webcams": 2,
+   "lat": 39.66112,
+   "lon": -0.42471
+  },
+  {
+   "id": "c11m202e03",
+   "name": "la Pobla de Vallbona · Rincons",
+   "altitude_m": 173,
+   "comarca": "el Camp de Túria",
+   "webcams": 1,
+   "lat": 39.63639,
+   "lon": -0.53723
+  },
+  {
+   "id": "c11m228e01",
+   "name": "Serra",
+   "altitude_m": 332,
+   "comarca": "el Camp de Túria",
+   "webcams": 1,
+   "lat": 39.68602,
+   "lon": -0.42678
+  },
+  {
+   "id": "c11m256e04",
+   "name": "Vilamarxant · La Pedrera",
+   "altitude_m": 185,
+   "comarca": "el Camp de Túria",
+   "webcams": 2,
+   "lat": 39.55028,
+   "lon": -0.6625
+  },
+  {
+   "id": "c11m902e01",
+   "name": "Gátova",
+   "altitude_m": 578,
+   "comarca": "el Camp de Túria",
+   "webcams": 1,
+   "lat": 39.76948,
+   "lon": -0.52061
+  },
+  {
+   "id": "c12m103e01",
+   "name": "Quartell",
+   "altitude_m": 45,
+   "comarca": "el Camp de Morvedre",
+   "webcams": 1,
+   "lat": 39.73681,
+   "lon": -0.26671
+  },
+  {
+   "id": "c13m078e02",
+   "name": "Burjassot · À Punt",
+   "altitude_m": 43,
+   "comarca": "l′Horta Nord",
+   "webcams": 1,
+   "lat": 39.51047,
+   "lon": -0.42423
+  },
+  {
+   "id": "c13m199e01",
+   "name": "la Pobla de Farnals",
+   "altitude_m": 20,
+   "comarca": "l′Horta Nord",
+   "webcams": 1,
+   "lat": 39.57856,
+   "lon": -0.32687
+  },
+  {
+   "id": "c13m199e02",
+   "name": "la Pobla de Farnals · playa",
+   "altitude_m": 2,
+   "comarca": "l′Horta Nord",
+   "webcams": 1,
+   "lat": 39.56485,
+   "lon": -0.28286
+  },
+  {
+   "id": "c13m205e04",
+   "name": "Puçol · Urbanización Alfinach logoalfinach",
+   "altitude_m": 100,
+   "comarca": "l′Horta Nord",
+   "webcams": 1,
+   "lat": 39.63355,
+   "lon": -0.33879
+  },
+  {
+   "id": "c15m250e16",
+   "name": "València · l'Albufera/Tancat de la Pipa",
+   "altitude_m": 1,
+   "comarca": "València",
+   "webcams": 3,
+   "lat": 39.3591,
+   "lon": -0.347
+  },
+  {
+   "id": "c15m250e26",
+   "name": "València · Penya-roja",
+   "altitude_m": 7,
+   "comarca": "València",
+   "webcams": 2,
+   "lat": 39.45833,
+   "lon": -0.35028
+  },
+  {
+   "id": "c15m250e31",
+   "name": "València · el Saler Platja de la Garrofera",
+   "altitude_m": 2,
+   "comarca": "València",
+   "webcams": 2,
+   "lat": 39.35892,
+   "lon": -0.31836
+  },
+  {
+   "id": "c15m250e36",
+   "name": "València · Colegio Pureza de María-Grao",
+   "altitude_m": 8,
+   "comarca": "València",
+   "webcams": 1,
+   "lat": 39.46587,
+   "lon": -0.33179
+  },
+  {
+   "id": "c16m007e02",
+   "name": "Albal · centro",
+   "altitude_m": 40,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.39678,
+   "lon": -0.40999
+  },
+  {
+   "id": "c16m094e05",
+   "name": "Catarroja · Colegio Larrodé",
+   "altitude_m": 15,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.40944,
+   "lon": -0.40306
+  },
+  {
+   "id": "c16m102e01",
+   "name": "Quart de Poblet · Ajuntament",
+   "altitude_m": 42,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.48242,
+   "lon": -0.44231
+  },
+  {
+   "id": "c16m102e02",
+   "name": "Quart de Poblet · los Hornillos",
+   "altitude_m": 60,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.46365,
+   "lon": -0.51523
+  },
+  {
+   "id": "c16m102e04",
+   "name": "Quart de Poblet · IES Riu Túria",
+   "altitude_m": 58,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.48635,
+   "lon": -0.4468
+  },
+  {
+   "id": "c16m186e02",
+   "name": "Paiporta",
+   "altitude_m": 23,
+   "comarca": "l′Horta Sud",
+   "webcams": 1,
+   "lat": 39.4293,
+   "lon": -0.41776
+  },
+  {
+   "id": "c16m244e03",
+   "name": "Torrent · Av. al Vedat",
+   "altitude_m": 61,
+   "comarca": "l′Horta Sud",
+   "webcams": 2,
+   "lat": 39.42858,
+   "lon": -0.47775
+  },
+  {
+   "id": "c17m080e01",
+   "name": "Camporrobles · el Campillo",
+   "altitude_m": 905,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 2,
+   "lat": 39.66052,
+   "lon": -1.38329
+  },
+  {
+   "id": "c17m095e02",
+   "name": "Caudete de las Fuentes · Ayuntamiento",
+   "altitude_m": 771,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 4,
+   "lat": 39.55911,
+   "lon": -1.2803
+  },
+  {
+   "id": "c17m213e06",
+   "name": "Requena · Casas del Río",
+   "altitude_m": 355,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 1,
+   "lat": 39.29639,
+   "lon": -1.13444
+  },
+  {
+   "id": "c17m213e07",
+   "name": "Requena · El Rebollar (Coop. Nuestra Señora del Rosario)",
+   "altitude_m": 708,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 1,
+   "lat": 39.46911,
+   "lon": -1.01295
+  },
+  {
+   "id": "c17m213e10",
+   "name": "Requena · Finca San Blas",
+   "altitude_m": 645,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 1,
+   "lat": 39.46573,
+   "lon": -1.08612
+  },
+  {
+   "id": "c17m249e01",
+   "name": "Utiel · La Torre Coop. S.Antonio",
+   "altitude_m": 813,
+   "comarca": "la Plana d′Utiel-Requena",
+   "webcams": 2,
+   "lat": 39.66944,
+   "lon": -1.25944
+  },
+  {
+   "id": "c18m077e04",
+   "name": "Buñol · Alto Gordo (oeste)",
+   "altitude_m": 794,
+   "comarca": "la Foia de Bunyol",
+   "webcams": 2,
+   "lat": 39.45333,
+   "lon": -0.84083
+  },
+  {
+   "id": "c18m111e03",
+   "name": "Chiva · Calicanto climatoclab",
+   "altitude_m": 167,
+   "comarca": "la Foia de Bunyol",
+   "webcams": 1,
+   "lat": 39.43649,
+   "lon": -0.57001
+  },
+  {
+   "id": "c18m136e03",
+   "name": "Godelleta · Urb. Monsec",
+   "altitude_m": 201,
+   "comarca": "la Foia de Bunyol",
+   "webcams": 1,
+   "lat": 39.4234,
+   "lon": -0.61711
+  },
+  {
+   "id": "c18m158e01",
+   "name": "Macastre · Cuatro Caminos",
+   "altitude_m": 363,
+   "comarca": "la Foia de Bunyol",
+   "webcams": 1,
+   "lat": 39.38934,
+   "lon": -0.78365
+  },
+  {
+   "id": "c18m229e02",
+   "name": "Siete Aguas",
+   "altitude_m": 697,
+   "comarca": "la Foia de Bunyol",
+   "webcams": 1,
+   "lat": 39.47277,
+   "lon": -0.91539
+  },
+  {
+   "id": "c19m044e01",
+   "name": "Ayora · Plaza Mayor",
+   "altitude_m": 605,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.0595,
+   "lon": -1.055
+  },
+  {
+   "id": "c19m044e02",
+   "name": "Ayora · San Benito",
+   "altitude_m": 671,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 38.92917,
+   "lon": -1.10236
+  },
+  {
+   "id": "c19m044e06",
+   "name": "Ayora · La Hunde",
+   "altitude_m": 928,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.08754,
+   "lon": -1.21303
+  },
+  {
+   "id": "c19m044e15",
+   "name": "Ayora · IES Fernando III",
+   "altitude_m": 610,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.0549,
+   "lon": -1.05422
+  },
+  {
+   "id": "c19m044e19",
+   "name": "Ayora · Casa Benito",
+   "altitude_m": 988,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.00988,
+   "lon": -0.95964
+  },
+  {
+   "id": "c19m044e22",
+   "name": "Ayora · Casa Royo",
+   "altitude_m": 730,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 38.94237,
+   "lon": -1.07143
+  },
+  {
+   "id": "c19m044e23",
+   "name": "Ayora · La Ortina",
+   "altitude_m": 777,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 2,
+   "lat": 39.03255,
+   "lon": -1.17431
+  },
+  {
+   "id": "c19m097e02",
+   "name": "Cofrentes",
+   "altitude_m": 387,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.23036,
+   "lon": -1.06206
+  },
+  {
+   "id": "c19m099e02",
+   "name": "Cortes de Pallás · Venta de Gaeta",
+   "altitude_m": 665,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.30752,
+   "lon": -0.96
+  },
+  {
+   "id": "c19m099e12",
+   "name": "Cortes de Pallás · Ayuntamiento",
+   "altitude_m": 427,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 2,
+   "lat": 39.24333,
+   "lon": -0.94072
+  },
+  {
+   "id": "c19m239e01",
+   "name": "Teresa de Cofrentes",
+   "altitude_m": 533,
+   "comarca": "la Vall de Cofrents-Aiora",
+   "webcams": 1,
+   "lat": 39.10295,
+   "lon": -1.04708
+  },
+  {
+   "id": "c20m017e05",
+   "name": "Alzira · la Murta",
+   "altitude_m": 120,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.1339,
+   "lon": -0.37665
+  },
+  {
+   "id": "c20m017e06",
+   "name": "la Barraca d′Aigües Vives",
+   "altitude_m": 88,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.0997,
+   "lon": -0.3704
+  },
+  {
+   "id": "c20m017e09",
+   "name": "Alzira · est / l'Alquenència",
+   "altitude_m": 25,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.14991,
+   "lon": -0.42556
+  },
+  {
+   "id": "c20m017e12",
+   "name": "Alzira · la Casella",
+   "altitude_m": 130,
+   "comarca": "la Ribera Alta",
+   "webcams": 3,
+   "lat": 39.11573,
+   "lon": -0.3544
+  },
+  {
+   "id": "c20m083e06",
+   "name": "Carcaixent · Quatre Camins",
+   "altitude_m": 30,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.11679,
+   "lon": -0.45058
+  },
+  {
+   "id": "c20m085e02",
+   "name": "Carlet · GPSuministros",
+   "altitude_m": 50,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.2294,
+   "lon": -0.50761
+  },
+  {
+   "id": "c20m085e04",
+   "name": "Carlet · Caseta del Banc",
+   "altitude_m": 100,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.23109,
+   "lon": -0.57579
+  },
+  {
+   "id": "c20m130e01",
+   "name": "Gavarda",
+   "altitude_m": 80,
+   "comarca": "la Ribera Alta",
+   "webcams": 2,
+   "lat": 39.09101,
+   "lon": -0.54533
+  },
+  {
+   "id": "c20m130e02",
+   "name": "Gavarda · la Travessa",
+   "altitude_m": 32,
+   "comarca": "la Ribera Alta",
+   "webcams": 2,
+   "lat": 39.09377,
+   "lon": -0.55579
+  },
+  {
+   "id": "c20m139e03",
+   "name": "Guadassuar · IES Didín Puig",
+   "altitude_m": 33,
+   "comarca": "la Ribera Alta",
+   "webcams": 1,
+   "lat": 39.18913,
+   "lon": -0.48204
+  },
+  {
+   "id": "c20m172e01",
+   "name": "Montserrat · Casadalt",
+   "altitude_m": 225,
+   "comarca": "la Ribera Alta",
+   "webcams": 3,
+   "lat": 39.38,
+   "lon": -0.54
+  },
+  {
+   "id": "c20m212e02",
+   "name": "Real",
+   "altitude_m": 131,
+   "comarca": "la Ribera Alta",
+   "webcams": 2,
+   "lat": 39.33816,
+   "lon": -0.60988
+  },
+  {
+   "id": "c21m105e03",
+   "name": "Cullera · San Antonio",
+   "altitude_m": 10,
+   "comarca": "la Ribera Baixa",
+   "webcams": 1,
+   "lat": 39.1625,
+   "lon": -0.2447
+  },
+  {
+   "id": "c21m105e06",
+   "name": "Cullera · Faro",
+   "altitude_m": 26,
+   "comarca": "la Ribera Baixa",
+   "webcams": 4,
+   "lat": 39.18891,
+   "lon": -0.22452
+  },
+  {
+   "id": "c21m105e07",
+   "name": "Cullera · el Marenyet",
+   "altitude_m": 2,
+   "comarca": "la Ribera Baixa",
+   "webcams": 4,
+   "lat": 39.14201,
+   "lon": -0.23894
+  },
+  {
+   "id": "c22m071e01",
+   "name": "Bicorp · Los Botijos",
+   "altitude_m": 519,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 39.08582,
+   "lon": -0.86603
+  },
+  {
+   "id": "c22m073e02",
+   "name": "Bolbaite",
+   "altitude_m": 235,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 39.05982,
+   "lon": -0.67463
+  },
+  {
+   "id": "c22m107e02",
+   "name": "Chella · El Rincón",
+   "altitude_m": 235,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 39.02786,
+   "lon": -0.66875
+  },
+  {
+   "id": "c22m107e03",
+   "name": "Chella",
+   "altitude_m": 230,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 39.04422,
+   "lon": -0.66189
+  },
+  {
+   "id": "c22m118e01",
+   "name": "Enguera · ADENE",
+   "altitude_m": 287,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 38.97733,
+   "lon": -0.69544
+  },
+  {
+   "id": "c22m118e02",
+   "name": "Enguera · El Transformador",
+   "altitude_m": 751,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 38.95743,
+   "lon": -0.82562
+  },
+  {
+   "id": "c22m118e05",
+   "name": "Enguera · Navalón ADENE",
+   "altitude_m": 740,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 38.92516,
+   "lon": -0.88422
+  },
+  {
+   "id": "c22m118e06",
+   "name": "Enguera · Benigüengo",
+   "altitude_m": 745,
+   "comarca": "la Canal de Navarrés",
+   "webcams": 1,
+   "lat": 38.96918,
+   "lon": -0.86878
+  },
+  {
+   "id": "c23m081e03",
+   "name": "Canals · IES Sivera Font",
+   "altitude_m": 172,
+   "comarca": "la Costera",
+   "webcams": 1,
+   "lat": 38.97093,
+   "lon": -0.5793
+  },
+  {
+   "id": "c23m128e02",
+   "name": "la Font de la Figuera · Parc solar",
+   "altitude_m": 596,
+   "comarca": "la Costera",
+   "webcams": 1,
+   "lat": 38.79694,
+   "lon": -0.88306
+  },
+  {
+   "id": "c23m145e11",
+   "name": "Xàtiva · IES Josep de Ribera",
+   "altitude_m": 96,
+   "comarca": "la Costera",
+   "webcams": 1,
+   "lat": 38.99139,
+   "lon": -0.51611
+  },
+  {
+   "id": "c23m145e12",
+   "name": "Xàtiva · Ausiàs March",
+   "altitude_m": 100,
+   "comarca": "la Costera",
+   "webcams": 1,
+   "lat": 38.98979,
+   "lon": -0.52885
+  },
+  {
+   "id": "c23m145e15",
+   "name": "Xàtiva · IES Dr. Lluís Simarro",
+   "altitude_m": 111,
+   "comarca": "la Costera",
+   "webcams": 2,
+   "lat": 38.98616,
+   "lon": -0.53569
+  },
+  {
+   "id": "c24m004e01",
+   "name": "Agullent",
+   "altitude_m": 434,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.8213,
+   "lon": -0.5489
+  },
+  {
+   "id": "c24m006e02",
+   "name": "Albaida · l'Alqueria - Campaners d'Albaida",
+   "altitude_m": 327,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 4,
+   "lat": 38.83873,
+   "lon": -0.5097
+  },
+  {
+   "id": "c24m042e01",
+   "name": "Aielo de Malferit · centre",
+   "altitude_m": 289,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.87861,
+   "lon": -0.58722
+  },
+  {
+   "id": "c24m072e02",
+   "name": "Bocairent · Càmping Mariola",
+   "altitude_m": 888,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.7529,
+   "lon": -0.5507
+  },
+  {
+   "id": "c24m072e04",
+   "name": "Bocairent · els Vilars",
+   "altitude_m": 645,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.76248,
+   "lon": -0.61834
+  },
+  {
+   "id": "c24m072e07",
+   "name": "Bocairent · Toll del Setrill",
+   "altitude_m": 620,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.7648,
+   "lon": -0.61044
+  },
+  {
+   "id": "c24m090e01",
+   "name": "Castelló de Rugat",
+   "altitude_m": 320,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.8758,
+   "lon": -0.3831
+  },
+  {
+   "id": "c24m104e03",
+   "name": "Quatretonda · sud-est",
+   "altitude_m": 216,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 3,
+   "lat": 38.94447,
+   "lon": -0.39853
+  },
+  {
+   "id": "c24m124e02",
+   "name": "Fontanars · poble",
+   "altitude_m": 636,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.78517,
+   "lon": -0.78516
+  },
+  {
+   "id": "c24m124e03",
+   "name": "Fontanars · oest",
+   "altitude_m": 628,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 4,
+   "lat": 38.78421,
+   "lon": -0.78671
+  },
+  {
+   "id": "c24m183e01",
+   "name": "l′Olleria · Ajuntament",
+   "altitude_m": 256,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.91171,
+   "lon": -0.54656
+  },
+  {
+   "id": "c24m185e01",
+   "name": "Otos",
+   "altitude_m": 335,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 2,
+   "lat": 38.8533,
+   "lon": -0.445
+  },
+  {
+   "id": "c24m196e01",
+   "name": "Pinet",
+   "altitude_m": 347,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.983,
+   "lon": -0.33839
+  },
+  {
+   "id": "c24m210e01",
+   "name": "el Ràfol de Salem",
+   "altitude_m": 298,
+   "comarca": "la Vall d′Albaida",
+   "webcams": 1,
+   "lat": 38.86673,
+   "lon": -0.39758
+  },
+  {
+   "id": "c25m046e01",
+   "name": "Barx · la Drova",
+   "altitude_m": 379,
+   "comarca": "la Safor",
+   "webcams": 4,
+   "lat": 39.005,
+   "lon": -0.2901
+  },
+  {
+   "id": "c25m046e03",
+   "name": "Barx · la Visteta",
+   "altitude_m": 326,
+   "comarca": "la Safor",
+   "webcams": 1,
+   "lat": 39.02417,
+   "lon": -0.30833
+  },
+  {
+   "id": "c25m131e12",
+   "name": "Gandia · Escola Pia",
+   "altitude_m": 21,
+   "comarca": "la Safor",
+   "webcams": 2,
+   "lat": 38.96883,
+   "lon": -0.18106
+  },
+  {
+   "id": "c25m131e13",
+   "name": "Gandia · Parpalló-Borrell",
+   "altitude_m": 385,
+   "comarca": "la Safor",
+   "webcams": 2,
+   "lat": 39.00194,
+   "lon": -0.27472
+  },
+  {
+   "id": "c25m131e18",
+   "name": "Gandia · Ermita de Marxuquera",
+   "altitude_m": 107,
+   "comarca": "la Safor",
+   "webcams": 1,
+   "lat": 38.97125,
+   "lon": -0.24725
+  },
+  {
+   "id": "c25m181e06",
+   "name": "Oliva · CEIP Santa Anna",
+   "altitude_m": 45,
+   "comarca": "la Safor",
+   "webcams": 2,
+   "lat": 38.91831,
+   "lon": -0.12066
+  },
+  {
+   "id": "c25m181e07",
+   "name": "Oliva · Club Nàutic",
+   "altitude_m": 1,
+   "comarca": "la Safor",
+   "webcams": 3,
+   "lat": 38.93207,
+   "lon": -0.09467
+  },
+  {
+   "id": "c25m181e12",
+   "name": "Oliva · Motor d'Andó",
+   "altitude_m": 10,
+   "comarca": "la Safor",
+   "webcams": 1,
+   "lat": 38.89129,
+   "lon": -0.09143
+  },
+  {
+   "id": "c25m208e01",
+   "name": "Rafelcofer",
+   "altitude_m": 35,
+   "comarca": "la Safor",
+   "webcams": 2,
+   "lat": 38.93295,
+   "lon": -0.17023
+  },
+  {
+   "id": "c25m211e02",
+   "name": "el Real de Gandia · CEIP CAES N.S.Amparo",
+   "altitude_m": 85,
+   "comarca": "la Safor",
+   "webcams": 1,
+   "lat": 38.94572,
+   "lon": -0.21017
+  },
+  {
+   "id": "c25m255e05",
+   "name": "Vilallonga · el Pla de la Llacuna",
+   "altitude_m": 515,
+   "comarca": "la Safor",
+   "webcams": 1,
+   "lat": 38.85987,
+   "lon": -0.22217
+  },
+  {
+   "id": "c26m003e03",
+   "name": "Agres · Bonell",
+   "altitude_m": 666,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.781,
+   "lon": -0.5209
+  },
+  {
+   "id": "c26m003e04",
+   "name": "Agres · Torreta Alta",
+   "altitude_m": 760,
+   "comarca": "el Comtat",
+   "webcams": 3,
+   "lat": 38.77807,
+   "lon": -0.51701
+  },
+  {
+   "id": "c26m007e01",
+   "name": "Alcosser",
+   "altitude_m": 360,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.79495,
+   "lon": -0.40205
+  },
+  {
+   "id": "c26m008e02",
+   "name": "Alcoleja · Beniafé",
+   "altitude_m": 745,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.6781,
+   "lon": -0.3258
+  },
+  {
+   "id": "c26m010e02",
+   "name": "Alfafara · Bolumini climatoclab",
+   "altitude_m": 613,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.76896,
+   "lon": -0.55707
+  },
+  {
+   "id": "c26m010e04",
+   "name": "Alfafara · Ajuntament",
+   "altitude_m": 583,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.77293,
+   "lon": -0.55549
+  },
+  {
+   "id": "c26m020e03",
+   "name": "Balones · Planet de Pau",
+   "altitude_m": 730,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.73675,
+   "lon": -0.34836
+  },
+  {
+   "id": "c26m035e03",
+   "name": "Benilloba · el Passeig",
+   "altitude_m": 554,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.70028,
+   "lon": -0.3844
+  },
+  {
+   "id": "c26m036e01",
+   "name": "Benillup",
+   "altitude_m": 565,
+   "comarca": "el Comtat",
+   "webcams": 2,
+   "lat": 38.7533,
+   "lon": -0.3794
+  },
+  {
+   "id": "c26m038e01",
+   "name": "Benimarfull",
+   "altitude_m": 424,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.77569,
+   "lon": -0.39136
+  },
+  {
+   "id": "c26m056e12",
+   "name": "Cocentaina · Sant Cristòfol climatoclab",
+   "altitude_m": 527,
+   "comarca": "el Comtat",
+   "webcams": 2,
+   "lat": 38.75174,
+   "lon": -0.45176
+  },
+  {
+   "id": "c26m060e01",
+   "name": "Quatretondeta",
+   "altitude_m": 621,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.72378,
+   "lon": -0.31669
+  },
+  {
+   "id": "c26m067e01",
+   "name": "Fageca",
+   "altitude_m": 778,
+   "comarca": "el Comtat",
+   "webcams": 1,
+   "lat": 38.7349,
+   "lon": -0.2682
+  },
+  {
+   "id": "c26m072e02",
+   "name": "Gaianes",
+   "altitude_m": 453,
+   "comarca": "el Comtat",
+   "webcams": 2,
+   "lat": 38.8116,
+   "lon": -0.4103
+  },
+  {
+   "id": "c26m084e01",
+   "name": "l′Orxa",
+   "altitude_m": 272,
+   "comarca": "el Comtat",
+   "webcams": 2,
+   "lat": 38.8436,
+   "lon": -0.3111
+  },
+  {
+   "id": "c27m009e03",
+   "name": "Alcoi · ACIF",
+   "altitude_m": 617,
+   "comarca": "l′Alcoià",
+   "webcams": 2,
+   "lat": 38.69277,
+   "lon": -0.49443
+  },
+  {
+   "id": "c27m009e08",
+   "name": "Alcoi · Círculo Industrial",
+   "altitude_m": 580,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.69682,
+   "lon": -0.47249
+  },
+  {
+   "id": "c27m009e12",
+   "name": "Alcoi · Menejador (ACIF)",
+   "altitude_m": 1352,
+   "comarca": "l′Alcoià",
+   "webcams": 2,
+   "lat": 38.6593,
+   "lon": -0.5379
+  },
+  {
+   "id": "c27m009e23",
+   "name": "Alcoi · Zona Alta",
+   "altitude_m": 588,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.69308,
+   "lon": -0.47756
+  },
+  {
+   "id": "c27m021e03",
+   "name": "Banyeres de Mariola · el Barranquet",
+   "altitude_m": 782,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.71917,
+   "lon": -0.65694
+  },
+  {
+   "id": "c27m021e04",
+   "name": "Banyeres de Mariola · Alberg Ull de Canals",
+   "altitude_m": 756,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.69908,
+   "lon": -0.63967
+  },
+  {
+   "id": "c27m021e08",
+   "name": "Banyeres de Mariola · Ermita el Conjurador",
+   "altitude_m": 805,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.71531,
+   "lon": -0.65866
+  },
+  {
+   "id": "c27m053e13",
+   "name": "Castalla · CEIP La Llauria",
+   "altitude_m": 691,
+   "comarca": "l′Alcoià",
+   "webcams": 1,
+   "lat": 38.58827,
+   "lon": -0.6752
+  },
+  {
+   "id": "c27m079e11",
+   "name": "Ibi · IES la Foia",
+   "altitude_m": 705,
+   "comarca": "l′Alcoià",
+   "webcams": 2,
+   "lat": 38.61913,
+   "lon": -0.59022
+  },
+  {
+   "id": "c28m116e03",
+   "name": "Salinas",
+   "altitude_m": 505,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.51993,
+   "lon": -0.91336
+  },
+  {
+   "id": "c28m140e10",
+   "name": "Villena · Camino San Juan climatoclab",
+   "altitude_m": 498,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.625,
+   "lon": -0.86556
+  },
+  {
+   "id": "c28m140e13",
+   "name": "Villena · Colonia de Sierra Salinas",
+   "altitude_m": 801,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.52647,
+   "lon": -0.9903
+  },
+  {
+   "id": "c28m140e15",
+   "name": "Villena · Las Virtudes climatoclab",
+   "altitude_m": 497,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 2,
+   "lat": 38.62551,
+   "lon": -0.93214
+  },
+  {
+   "id": "c28m140e21",
+   "name": "Villena · Sierra de Salinas climatoclab",
+   "altitude_m": 1098,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.5043,
+   "lon": -1.0081
+  },
+  {
+   "id": "c28m140e23",
+   "name": "Villena · Finca La Gloria",
+   "altitude_m": 661,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.75511,
+   "lon": -0.90636
+  },
+  {
+   "id": "c28m140e25",
+   "name": "Villena · Sierra de La Villa climatoclab",
+   "altitude_m": 778,
+   "comarca": "l′Alt Vinalopó",
+   "webcams": 1,
+   "lat": 38.63914,
+   "lon": -0.85196
+  },
+  {
+   "id": "c29m013e02",
+   "name": "l′Alguenya",
+   "altitude_m": 511,
+   "comarca": "el Vinalopó Mitjà",
+   "webcams": 1,
+   "lat": 38.33561,
+   "lon": -1.01059
+  },
+  {
+   "id": "c29m078e01",
+   "name": "el Fondó dels Frares",
+   "altitude_m": 413,
+   "comarca": "el Vinalopó Mitjà",
+   "webcams": 1,
+   "lat": 38.27278,
+   "lon": -0.9275
+  },
+  {
+   "id": "c29m105e07",
+   "name": "el Pinós · el Rodriguillo",
+   "altitude_m": 539,
+   "comarca": "el Vinalopó Mitjà",
+   "webcams": 1,
+   "lat": 38.36542,
+   "lon": -1.04419
+  },
+  {
+   "id": "c30m001e01",
+   "name": "l′Atzúbia · Forna",
+   "altitude_m": 164,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.8756,
+   "lon": -0.1716
+  },
+  {
+   "id": "c30m001e02",
+   "name": "l′Atzúbia",
+   "altitude_m": 96,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.84764,
+   "lon": -0.14885
+  },
+  {
+   "id": "c30m029e02",
+   "name": "Benigembla · Ajuntament",
+   "altitude_m": 313,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.75605,
+   "lon": -0.11033
+  },
+  {
+   "id": "c30m041e10",
+   "name": "Benissa · el Quisi (FGV)",
+   "altitude_m": 132,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.69544,
+   "lon": 0.0548
+  },
+  {
+   "id": "c30m041e11",
+   "name": "Benissa · C.N. Les Bassetes DipuAlacant",
+   "altitude_m": 5,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.65916,
+   "lon": 0.08515
+  },
+  {
+   "id": "c30m042e03",
+   "name": "el Poble Nou de Benitatxell · el Puig de la Llorença DipuAlacant",
+   "altitude_m": 433,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.72288,
+   "lon": 0.16126
+  },
+  {
+   "id": "c30m047e04",
+   "name": "Calp · Morro de Toix DipuAlacant",
+   "altitude_m": 263,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.63079,
+   "lon": 0.02392
+  },
+  {
+   "id": "c30m054e01",
+   "name": "Castell de Castells · Ajuntament",
+   "altitude_m": 548,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.72471,
+   "lon": -0.19301
+  },
+  {
+   "id": "c30m054e02",
+   "name": "Castell de Castells",
+   "altitude_m": 521,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.724,
+   "lon": -0.19615
+  },
+  {
+   "id": "c30m054e03",
+   "name": "Castell de Castells · els Plans d'Aialt",
+   "altitude_m": 722,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.72042,
+   "lon": -0.16367
+  },
+  {
+   "id": "c30m063e04",
+   "name": "Dénia · Joan Chabàs",
+   "altitude_m": 14,
+   "comarca": "la Marina Alta",
+   "webcams": 3,
+   "lat": 38.83486,
+   "lon": 0.10536
+  },
+  {
+   "id": "c30m063e19",
+   "name": "Dénia · Club Náutico",
+   "altitude_m": 2,
+   "comarca": "la Marina Alta",
+   "webcams": 3,
+   "lat": 38.83871,
+   "lon": 0.11598
+  },
+  {
+   "id": "c30m082e01",
+   "name": "Xàbia · port",
+   "altitude_m": 15,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.79366,
+   "lon": 0.18017
+  },
+  {
+   "id": "c30m082e02",
+   "name": "Xàbia · Freginal",
+   "altitude_m": 15,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.7836,
+   "lon": 0.1661
+  },
+  {
+   "id": "c30m082e22",
+   "name": "Xàbia · Tossal Gros",
+   "altitude_m": 328,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.75,
+   "lon": 0.11972
+  },
+  {
+   "id": "c30m082e28",
+   "name": "Xàbia · Alt de la Granadella",
+   "altitude_m": 150,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.74658,
+   "lon": 0.18952
+  },
+  {
+   "id": "c30m082e37",
+   "name": "Xàbia · Cap de Sant Antoni DipuAlacant",
+   "altitude_m": 154,
+   "comarca": "la Marina Alta",
+   "webcams": 3,
+   "lat": 38.8031,
+   "lon": 0.1968
+  },
+  {
+   "id": "c30m125e01",
+   "name": "Senija",
+   "altitude_m": 234,
+   "comarca": "la Marina Alta",
+   "webcams": 2,
+   "lat": 38.7273,
+   "lon": 0.0417
+  },
+  {
+   "id": "c30m128e05",
+   "name": "Teulada · Xurra",
+   "altitude_m": 163,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.7193,
+   "lon": 0.1017
+  },
+  {
+   "id": "c30m128e07",
+   "name": "Teulada · Sant Jaume",
+   "altitude_m": 226,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.70083,
+   "lon": 0.08833
+  },
+  {
+   "id": "c30m135e01",
+   "name": "la Vall d′Ebo",
+   "altitude_m": 394,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.8058,
+   "lon": -0.16
+  },
+  {
+   "id": "c30m135e02",
+   "name": "la Vall d′Ebo · Refugi La Figuereta",
+   "altitude_m": 545,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.82083,
+   "lon": -0.145
+  },
+  {
+   "id": "c30m136e04",
+   "name": "la Vall de Gallinera · Benialí",
+   "altitude_m": 298,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.82127,
+   "lon": -0.22109
+  },
+  {
+   "id": "c30m137e03",
+   "name": "la Vall de Laguar · Benimaurell",
+   "altitude_m": 540,
+   "comarca": "la Marina Alta",
+   "webcams": 1,
+   "lat": 38.7733,
+   "lon": -0.1275
+  },
+  {
+   "id": "c31m011e05",
+   "name": "l′Alfàs del Pi · Serra Gelada DipuAlacant",
+   "altitude_m": 435,
+   "comarca": "la Marina Baixa",
+   "webcams": 4,
+   "lat": 38.5563,
+   "lon": -0.06159
+  },
+  {
+   "id": "c31m018e06",
+   "name": "Altea · Club Náutico de Altea",
+   "altitude_m": 12,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.58839,
+   "lon": -0.05722
+  },
+  {
+   "id": "c31m018e07",
+   "name": "Altea · Comunitat de Regants",
+   "altitude_m": 53,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.62382,
+   "lon": -0.07406
+  },
+  {
+   "id": "c31m031e06",
+   "name": "Benidorm · centre",
+   "altitude_m": 19,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.53909,
+   "lon": -0.13371
+  },
+  {
+   "id": "c31m048e08",
+   "name": "Callosa d′en Sarrià · el Colomer",
+   "altitude_m": 247,
+   "comarca": "la Marina Baixa",
+   "webcams": 3,
+   "lat": 38.6461,
+   "lon": -0.1205
+  },
+  {
+   "id": "c31m048e13",
+   "name": "Callosa d′en Sarrià · l'Ofra",
+   "altitude_m": 216,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.64541,
+   "lon": -0.12827
+  },
+  {
+   "id": "c31m057e01",
+   "name": "Confrides · Pensión El Pirineo Alicantino",
+   "altitude_m": 772,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.68447,
+   "lon": -0.27098
+  },
+  {
+   "id": "c31m069e02",
+   "name": "Finestrat · el Realet",
+   "altitude_m": 340,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.59029,
+   "lon": -0.22816
+  },
+  {
+   "id": "c31m069e03",
+   "name": "Finestrat · Ayuntamiento",
+   "altitude_m": 262,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.56724,
+   "lon": -0.211
+  },
+  {
+   "id": "c31m075e04",
+   "name": "el Castell de Guadalest",
+   "altitude_m": 562,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.67554,
+   "lon": -0.20038
+  },
+  {
+   "id": "c31m098e03",
+   "name": "Orxeta",
+   "altitude_m": 177,
+   "comarca": "la Marina Baixa",
+   "webcams": 2,
+   "lat": 38.56349,
+   "lon": -0.26124
+  },
+  {
+   "id": "c31m107e02",
+   "name": "Polop",
+   "altitude_m": 250,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.62209,
+   "lon": -0.12981
+  },
+  {
+   "id": "c31m112e05",
+   "name": "Relleu · Ajuntament",
+   "altitude_m": 430,
+   "comarca": "la Marina Baixa",
+   "webcams": 2,
+   "lat": 38.58694,
+   "lon": -0.31083
+  },
+  {
+   "id": "c31m139e06",
+   "name": "la Vila Joiosa · IES la Malladeta",
+   "altitude_m": 20,
+   "comarca": "la Marina Baixa",
+   "webcams": 1,
+   "lat": 38.5125,
+   "lon": -0.22622
+  },
+  {
+   "id": "c32m014e27",
+   "name": "Alacant · l′Illa de Tabarca",
+   "altitude_m": 4,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.16607,
+   "lon": -0.47856
+  },
+  {
+   "id": "c32m083e07",
+   "name": "Xixona · la Sarga",
+   "altitude_m": 824,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.6397,
+   "lon": -0.4658
+  },
+  {
+   "id": "c32m083e08",
+   "name": "Xixona · Castell",
+   "altitude_m": 535,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.54185,
+   "lon": -0.50978
+  },
+  {
+   "id": "c32m083e10",
+   "name": "Xixona · Els Ameradors",
+   "altitude_m": 610,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.5204,
+   "lon": -0.54016
+  },
+  {
+   "id": "c32m083e13",
+   "name": "Xixona · Zona Alta",
+   "altitude_m": 490,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.54217,
+   "lon": -0.5079
+  },
+  {
+   "id": "c32m083e19",
+   "name": "Xixona · Pou de Neu el Surdo",
+   "altitude_m": 1105,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.60951,
+   "lon": -0.47224
+  },
+  {
+   "id": "c32m122e04",
+   "name": "Sant Vicent del Raspeig · el Rabosar",
+   "altitude_m": 103,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.40649,
+   "lon": -0.49852
+  },
+  {
+   "id": "c32m132e01",
+   "name": "la Torre de les Maçanes · la Canaleta",
+   "altitude_m": 945,
+   "comarca": "l′Alacantí",
+   "webcams": 1,
+   "lat": 38.62956,
+   "lon": -0.41429
+  },
+  {
+   "id": "c33m059e05",
+   "name": "Crevillent · Cim de la Vella",
+   "altitude_m": 838,
+   "comarca": "el Baix Vinalopó",
+   "webcams": 1,
+   "lat": 38.27807,
+   "lon": -0.85821
+  },
+  {
+   "id": "c33m065e26",
+   "name": "Elx · Clot de Galvany DipuAlacant",
+   "altitude_m": 6,
+   "comarca": "el Baix Vinalopó",
+   "webcams": 1,
+   "lat": 38.24769,
+   "lon": -0.53041
+  },
+  {
+   "id": "c34m099e30",
+   "name": "Orihuela · C.N. Dehesa de Campoamor DipuAlacant",
+   "altitude_m": 20,
+   "comarca": "el Baix Segura",
+   "webcams": 2,
+   "lat": 37.89924,
+   "lon": -0.74958
+  },
+  {
+   "id": "c34m133e22",
+   "name": "Torrevieja · Laguna de La Mata DipuAlacant",
+   "altitude_m": 0,
+   "comarca": "el Baix Segura",
+   "webcams": 1,
+   "lat": 38.04275,
+   "lon": -0.67136
+  },
+  {
+   "id": "c34m902e02",
+   "name": "Pilar de la Horadada · Pinar de Campoverde",
+   "altitude_m": 163,
+   "comarca": "el Baix Segura",
+   "webcams": 1,
+   "lat": 37.91,
+   "lon": -0.84298
+  },
+  {
+   "id": "c34m902e03",
+   "name": "Pilar de la Horadada · Ayuntamiento",
+   "altitude_m": 29,
+   "comarca": "el Baix Segura",
+   "webcams": 2,
+   "lat": 37.86481,
+   "lon": -0.78774
+  },
+  {
+   "id": "c34m902e05",
+   "name": "Pilar de la Horadada · Torre de la Horadada",
+   "altitude_m": 9,
+   "comarca": "el Baix Segura",
+   "webcams": 1,
+   "lat": 37.86986,
+   "lon": -0.75879
+  },
+  {
+   "id": "c99m044e21",
+   "name": "Torremocha del Jiloca",
+   "altitude_m": 994,
+   "comarca": "Zones limítrofes",
+   "webcams": 2,
+   "lat": 40.59443,
+   "lon": -1.29546
+  },
+  {
+   "id": "c99m044e23",
+   "name": "Bronchales",
+   "altitude_m": 1596,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.51116,
+   "lon": -1.58875
+  },
+  {
+   "id": "c99m044e25",
+   "name": "Griegos",
+   "altitude_m": 1604,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.4276,
+   "lon": -1.71336
+  },
+  {
+   "id": "c99m044e26",
+   "name": "Rubielos de Mora",
+   "altitude_m": 932,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.19041,
+   "lon": -0.65077
+  },
+  {
+   "id": "c99m044e29",
+   "name": "Mosqueruela",
+   "altitude_m": 1476,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.36074,
+   "lon": -0.44871
+  },
+  {
+   "id": "c99m044e30",
+   "name": "Mosqueruela · Ermita de San Antonio",
+   "altitude_m": 1533,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.36131,
+   "lon": -0.44092
+  },
+  {
+   "id": "c99m044e32",
+   "name": "Puertomingalvo",
+   "altitude_m": 1482,
+   "comarca": "Zones limítrofes",
+   "webcams": 2,
+   "lat": 40.26005,
+   "lon": -0.46184
+  },
+  {
+   "id": "c99m044e33",
+   "name": "Cañada de Benatanduz",
+   "altitude_m": 1440,
+   "comarca": "Zones limítrofes",
+   "webcams": 1,
+   "lat": 40.57876,
+   "lon": -0.53719
+  }
+ ]
+}

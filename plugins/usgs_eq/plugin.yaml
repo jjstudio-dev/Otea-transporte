@@ -1,0 +1,40 @@
+id: usgs-eq
+name: USGS Terremotos
+version: 0.1.0
+category: hazards
+description: Terremotos globales M2.5+ cada 5 min y relleno del último mes M4.5+ (dominio público).
+requires: { network: internet }
+permissions: { allowed_hosts: [earthquake.usgs.gov] }
+offline: cached
+attribution: "U.S. Geological Survey"
+
+_map: &usgs_map
+  external_id: id
+  type: { value: earthquake }
+  title: properties.title
+  magnitude: properties.mag
+  magnitude_unit: properties.magType
+  lon: geometry.coordinates[0]
+  lat: geometry.coordinates[1]
+  depth_km: geometry.coordinates[2]
+  started_at: { path: properties.time, format: epoch_ms }
+  updated_at: { path: properties.updated, format: epoch_ms }
+  url: properties.url
+
+components:
+  - id: day_m25
+    kind: events
+    schedule: "*/5 * * * *"
+    run_on_start: true
+    request: { url: "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson" }
+    items: features
+    map: *usgs_map
+    properties: { place: properties.place, tsunami: properties.tsunami, alert: properties.alert, felt: properties.felt }
+  - id: month_m45
+    kind: events
+    schedule: "20 2 * * *"
+    run_on_start: true
+    request: { url: "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson" }
+    items: features
+    map: *usgs_map
+    properties: { place: properties.place, tsunami: properties.tsunami, alert: properties.alert }

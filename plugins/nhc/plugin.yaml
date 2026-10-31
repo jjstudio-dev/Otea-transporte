@@ -1,0 +1,20 @@
+id: nhc
+name: NOAA NHC (ciclones tropicales activos)
+version: 0.2.0
+core_api: ">=1.8,<2.0"
+category: hazards
+description: >
+  Ciclones tropicales activos del Atlántico y el Pacífico oriental y central (National Hurricane Center):
+  posición, clasificación, viento máximo, presión, cono de previsión y trayectoria a 5 días, y el paso más
+  cercano a cada ubicación (con aviso derivado si queda dentro del cono). Cada 30 min. Algunos alcanzan la
+  Península, Canarias o Azores como sistemas postropicales.
+requires: { network: internet }
+permissions: { allowed_hosts: [www.nhc.noaa.gov] }
+offline: cached
+provides: { routes: true, route_scope: read:events }
+attribution: "NOAA National Hurricane Center"
+
+# Verificado el 2026-10-20 y el 21: CurrentStorms.json responde {"activeStorms": []} sin ciclones; el formato
+# de cada entrada es el de la muestra oficial productexamples/NHC_JSON_Sample.json. Los KMZ del cono y de la
+# trayectoria (storm_graphics/api/<ID>_<aviso>adv_{CONE,TRACK}.kmz) siguen publicados para esos avisos de 2023.
+web: { entry: web/index.js }

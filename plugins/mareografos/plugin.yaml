@@ -1,0 +1,21 @@
+id: mareografos
+name: Mareógrafos (nivel del mar medido)
+version: 0.1.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Nivel del mar medido cada minuto en los mareógrafos de España (Puertos del Estado, IEO, autoridades portuarias,
+  JRC y otros) según la monitorización de nivel del mar de la COI/UNESCO (VLIZ), verificada el 27-10-2026.
+  Para cada estación: último valor, tendencia de la última hora y serie de 24 h (cada 10 min), con la edad del dato.
+  El dato llega tal como lo envía la estación, sin control de calidad y con el cero de cada estación (no es altura
+  de marea sobre un datum común). No apto para navegación ni alertas.
+requires: { network: internet }
+permissions: { allowed_hosts: [www.ioc-sealevelmonitoring.org] }
+provides: { routes: true, route_scope: read:weather, widgets: [nivel] }
+offline: cached
+license_policies: [NON-COMMERCIAL]
+attribution: "Sea level station monitoring facility · Flanders Marine Institute (VLIZ) / IOC-UNESCO, DOI 10.14284/482. Datos de cada operador; uso no comercial"
+coverage: { scope: countries, countries: [ES], label: "Costas de España (49 estaciones)" }
+web: { entry: web/index.js }
+freshness:
+  nivel: { fresh: 3600, stale: 21600 }

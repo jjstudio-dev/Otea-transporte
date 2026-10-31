@@ -1,0 +1,46 @@
+id: basemaps
+name: Mapas base fotográficos
+version: 0.4.0
+category: imagery
+core_api: ">=1.12,<2.0"
+description: >
+  Esri World Imagery (mundial, hasta z19, con nombres y fronteras de Esri encima), mosaico sin nubes
+  Sentinel-2 cloudless de 2023, 2024 y 2025 (EOX, 10 m, CC BY-NC-SA 4.0: uso no comercial; el mapa deja alternar el año) y ortofoto PNOA de España
+  (IGN/CNIG, hasta 25 cm, CC BY 4.0). Mapa claro de Esri (Light Gray Canvas: base y nombres) para leer
+  datos sobre un fondo neutro, mundial hasta z13 y en Europa hasta z16 (verificado el 2026-10-23). Esri:
+  servicio público sin key, con atribución obligatoria; no está pensado para exportar teselas, así que
+  su caché dura un día (verificado el 2026-10-22). La ruta `/v1/x/basemaps/fecha` dice de qué fecha es la foto de
+  Esri en un punto y nivel de zoom (capa de metadatos «Citations», verificada el 2026-10-29).
+requires: { network: internet }
+provides: { routes: true, route_scope: read:weather }
+permissions: { allowed_hosts: [server.arcgisonline.com, tiles.maps.eox.at, www.ign.es] }
+offline: cached
+attribution: "Esri World Imagery · Esri Light Gray Canvas · Sentinel-2 cloudless by EOX (Copernicus 2023-2025) · PNOA © IGN"
+
+tile_layers:
+  - { id: base.esri, title: "Satélite nítido (Esri World Imagery)", group: base, kind: xyz, max_zoom: 19,
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      ttl_s: 86400, default_on: true,
+      attribution: "Powered by Esri · Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community" }
+  - { id: base.esri_labels, title: "Nombres y fronteras (Esri, solo 3D)", group: labels, kind: xyz, max_zoom: 19,
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+      ttl_s: 86400, default_on: true,
+      attribution: "Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS user community" }
+  - { id: base.s2cloudless, title: "Satélite sin nubes (Sentinel-2 2023)", group: base, kind: xyz, max_zoom: 14,
+      url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2023_3857/default/g/{z}/{y}/{x}.jpg",
+      ttl_s: 31536000, attribution: "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2023)" }
+  - { id: base.s2cloudless_2024, title: "Satélite sin nubes (Sentinel-2 2024)", group: base, kind: xyz, max_zoom: 14,
+      url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpg",
+      ttl_s: 31536000, attribution: "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)" }
+  - { id: base.s2cloudless_2025, title: "Satélite sin nubes (Sentinel-2 2025)", group: base, kind: xyz, max_zoom: 14,
+      url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2025_3857/default/g/{z}/{y}/{x}.jpg",
+      ttl_s: 31536000, attribution: "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)" }
+  - { id: base.pnoa, title: "Ortofoto España (PNOA, IGN)", group: base, kind: xyz, max_zoom: 19,
+      url: "https://www.ign.es/wmts/pnoa-ma?service=WMTS&request=GetTile&version=1.0.0&layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}&format=image/jpeg",
+      ttl_s: 31536000, attribution: "PNOA cedido por © Instituto Geográfico Nacional" }
+  - { id: base.esri_light, title: "Mapa claro (Esri Light Gray)", group: base, kind: xyz, max_zoom: 16,
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+      ttl_s: 86400, attribution: "Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS user community" }
+  - { id: base.esri_light_labels, title: "Nombres del mapa claro (Esri, solo 3D)", group: labels, kind: xyz, max_zoom: 16,
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+      ttl_s: 86400, attribution: "Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS user community" }

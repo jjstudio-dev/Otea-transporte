@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Captura real del 29-10-2026 (recortada a 24 boyas con oleaje y 3 sin él).
+routes:
+  - { host: www.ndbc.noaa.gov, path: /data/latest_obs/latest_obs.txt, fixture: latest_obs_2026-10-29.txt }

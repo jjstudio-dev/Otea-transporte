@@ -1,0 +1,40 @@
+id: camaras
+name: Cámaras
+version: 0.3.0
+category: city
+core_api: ">=1.13,<2.0"
+description: >
+  Cámaras públicas por proveedor (DGT ~1970, Madrid, Málaga; MeteoGalicia, Sierra Nevada, IAC/GTC, Servei Català de Trànsit y Valencia (solo enlace) y Euskadi desactivadas por falta de
+  licencia confirmada) y webcams solo con enlace de puertos, playas y ciudades (Turisme Comunitat Valenciana,
+  Cantur, OpenStreetMap) y de estaciones del tiempo (AVAMET): las más cercanas a cada ubicación (widget que se refresca cada
+  2 minutos) y todas en el mapa. Toda la información de cámaras pasa por este addon.
+  Cada proveedor se activa en los ajustes; catálogos diarios; las imágenes pasan por el servidor con una caché de 2
+  minutos y no se graban. Útil para ver nieve, lluvia o niebla en la carretera.
+requires: { network: internet }
+permissions: { allowed_hosts: [nap.dgt.es, etraffic.dgt.es, informo.madrid.es, datosabiertos.malaga.eu,
+  ctraficomovilidad.malaga.eu, servizos.meteogalicia.gal, www.meteogalicia.gal, recursos.sierranevada.es, atmosportal.gtc.iac.es, www.gencat.cat, mct.gencat.cat,
+  geoportal.valencia.es,
+  api.euskadi.eus, www.bizkaimove.com],
+  plain_http_hosts: [mct.gencat.cat, www.bizkaimove.com] }
+provides: { routes: true, route_scope: read:weather, widgets: [cerca] }
+offline: cached
+attribution: "DGT, Ayuntamientos de Madrid y Málaga, Turisme Comunitat Valenciana, Cantur, OpenStreetMap y AVAMET; MeteoGalicia, Sierra Nevada, IAC/GTC, Servei Català de Trànsit, Valencia y Euskadi si se activan"
+coverage: { scope: countries, countries: [ES], label: "DGT (sin País Vasco ni Cataluña), Cataluña (SCT), Bizkaia, Valencia, Madrid, Málaga, Galicia, Sierra Nevada, Roque de los Muchachos y webcams con enlace de toda España" }
+settings:
+  radius_km: { type: number, label: "Cámaras a menos de", unit: km, default: 30, min: 1, max: 300 }
+  dgt: { type: bool, label: "DGT: carreteras del Estado (CC BY)", default: true }
+  madrid: { type: bool, label: "Ayuntamiento de Madrid (CC BY 4.0)", default: true }
+  malaga: { type: bool, label: "Ayuntamiento de Málaga (CC BY 4.0)", default: true }
+  meteogalicia: { type: bool, label: "MeteoGalicia (términos sin confirmar)", default: false }
+  sierranevada: { type: bool, label: "Sierra Nevada, Pradollano (sin licencia: crédito y enlace)", default: false }
+  catalunya: { type: bool, label: "Servei Català de Trànsit (condiciones por confirmar: crédito y enlace)", default: false }
+  valencia: { type: bool, label: "Valencia ciudad (solo enlace al visor oficial)", default: false }
+  euskadi: { type: bool, label: "Euskadi: Bizkaia, bizkaimove (condiciones por confirmar)", default: false }
+  iac_gtc: { type: bool, label: "IAC/GTC, Roque de los Muchachos (sin licencia: crédito y enlace)", default: false }
+  turisme_cv: { type: bool, label: "Turisme Comunitat Valenciana: 63 webcams de puertos, playas y ciudades (solo enlace)", default: true }
+  osm_webcams: { type: bool, label: "OpenStreetMap: webcams de vista pública de España (ODbL, solo enlace)", default: true }
+  cantur: { type: bool, label: "Cantur (Cantabria): 6 webcams de montaña (solo enlace)", default: true }
+  avamet: { type: bool, label: "AVAMET: 337 estaciones del tiempo con webcam (CC BY-NC-ND, solo enlace)", default: true }
+freshness:
+  catalogo: { fresh: 172800, stale: 604800 }
+web: { entry: web/index.js }

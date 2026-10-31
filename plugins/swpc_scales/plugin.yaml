@@ -1,0 +1,16 @@
+id: swpc-scales
+name: Escalas NOAA de clima espacial (G, S y R)
+version: 0.1.0
+category: space
+description: >
+  Escalas de NOAA SWPC de 0 a 5: tormentas geomagnéticas (G), tormentas de radiación solar (S) y apagones de
+  radio (R). Trae el máximo de ayer, el valor actual y la previsión de 3 días (G prevista y probabilidad de
+  S1+ y de R1–R2 y R3+). noaa-scales.json es un diccionario por día, por eso no va en el plugin declarativo
+  swpc. Verificado el 21-10-2026.
+requires: { network: internet }
+permissions: { allowed_hosts: [services.swpc.noaa.gov] }
+offline: cached
+attribution: "NOAA Space Weather Prediction Center"
+freshness:
+  scales: { fresh: 3600, stale: 21600 }
+web: { entry: web/index.js }

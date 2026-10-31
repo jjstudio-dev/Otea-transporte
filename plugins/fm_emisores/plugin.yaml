@@ -1,0 +1,27 @@
+id: fm-emisores
+name: Emisores de FM (Ministerio) · local y municipal
+version: 0.1.0
+category: service
+core_api: ">=1.12,<2.0"
+description: >
+  Emplazamientos de los emisores de radio FM de ámbito local y municipal de toda España, del Ministerio para la
+  Transformación Digital (2.499 emplazamientos y 2.992 frecuencias el 29-10-2026), con sus coordenadas, frecuencias,
+  potencia radiada y altura de antena. Capa del mapa y lista de los más cercanos a cada ubicación. No trae el nombre de
+  la emisora ni el titular (el Ministerio no los publica en estos ficheros) y no cubre la red estatal de RNE, que no
+  incluye coordenadas. Los ficheros del Ministerio pueden tener años (el de Valencia es de 2023): es un directorio, no
+  una garantía de qué suena hoy ni de qué cobertura hay en un sitio. Trae una copia de los datos y, con la
+  actualización activada (ajustes), vuelve a leer los ficheros del Ministerio cada 30 días (necesita `pip install xlrd`; sin él avisa en Fuentes y sigue con la copia).
+requires: { network: internet }
+permissions: { allowed_hosts: [digital.gob.es] }
+provides: { routes: true, route_scope: read:weather, widgets: [cerca] }
+offline: cached
+attribution: "Ministerio para la Transformación Digital y de la Función Pública · estaciones de radiodifusión FM"
+coverage: { scope: bbox, bbox: [-18.5, 27.4, 4.6, 43.9], label: "España (FM local y municipal)" }
+web: { entry: web/index.js }
+settings:
+  map_layer: { type: bool, label: "Mostrar en el mapa", default: true,
+               help: "Apagado, la capa «Emisores de FM» sale vacía. El widget de la ficha sigue funcionando" }
+  update_enabled: { type: bool, label: "Actualizar los datos", default: true,
+                    help: "Apagado, se usa la copia que trae el addon (o la última lectura)" }
+  update_every_days: { type: number, label: "Actualizar cada", unit: días, default: 30, min: 1, max: 365,
+                       help: "Una tarea diaria comprueba la edad de la última lectura y solo descarga cuando toca" }

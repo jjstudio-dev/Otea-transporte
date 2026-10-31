@@ -1,0 +1,32 @@
+id: inundables
+name: Zonas inundables (SNCZI)
+version: 0.1.0
+category: hazards
+core_api: ">=1.12,<2.0"
+description: >
+  ¿Está cada ubicación en zona inundable? Láminas oficiales del Sistema Nacional de Cartografía de Zonas
+  Inundables (MITECO) para 10, 100 y 500 años de periodo de retorno, y ARPSI, como capas del mapa y como dato de
+  cada ubicación (también si la de 100 años está a menos de ~500 m). Regla compuesta: con un aviso de crecida o
+  lluvia vigente, una ubicación en zona inundable sube un nivel en «Lo importante cerca». Verificado el 21-10-2026.
+requires: { network: internet }
+permissions: { allowed_hosts: [gis.miteco.gob.es] }
+provides: { routes: true, route_scope: read:weather, widgets: [zonas] }
+offline: cached
+attribution: "SNCZI · MITECO"
+coverage: { scope: countries, countries: [ES], label: "España (cartografía oficial de zonas inundables)" }
+freshness:
+  zonas: { fresh: 1209600, stale: 3628800 }
+web: { entry: web/index.js }
+tile_layers:
+  - { id: inundables.t10, title: "Zona inundable frecuente (10 años)", group: water, kind: wms, tile_size: 512, max_zoom: 18,
+      url: "https://gis.miteco.gob.es/geoserver/agua/Zi_laminas_q10/wms", wms_layers: Zi_laminas_q10,
+      ttl_s: 2592000, attribution: "SNCZI · MITECO", opacity: 0.6 }
+  - { id: inundables.t100, title: "Zona inundable media (100 años)", group: water, kind: wms, tile_size: 512, max_zoom: 18,
+      url: "https://gis.miteco.gob.es/geoserver/agua/Zi_laminas_q100/wms", wms_layers: Zi_laminas_q100,
+      ttl_s: 2592000, attribution: "SNCZI · MITECO", opacity: 0.55 }
+  - { id: inundables.t500, title: "Zona inundable rara (500 años)", group: water, kind: wms, tile_size: 512, max_zoom: 18,
+      url: "https://gis.miteco.gob.es/geoserver/agua/Zi_laminas_q500/wms", wms_layers: Zi_laminas_q500,
+      ttl_s: 2592000, attribution: "SNCZI · MITECO", opacity: 0.5 }
+  - { id: inundables.arpsi, title: "Áreas de riesgo potencial significativo de inundación (ARPSI)", group: water,
+      kind: wms, tile_size: 512, max_zoom: 18, url: "https://gis.miteco.gob.es/geoserver/agua/Zi_arpsi/wms", wms_layers: Zi_arpsi,
+      ttl_s: 2592000, attribution: "SNCZI · MITECO", opacity: 0.7 }

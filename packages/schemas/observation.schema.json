@@ -1,0 +1,73 @@
+{
+ "$id": "https://dash-tiempo.local/schemas/observation.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Medición o estimación puntual en una celda (`c:<lat2>,<lon2>`) o estación (`s:<fuente>:<id>`).",
+ "properties": {
+  "kind": {
+   "default": "measured",
+   "enum": [
+    "measured",
+    "model_current",
+    "reanalysis",
+    "derived"
+   ],
+   "title": "Kind",
+   "type": "string"
+  },
+  "observed_at": {
+   "examples": [
+    "2026-10-20T12:00:00Z"
+   ],
+   "title": "Observed At",
+   "type": "string"
+  },
+  "quality": {
+   "default": "ok",
+   "enum": [
+    "ok",
+    "suspect",
+    "bad"
+   ],
+   "title": "Quality",
+   "type": "string"
+  },
+  "site_key": {
+   "pattern": "^(c:-?\\d+\\.\\d{2},-?\\d+\\.\\d{2}|s:[^:]+:.+)$",
+   "title": "Site Key",
+   "type": "string"
+  },
+  "source": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Source",
+   "type": "string"
+  },
+  "value": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "title": "Value"
+  },
+  "variable": {
+   "maxLength": 120,
+   "minLength": 1,
+   "title": "Variable",
+   "type": "string"
+  }
+ },
+ "required": [
+  "source",
+  "site_key",
+  "variable",
+  "observed_at",
+  "value"
+ ],
+ "title": "ObservationIn",
+ "type": "object"
+}

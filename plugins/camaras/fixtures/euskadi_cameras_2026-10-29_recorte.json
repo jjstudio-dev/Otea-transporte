@@ -1,0 +1,159 @@
+{
+ "totalItems": 14,
+ "totalPages": 1,
+ "currentPage": 1,
+ "_recorte": "12 cámaras de bizkaimove (UTM 25830) más una de Bilbao y una del Gobierno Vasco, sin imagen operativa",
+ "cameras": [
+  {
+   "cameraId": "77",
+   "sourceId": "2",
+   "cameraName": "CCTV 300 - Cámara DOMO nudo Kukularra",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam1.jpg",
+   "latitude": "4794665.86",
+   "longitude": "503178.8",
+   "road": "BI-637",
+   "kilometer": "008+500",
+   "address": "Kurtzes"
+  },
+  {
+   "cameraId": "89",
+   "sourceId": "2",
+   "cameraName": "CCTV 316 - Báscula bombeo",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam42.jpg",
+   "latitude": "4800423.97",
+   "longitude": "499980.63",
+   "road": "BI-637",
+   "kilometer": "016+400",
+   "address": "Kukularra"
+  },
+  {
+   "cameraId": "102",
+   "sourceId": "2",
+   "cameraName": "CCTV 612",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam82.jpg",
+   "latitude": "4782221.36",
+   "longitude": "494536.38",
+   "road": "BI-636",
+   "kilometer": "018+750",
+   "address": "Balmaseda"
+  },
+  {
+   "cameraId": "115",
+   "sourceId": "2",
+   "cameraName": "CCTV 711 - Junto a la Gasolinera",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam59.jpg",
+   "latitude": "4791154.41",
+   "longitude": "507807.66",
+   "road": "BI-631",
+   "kilometer": "007+200",
+   "address": "A8"
+  },
+  {
+   "cameraId": "134",
+   "sourceId": "2",
+   "cameraName": "GED_DOM_005D (20) PK 84+100",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam93.jpg?t=8760215",
+   "latitude": "4779535.47",
+   "longitude": "533036.44",
+   "road": "AP-8",
+   "kilometer": "84+100",
+   "address": "DONOSTIA"
+  },
+  {
+   "cameraId": "152",
+   "sourceId": "2",
+   "cameraName": "BOR_DOM_003D (BORCME051) PK 100+000",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam88.jpg?t=8760214",
+   "latitude": "4786367.39",
+   "longitude": "520244.61",
+   "road": "AP-8",
+   "kilometer": "100+000",
+   "address": "DONOSTIA"
+  },
+  {
+   "cameraId": "6",
+   "sourceId": "2",
+   "cameraName": "DOMO - AP-8 Hirubide",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam84.jpg",
+   "latitude": "4786768.81",
+   "longitude": "510948.04",
+   "road": "A8",
+   "kilometer": "109+100",
+   "address": "Santander"
+  },
+  {
+   "cameraId": "14",
+   "sourceId": "2",
+   "cameraName": "CCTV 106 - Juan de Garay",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam14.jpg",
+   "latitude": "4788381.78",
+   "longitude": "505184.04",
+   "road": "A8",
+   "kilometer": "116+000",
+   "address": "Santander"
+  },
+  {
+   "cameraId": "19",
+   "sourceId": "2",
+   "cameraName": "CCTV 113 - Curvas Zorroza",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam12.jpg",
+   "latitude": "4791276.58",
+   "longitude": "502290.88",
+   "road": "A8",
+   "kilometer": "120+400",
+   "address": "Donostia"
+  },
+  {
+   "cameraId": "25",
+   "sourceId": "2",
+   "cameraName": "CCTV 119 - Max Center",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam34.jpg",
+   "latitude": "4793106.4",
+   "longitude": "499186.26",
+   "road": "A8",
+   "kilometer": "124+400",
+   "address": "Donostia"
+  },
+  {
+   "cameraId": "46",
+   "sourceId": "2",
+   "cameraName": "CCTV 203 - Puente Rontegui",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam2.jpg",
+   "latitude": "4793481.92",
+   "longitude": "501639.89",
+   "road": "N - 637",
+   "kilometer": "009+580",
+   "address": "Erletxes"
+  },
+  {
+   "cameraId": "59",
+   "sourceId": "2",
+   "cameraName": "CCTV 216 - Tunel I Exterior Erletxes",
+   "urlImage": "http://www.bizkaimove.com/camaras/cam71.jpg",
+   "latitude": "4791578.32",
+   "longitude": "510528.09",
+   "road": "N - 637",
+   "kilometer": "019+500",
+   "address": "Cruces"
+  },
+  {
+   "cameraId": "4",
+   "sourceId": "5",
+   "cameraName": "Autonomía/Gordóniz",
+   "urlImage": "https://www.bilbao.eus/camarastrafico/codec0004/snap_c1.jpg",
+   "latitude": "43.25750273790335",
+   "longitude": "-2.941314167775675",
+   "address": "Autonomía/Gordóniz"
+  },
+  {
+   "cameraId": "1",
+   "sourceId": "1",
+   "cameraName": "Iurreta",
+   "urlImage": "https://www.trafikoa.eus/static/files/tr/camaras/819.jpg",
+   "latitude": "43.18725",
+   "longitude": "-2.673754",
+   "road": "A-8",
+   "kilometer": "91.000"
+  }
+ ]
+}

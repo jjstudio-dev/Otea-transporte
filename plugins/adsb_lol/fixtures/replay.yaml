@@ -1,0 +1,9 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+routes:
+  - { host: api.adsb.lol, path: /v2/point/40.3, fixture: point_madrid.json }
+  - { host: api.adsb.lol, path: /v2/point/, fixture: mil_sample.json }
+  - host: api.adsbdb.com
+    json:
+      response:
+        flightroute: { callsign: TEST1, origin: { iata_code: MAD }, destination: { iata_code: JFK } }

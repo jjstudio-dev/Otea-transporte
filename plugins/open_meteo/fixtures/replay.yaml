@@ -1,0 +1,19 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# fc_ifs.json: la columna `cape` son valores reales de Open-Meteo (ECMWF IFS, 27-10-2026) puestos sobre el eje de tiempo de la fixture.
+routes:
+  - { host: api.open-meteo.com, path: /v1/forecast, query: { current: null }, fixture: current_madrid.json, shift: true }
+  - { host: api.open-meteo.com, path: /v1/forecast, query: { timezone: auto }, fixture: current_madrid.json, shift: true }
+  - { host: api.open-meteo.com, path: /v1/forecast, query: { models: ecmwf_ifs025 }, fixture: fc_ifs.json, shift: true }
+  # El resto de modelos: Open-Meteo responde 400 cuando no cubren el punto
+  - host: api.open-meteo.com
+    path: /v1/forecast
+    query: { models: null }
+    status: 400
+    json: { error: true, reason: "No data is available for this location" }
+  - { host: archive-api.open-meteo.com, path: /v1/archive, query: { hourly: null }, fixture: archive_h.json }
+  - { host: archive-api.open-meteo.com, path: /v1/archive, fixture: archive.json }
+  - { host: air-quality-api.open-meteo.com, path: /v1/air-quality, fixture: aq.json, shift: true }
+  - { host: geocoding-api.open-meteo.com, path: /v1/search, fixture: geocode.json }
+  # Captura real del 20-10-2026: Ebro en Zaragoza
+  - { host: flood-api.open-meteo.com, path: /v1/flood, fixture: flood_zaragoza.json, shift: true }

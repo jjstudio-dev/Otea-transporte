@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary
+*.xlsx binary
+*.gz binary
+*.ps1 text eol=crlf
+plugins/*/fixtures/** -text
+kit_meteo_global_185_fuentes/** -text
+docs/catalogo/*.csv -text

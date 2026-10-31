@@ -1,0 +1,12 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Capturas reales del 21-10-2026 para Valencia (39.47, -0.376). En replay, cualquier ubicación recibe Valencia.
+routes:
+  - { host: nominatim.openstreetmap.org, path: /reverse, fixture: nominatim_reverse_valencia_2026-10-21.json }
+  - { host: query.wikidata.org, path: /sparql, fixture: wikidata_q8818_2026-10-21.json,
+      content_type: application/sparql-results+json }
+  - { host: es.wikipedia.org, path: /api/rest_v1/page/summary/Valencia, fixture: wikipedia_summary_valencia_2026-10-21.json }
+  - { host: overpass-api.de, path: /api/interpreter, fixture: overpass_valencia_2026-10-21.json }
+  - { host: commons.wikimedia.org, path: /w/api.php, fixture: commons_imageinfo_valencia_2026-10-21.json }
+  - { host: commons.wikimedia.org, path: /wiki/Special:FilePath, fixture: commons_valencia_480px.jpg,
+      content_type: image/jpeg }

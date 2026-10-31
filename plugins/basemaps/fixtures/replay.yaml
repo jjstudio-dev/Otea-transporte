@@ -1,0 +1,15 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+routes:
+  - { host: server.arcgisonline.com, path: /ArcGIS/rest/services/World_Imagery/MapServer/4/query,
+      fixture: esri_citations_valencia_2026-10-29.json, content_type: application/json }
+  - { host: server.arcgisonline.com, path: /ArcGIS/rest/services/World_Imagery/,
+      fixture: esri_world_imagery_z3_y3_x4.jpg, content_type: image/jpeg }
+  - { host: server.arcgisonline.com, path: /ArcGIS/rest/services/Reference/World_Boundaries_and_Places/,
+      fixture: esri_boundaries_places_z3_y3_x4.png, content_type: image/png }
+  - { host: server.arcgisonline.com, path: /ArcGIS/rest/services/Canvas/World_Light_Gray_Base/,
+      fixture: esri_light_gray_base_z3_y3_x4.jpg, content_type: image/jpeg }
+  - { host: server.arcgisonline.com, path: /ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/,
+      fixture: esri_light_gray_reference_z3_y3_x4.png, content_type: image/png }
+  - { host: tiles.maps.eox.at, builtin: png_1px }
+  - { host: www.ign.es, builtin: png_1px }

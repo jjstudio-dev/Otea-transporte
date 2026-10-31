@@ -1,0 +1,4 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+routes:
+  - { host: earthquake.usgs.gov, fixture: 2.5_day.json }

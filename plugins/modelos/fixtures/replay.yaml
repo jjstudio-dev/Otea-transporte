@@ -1,0 +1,13 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recortes reales del paso +6 h de la pasada 2026-10-27 00 UTC (tests/recortar_fixtures.py): mensajes GRIB2
+# originales recortados con eccodes a una zona pequeña. ICON-EU: los diez campos en un solo fichero (el plugin
+# elige el mensaje por su nombre), centro peninsular. ECMWF: Canarias, con el índice reescrito al recorte.
+# Todas las pasadas y pasos reciben el mismo recorte, así que la lluvia por hora sale 0 en replay.
+routes:
+  - { host: opendata.dwd.de, path: /weather/nwp/icon-eu/grib/, fixture: icon-eu_2026102700_006_recorte.grib2.bz2,
+      content_type: application/octet-stream }
+  - { host: data.ecmwf.int, path: /forecasts/, suffix: .index, fixture: ecmwf-ifs_20261027000000-6h_recorte.index,
+      content_type: text/plain }
+  - { host: data.ecmwf.int, path: /forecasts/, suffix: .grib2, fixture: ecmwf-ifs_20261027000000-6h_recorte.grib2,
+      content_type: application/octet-stream }

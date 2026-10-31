@@ -1,0 +1,28 @@
+id: nieve
+name: Nieve (estaciones de esquí)
+version: 0.2.0
+category: weather
+core_api: ">=1.12,<2.0"
+description: >
+  Estaciones de esquí del Pirineo y Andorra, Sierra Nevada y el centro, el norte y la cordillera Cantábrica, y los
+  Alpes (catálogo de 48 en estaciones.yaml). Para cada estación elegida da el espesor de nieve en la cota base y
+  en la cima, la nieve nueva de 24 y 72 h, el isocero, el viento en la cima, la previsión de nevadas de 7
+  días y la calidad de la nieve estimada (polvo, primavera, dura, húmeda o venteada). Es nieve de modelo
+  (Open-Meteo, cada 3 h): el parte oficial de pistas se enlaza. Por defecto, las estaciones a menos de 150 km de
+  tus ubicaciones.
+requires: { network: internet }
+permissions: { allowed_hosts: [api.open-meteo.com] }
+provides: { routes: true, route_scope: read:weather, widgets: [nieve] }
+offline: cached
+license_policies: [CC-BY-4.0]
+attribution: "Weather data by Open-Meteo.com"
+freshness:
+  snow: { fresh: 21600, stale: 64800 }
+web: { entry: web/index.js }
+coverage:
+  scope: countries
+  countries: [ES, AD, FR, CH, AT, IT]
+  label: "Estaciones de España, Andorra y los Alpes"
+settings:
+  radius_km: { type: number, label: "Selección automática: estaciones a menos de", unit: km, default: 150,
+               min: 10, max: 1000, help: "Solo si no has elegido las estaciones a mano" }

@@ -1,0 +1,32 @@
+id: meshcore
+name: MeshCore · nodos de la red en España
+version: 0.1.0
+category: service
+core_api: ">=1.12,<2.0"
+description: >
+  Nodos de la red de radio MeshCore (repetidores, salas, sensores y clientes) que sus dueños subieron al mapa de
+  map.meshcore.io, filtrados a España. Capa del mapa y lista por zona. Dos ediciones con el mismo código: la
+  local (completa: los cuatro tipos, clave pública y parámetros de radio) y la de Pages (limitada, ajuste
+  «Edición limitada»: solo nodos fijos, sin clave ni parámetros de radio). Cada día (ajustable) se baja el listado mundial
+  (~18 MB comprimido, ~54 MB al descomprimir) y solo se guarda la parte de España. Los datos son de los usuarios
+  de MeshCore y no hay condiciones de uso publicadas: mientras no haya permiso expreso, Pages va con crédito.
+requires: { network: internet }
+permissions: { allowed_hosts: [map.meshcore.io] }
+provides: { routes: true, route_scope: read:weather, widgets: [] }
+offline: cached
+freshness:
+  realtime: { fresh: 57600, stale: 172800 }
+attribution: "Datos del mapa de MeshCore (map.meshcore.io), subidos por sus usuarios"
+coverage: { scope: bbox, bbox: [-18.5, 27.4, 4.6, 43.9], label: "España (península, Baleares, Canarias, Ceuta y Melilla)" }
+web: { entry: web/index.js }
+settings:
+  map_layer: { type: bool, label: "Mostrar en el mapa", default: true,
+               help: "Apagado, la capa «MeshCore · nodos de la red» sale vacía" }
+  update_enabled: { type: bool, label: "Actualizar los datos", default: true,
+                    help: "Apagado, se sigue enseñando el último listado descargado" }
+  update_every_days: { type: number, label: "Actualizar cada", unit: días, default: 1, min: 1, max: 365,
+                       help: "Cada descarga son ~18 MB comprimidos (54 MB). Una tarea diaria comprueba la edad del listado y solo descarga cuando toca" }
+  limited: { type: bool, label: "Edición limitada (Pages)", default: false,
+             help: "Solo repetidores, salas y sensores; sin clave pública ni parámetros de radio. Pages la activa; en local déjala apagada" }
+  max_age_days: { type: number, label: "Ignorar nodos sin aviso desde hace más de", unit: días, default: 0, min: 0,
+                  max: 3650, help: "0 = todos (local). Más de la mitad de los nodos de España no avisa desde hace meses; Pages usa 90" }

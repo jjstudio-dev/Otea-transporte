@@ -1,0 +1,35 @@
+id: europa_plus
+name: Otea Plus (Europa y Mundo)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: weather
+description: >
+  Extiende Otea más allá de España con información limitada: el tiempo ahora y los próximos 3 días de las capitales y
+  los núcleos grandes de Europa (por defecto, 150 000 habitantes o más: 435 ciudades) y, si lo eliges en Ajustes, del
+  resto del mundo (750 000 o más: 676), con el peor aviso oficial vigente de su país (Meteoalarm, 36 países). El catálogo
+  llega a 573 núcleos en Europa (100 000 o más) y 889 fuera (500 000 o más): el umbral se ajusta sin regenerar nada.
+  Una capa del mapa con la temperatura de cada ciudad, coloreada por el aviso, y un widget con lo más llamativo (calor,
+  frío, viento y países con aviso). Pensado para uso en local: no se exporta a la edición Pages. Catálogo de Natural
+  Earth (dominio público). Open-Meteo recibe 50 coordenadas por petición (una llamada ponderada cada una): con los
+  valores por defecto (Europa cada 6 h y el Mundo cada 12 h) son unas 3 000 al día, bajo el límite gratuito de 10 000.
+requires: { network: internet }
+provides: { routes: true, route_scope: read:weather, widgets: [resumen] }
+permissions: { allowed_hosts: [api.open-meteo.com, feeds.meteoalarm.org], store: write }
+offline: cached
+attribution: "Open-Meteo.com · MeteoAlarm (EUMETNET) · Natural Earth"
+freshness:
+  weather-europa: { fresh: 25200, stale: 64800 }
+  weather-mundo: { fresh: 50400, stale: 129600 }
+  alerts: { fresh: 7200, stale: 21600 }
+web: { entry: web/index.js }
+settings:
+  alcance: { type: enum, label: "Alcance", default: europa, options: { europa: "Europa", mundo: "Europa y Mundo" },
+             help: "«Europa y Mundo» añade las ciudades de fuera de Europa (676 por defecto) y sus llamadas a Open-Meteo" }
+  min_pop_europa: { type: integer, label: "Europa: núcleos desde", unit: habitantes, default: 150000, min: 100000, max: 2000000,
+                    help: "Las capitales entran siempre. 100 000: 573 ciudades; 150 000: 435; 300 000: 258; 500 000: 152" }
+  min_pop_mundo: { type: integer, label: "Mundo: núcleos desde", unit: habitantes, default: 750000, min: 500000, max: 5000000,
+                   help: "Solo con «Europa y Mundo». 500 000: 889 ciudades; 750 000: 676; 1 millón: 505; 2 millones: 302" }
+  europa_every_h: { type: integer, label: "Europa: actualizar cada", unit: h, default: 6, min: 1, max: 24 }
+  mundo_every_h: { type: integer, label: "Mundo: actualizar cada", unit: h, default: 12, min: 3, max: 48 }
+  avisos_every_h: { type: integer, label: "Avisos de Meteoalarm: cada", unit: h, default: 2, min: 1, max: 24 }
+coverage: { scope: global, label: "Europa (y el Mundo, si lo eliges)" }

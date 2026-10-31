@@ -1,0 +1,160 @@
+{
+ "displayFieldName": "idcamara",
+ "fieldAliases": {
+  "idcamara": "Id. Càmera / Id. Cámara",
+  "tipocamara": "Tipus Càmera / Tipo Cámara",
+  "descripcio": "Descripció / Descripción",
+  "url": "URL"
+ },
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "features": [
+  {
+   "attributes": {
+    "idcamara": "00304",
+    "tipocamara": "CF",
+    "descripcio": "Eduard Boscá - Avda. del Port (Avda. del Port - Pl. Saragossa)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=00304"
+   },
+   "geometry": {
+    "x": -0.3566024288284492,
+    "y": 39.467021249473405
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "05004",
+    "tipocamara": "CF",
+    "descripcio": "General Avilés - Pius XII (Menéndez Pidal)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=05004"
+   },
+   "geometry": {
+    "x": -0.3962170756873972,
+    "y": 39.485713845116564
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "03805",
+    "tipocamara": "CF",
+    "descripcio": "Eduard Boscà - Balears (Pl. Saragossa)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=03805"
+   },
+   "geometry": {
+    "x": -0.35836172274666594,
+    "y": 39.46365899839514
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "01306",
+    "tipocamara": "CF",
+    "descripcio": "P.I. Petxina - Ferran el Catòlic (Blanqueries)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=01306"
+   },
+   "geometry": {
+    "x": -0.3934147237834602,
+    "y": 39.47619050758651
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "07903",
+    "tipocamara": "CF",
+    "descripcio": "PI Guillem de Castro - Àngel Guimerà",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=07903"
+   },
+   "geometry": {
+    "x": -0.38335905476791016,
+    "y": 39.47034401659406
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "10808",
+    "tipocamara": "CF",
+    "descripcio": "PI Professor Lopez Piñero (CV 500)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=10808"
+   },
+   "geometry": {
+    "x": -0.3528558319403261,
+    "y": 39.45395684359014
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "12203",
+    "tipocamara": "CF",
+    "descripcio": "Av.Constitució - Reus (Sagunt)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=12203"
+   },
+   "geometry": {
+    "x": -0.3783242633920632,
+    "y": 39.48562116073676
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "13504",
+    "tipocamara": "CF",
+    "descripcio": "Pl. Setmana Santa Marinera (Reina)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=13504"
+   },
+   "geometry": {
+    "x": -0.32937135226253006,
+    "y": 39.46300595939037
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "00709",
+    "tipocamara": "CF",
+    "descripcio": "Colón - Russafa (Xátiva - Guillem de Castro)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=00709"
+   },
+   "geometry": {
+    "x": -0.3748644180507233,
+    "y": 39.4670331427132
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "05913",
+    "tipocamara": "CF",
+    "descripcio": "PI Avda. Cataluña (Blasco Ibañez)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=05913"
+   },
+   "geometry": {
+    "x": -0.3510450452930118,
+    "y": 39.481772848780786
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "06510",
+    "tipocamara": "CF",
+    "descripcio": "Jacinto Benavente - Comte de Altea (Peris i Valero)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=06510"
+   },
+   "geometry": {
+    "x": -0.36378711364034055,
+    "y": 39.46794434283277
+   }
+  },
+  {
+   "attributes": {
+    "idcamara": "07002",
+    "tipocamara": "CF",
+    "descripcio": "Tres Creus - Tres Forques (Pérez Galdós)",
+    "url": "https://camaras.valencia.es/camaras/visualizador.html?id=07002"
+   },
+   "geometry": {
+    "x": -0.40560758950782044,
+    "y": 39.46356801786393
+   }
+  }
+ ]
+}
