@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Datos reales del 01-11-2026: listado completo de estaciones y las últimas lecturas de 12 de ellas.
+routes:
+  - { host: servizos.meteogalicia.gal, path: /mgrss/observacion/listaEstacionsMeteo.action, fixture: estaciones_2026-11-01.json }
+  - { host: servizos.meteogalicia.gal, path: /mgrss/observacion/ultimosHorariosEstacions.action, fixture: ultimos_horarios_2026-11-01_recorte.json }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otea · Transporte en vivo</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl-5.0.0/maplibre-gl.css">
+  <link rel="stylesheet" href="css/transporte.css">
+  <script src="/v2/theme-boot.js"></script>
+</head>
+<body>
+<header class="tp-bar suite-header">
+  <a class="tp-brand" href="/v2/#panel"><img src="/v2/assets/mark.svg" width="26" height="26" alt="">otea<small>transporte</small></a>
+  <nav class="tp-links" aria-label="Secciones del observatorio"><a href="/v2/#panel">Panel</a><a href="/v2/#lugar">Lugar</a><a href="/v2/#riesgos">Riesgos</a><a href="/v2/alertas.html">Alertas</a><a href="/v2/transporte.html" aria-current="page">Transporte</a><a href="/v2/#tema">Temas</a><a href="/v2/#clima">Clima</a><a href="/v2/mapa.html">Mapa</a><a href="/v2/emergencia.html">Emergencia</a><a href="/v2/#ajustes">Ajustes</a></nav>
+</header>
+
+<div class="tp-shell">
+  <aside id="side" aria-label="Estado de la red">
+    <section class="tp-kpis" id="kpis" aria-label="Resumen de la red" aria-live="polite">
+      <div class="kpi"><span>Trenes en la red</span><b id="kTotal">–</b></div>
+      <div class="kpi" data-tone="late"><span>Con retraso</span><b id="kLate">–</b><small id="kLatePct"></small></div>
+      <div class="kpi" data-tone="bad"><span>Cancelados</span><b id="kCancel">–</b></div>
+      <div class="kpi"><span>Retraso típico (p90)</span><b id="kP90">–</b></div>
+    </section>
+    <div class="tp-tabs" role="tablist" aria-label="Qué mirar">
+      <button role="tab" data-t="resumen" aria-selected="true">Resumen</button>
+      <button role="tab" data-t="retrasos" aria-selected="false">Retrasos <b id="nRetrasos">0</b></button>
+      <button role="tab" data-t="avisos" aria-selected="false">Alertas <b id="nAvisos">0</b></button>
+      <button role="tab" data-t="trenes" aria-selected="false">Trenes</button>
+    </div>
+    <div id="list" class="tp-list" role="tabpanel"></div>
+    <div class="tp-foot" id="foot"></div>
+  </aside>
+
+  <main class="tp-main">
+    <div id="map" role="application" aria-label="Mapa de trenes en vivo"></div>
+
+    <div class="tp-top">
+      <div class="tp-search"><input id="q" type="search" placeholder="Buscar tren, línea o estación…" aria-label="Buscar tren, línea o estación" autocomplete="off"></div>
+      <div class="tp-seg" id="base" role="group" aria-label="Mapa base">
+        <button data-b="sat" title="Foto de satélite, sin relieve ni 3D">Satélite</button>
+        <button data-b="plano" title="Imagen plana y clara: la más fluida">Plano</button>
+      </div>
+    </div>
+
+    <div class="tp-quick" id="filters" role="toolbar" aria-label="Acceso rápido a capas">
+      <button data-p="larga_distancia" aria-pressed="true"><i style="background:#5ac8fa"></i>Alta velocidad y larga</button>
+      <button data-p="cercanias" aria-pressed="true"><i style="background:#c4a4ff"></i>Cercanías</button>
+      <button data-p="fgc" aria-pressed="true"><i style="background:#ffd166"></i>FGC</button>
+      <button data-lines aria-pressed="true"><i style="background:#75b6e0"></i>Líneas</button>
+      <button data-air aria-pressed="true"><i style="background:#ffd60a"></i>Aviones</button>
+      <button data-apt aria-pressed="true"><i style="background:#e6f2ee"></i>Aeropuertos</button>
+      <button data-late aria-pressed="false"><i style="background:#ff9f0a"></i>Solo retrasos</button>
+      <a class="tp-more" id="moreLayers" href="/v2/mapa.html#40.2,-3.7,5.40;v=2d;pf=trenes" title="Abrir el mapa completo con las capas de movilidad">Más capas ›</a>
+    </div>
+    <div class="tp-legend"><span><i style="background:#30d158"></i>a tiempo</span><span><i style="background:#ff9f0a"></i>retraso ≥ 5 min</span>
+      <span><i style="background:#ff453a"></i>cancelado</span><span><i style="background:#8e8e93"></i>sin dato</span></div>
+    <div id="card" class="tp-card" hidden></div>
+    <div id="attrib" class="tp-attrib"></div>
+  </main>
+</div>
+
+<script src="vendor/maplibre-gl-5.0.0/maplibre-gl-csp.js"></script>
+<script type="module" src="js/transporte.js"></script>
+</body>
+</html>

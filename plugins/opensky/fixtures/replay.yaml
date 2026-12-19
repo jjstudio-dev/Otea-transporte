@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recorte real del 01-11-2026 (40 de los 496 vectores de estado de la Península); sirve para las dos zonas.
+routes:
+  - { host: opensky-network.org, path: /api/states/all, fixture: opensky_states_ES_2026-11-01_recorte.json }

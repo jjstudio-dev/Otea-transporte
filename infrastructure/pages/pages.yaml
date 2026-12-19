@@ -29,7 +29,7 @@ edition:
   - Incendios cerca de la red
   - Zonas inundables
   - Apagones
-  landing: v2/mapa.html
+  landing: v2/transporte.html
   v2:
     title: Moverse con información
     subtitle: Trenes, carreteras, cámaras y alertas de la red en un mapa.
@@ -39,9 +39,11 @@ edition:
     - a.nav-item[href="#meteorologia"]
     - a.nav-item[href="#clima"]
   local_only:
-  - aviones en vivo (ADS-B) y su análisis
-  - posiciones cada minuto
-  - claves propias y API para tus apps
+  - barcos en vivo (datos cada minuto y claves propias)
+  - aviones en directo (en Pages
+  - una instantánea cada 30 min)
+  - bicis libres por estación
+  - API para tus apps
   repo: https://github.com/jjstudio-dev/Otea-transporte
   self:
     id: transporte
@@ -70,9 +72,7 @@ edition:
 # Plugins que no se ingieren en esta edición (se añaden a DT_DISABLED_PLUGINS). Los de otro tema siguen
 # en el código: activarlos aquí o instalar el proyecto completo (Otea Global) es solo cambiar esta lista.
 disabled_plugins:
-  - adsb-lol    # necesita servidor propio
   - aemet
-  - air-watch    # necesita servidor propio
   - aire
   - app-api    # necesita servidor propio
   - astro
@@ -94,16 +94,20 @@ disabled_plugins:
   - mar
   - mareografos
   - meshcore
+  - meteogalicia
   - modelos    # necesita servidor propio
   - ndbc
   - nhc
   - nowcast
   - open-meteo
+  - perfiles
   - rainviewer
   - saih
   - swpc
   - swpc-scales
+  - tsunamis
   - usgs-eq
+  - volcanes
 
 # Tareas que no se lanzan en Pages
 skip_tasks:

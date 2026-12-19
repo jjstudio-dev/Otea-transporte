@@ -19,3 +19,7 @@ htmlcov/
 infrastructure/pages/privacy.local.yaml
 # Datos que acompañan a cada plugin (el `data/` de arriba es la carpeta de datos de la instancia)
 !plugins/*/data/
+
+# Vista previa local de las ediciones (se rehace con ediciones.py + build_ed.sh)
+_site/
+_serve/

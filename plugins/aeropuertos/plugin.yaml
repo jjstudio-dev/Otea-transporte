@@ -1,0 +1,18 @@
+id: aeropuertos
+name: Aeropuertos y METAR
+version: 0.1.0
+category: tracking
+core_api: ">=1.12,<2.0"
+description: >
+  Aeropuertos grandes y medianos de España (OurAirports, dominio público) con el último METAR de cada uno
+  (aviationweather.gov, NOAA): viento, visibilidad, temperatura, presión y categoría de vuelo VFR/IFR.
+  El METAR se refresca cada 30 minutos; el directorio, una vez a la semana.
+requires: { network: internet }
+permissions: { allowed_hosts: [davidmegginson.github.io, aviationweather.gov] }
+provides: { routes: true, route_scope: read:tracks }
+offline: cached
+attribution: "OurAirports (dominio público) · NOAA Aviation Weather Center"
+coverage: { scope: countries, countries: [ES], label: "España (aeropuertos grandes y medianos)" }
+freshness:
+  metar: { fresh: 3600, stale: 10800 }
+web: { entry: web/index.js }

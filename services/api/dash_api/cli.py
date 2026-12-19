@@ -238,6 +238,37 @@ def cmd_serve(args) -> int:
     return 0
 
 
+async def _esperar_parada() -> None:
+    import asyncio
+
+    await asyncio.Event().wait()
+
+
+def cmd_collect(args) -> int:
+    """Recolector sin web ni puerto: plugins y planificador con el mismo ciclo de vida que la API."""
+    import asyncio
+
+    from dash_core import logsetup
+
+    from .main import create_app
+
+    settings = get_settings()
+    settings.scheduler = "inprocess"
+    logsetup.configure(settings.log_format, settings.log_file, settings.log_level)
+    app = create_app(settings)
+
+    async def run() -> None:
+        async with app.router.lifespan_context(app):
+            print(f"Otea {__version__}: recolectando sin web (Ctrl+C para parar)")
+            await _esperar_parada()
+
+    try:
+        asyncio.run(run())
+    except KeyboardInterrupt:
+        pass
+    return 0
+
+
 # ------------------------------------------------------------------ dueño y keys
 def cmd_set_password(args) -> int:
     from .security import set_owner_password
@@ -514,6 +545,8 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--port", type=int, help="puerto (por defecto DT_PORT)")
     s.add_argument("--api-only", action="store_true", help="solo la API (la web la sirve Caddy)")
     s.set_defaults(fn=cmd_serve)
+
+    sub.add_parser("collect", help="recolecta datos en segundo plano, sin web ni API").set_defaults(fn=cmd_collect)
 
     u = sub.add_parser("user", help="dueño de la web").add_subparsers(dest="user_cmd", required=True)
     sp = u.add_parser("set-password", help="fija la contraseña del dueño")

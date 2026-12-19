@@ -1,0 +1,5 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Informe real del 01-11-2026 (27 volcanes).
+routes:
+  - { host: volcano.si.edu, path: /news/WeeklyVolcanoRSS.xml, fixture: gvp_weekly_2026-11-01.xml, content_type: application/rss+xml }

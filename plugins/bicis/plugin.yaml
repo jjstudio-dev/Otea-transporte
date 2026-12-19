@@ -1,0 +1,18 @@
+id: bicis
+name: Bicis compartidas
+version: 0.1.0
+category: tracking
+core_api: ">=1.12,<2.0"
+description: >
+  Estaciones de bici compartida de 16 ciudades españolas (BiciMAD, Bicing, Valenbisi, Sevici, Bizi, Bilbaobizi,
+  dBizi, Nbici…) con bicis y huecos libres, cada 10 minutos. Agregado por CityBikes, que reúne los datos
+  abiertos de cada operador en un único formato.
+requires: { network: internet }
+permissions: { allowed_hosts: [api.citybik.es] }
+provides: { routes: true, route_scope: read:tracks }
+offline: cached
+attribution: "CityBikes y operadores de cada red"
+coverage: { scope: countries, countries: [ES], label: "16 ciudades de España" }
+freshness:
+  estaciones: { fresh: 1800, stale: 7200 }
+web: { entry: web/index.js }

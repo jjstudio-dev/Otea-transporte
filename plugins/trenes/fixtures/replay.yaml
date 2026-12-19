@@ -7,6 +7,8 @@ routes:
   - { host: gtfsrt.renfe.com, path: /trip_updates_LD.json, fixture: trip_updates_LD.json }
   - { host: gtfsrt.renfe.com, path: /vehicle_positions.json, fixture: vehicle_positions.json }
   - { host: gtfsrt.renfe.com, path: /trip_updates.json, fixture: trip_updates.json }
+  - { host: tiempo-real.largorecorrido.renfe.com, path: /renfe-visor/flotaLD.json, fixture: visor_flota_LD.json }
+  - { host: tiempo-real.renfe.com, path: /renfe-visor/flota.json, fixture: visor_flota.json }
   - { host: ssl.renfe.com, path: /ftransit/, fixture: static_cercanias.zip, content_type: application/zip }
   - { host: ssl.renfe.com, path: /gtransit/, fixture: static_ld.zip, content_type: application/zip }
   - { host: dadesobertes.fgc.cat, path: /api/explore/v2.1/catalog/datasets/vehicle-positions-gtfs_realtime/records, fixture: fgc_vp_records.json }

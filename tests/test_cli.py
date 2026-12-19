@@ -157,3 +157,14 @@ def _count(path) -> int:
         return asyncio.run(s.count_rows("observations"))
     finally:
         s.close()
+
+
+def test_collect_arranca_y_para_sin_web(env, monkeypatch, capsys):
+    """`collect` levanta plugins y planificador con el ciclo de la API, sin servidor HTTP."""
+    async def parar():
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(cli, "_esperar_parada", parar)
+    monkeypatch.setattr("dash_core.scheduler.InProcessScheduler.start", lambda self: None)
+    assert cli.main(["collect"]) == 0
+    assert "recolectando sin web" in capsys.readouterr().out

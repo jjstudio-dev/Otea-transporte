@@ -1,6 +1,6 @@
 id: trenes
 name: Trenes (Renfe)
-version: 0.2.0
+version: 0.3.0
 core_api: ">=1.12,<2.0"
 category: tracking
 description: >
@@ -13,7 +13,8 @@ provides:
   routes: true
   route_scope: read:tracks
 requires: { network: internet }
-permissions: { allowed_hosts: [gtfsrt.renfe.com, ssl.renfe.com, dadesobertes.fgc.cat] }
+permissions: { allowed_hosts: [gtfsrt.renfe.com, ssl.renfe.com, dadesobertes.fgc.cat, tiempo-real.renfe.com,
+                               tiempo-real.largorecorrido.renfe.com] }
 offline: none
 attribution: "Renfe Operadora (CC BY 4.0) · Ferrocarrils de la Generalitat de Catalunya (CC BY 4.0)"
 freshness:
@@ -21,6 +22,8 @@ freshness:
   renfe/static: { fresh: 129600, stale: 345600 }
   renfe/alerts: { fresh: 600, stale: 3600 }
 settings:
+  use_visor: { type: bool, label: "Datos ampliados de los visores de Renfe", default: false,
+               help: "Añade origen y destino, vía, matrícula y producto desde los visores web de tiempo real de Renfe (Cercanías y Larga distancia). No son datos abiertos con licencia: úsalo bajo tu responsabilidad. Los trenes siguen saliendo del GTFS-RT si lo desactivas" }
   radius_km: { type: number, label: "Radio de las paradas con aviso", unit: km, default: 25, min: 1, max: 150,
                help: "Avisos de una estación a menos de esta distancia de alguna ubicación; los de línea salen si la ubicación está en el núcleo" }
   delay_alert_min: { type: number, label: "Retraso generalizado: p90 desde", unit: min, default: 15, min: 3, max: 120,

@@ -20,7 +20,7 @@ const paths = {
  drop:'M12 2S5 10 5 15a7 7 0 0 0 14 0c0-5-7-13-7-13Z M8 15a4 4 0 0 0 4 4',
  thermometer:'M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0Z M12 8v9',
  chart:'M3 3v18h18 M6 15l4-5 4 3 6-7',life:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0 M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M5.6 5.6l3.6 3.6 M14.8 14.8l3.6 3.6 M5.6 18.4l3.6-3.6 M14.8 9.2l3.6-3.6',
- gauge:'M4 19a10 10 0 1 1 16 0 M12 14l5-6 M5 12h2 M12 4v2 M17 12h2',close:'M6 6l12 12 M18 6L6 18',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0 M15 15l6 6',check:'M5 12l4 4L19 6',alert:'M12 3l10 18H2Z M12 9v5 M12 17v.1'
+ gauge:'M4 19a10 10 0 1 1 16 0 M12 14l5-6 M5 12h2 M12 4v2 M17 12h2',close:'M6 6l12 12 M18 6L6 18',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0 M15 15l6 6',check:'M5 12l4 4L19 6',alert:'M12 3l10 18H2Z M12 9v5 M12 17v.1',train:'M7 3h10a2 2 0 0 1 2 2v9a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Z M5 11h14 M8 21l2-4 M16 21l-2-4'
 };
 const icon = name => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name] || paths.cloud}"/></svg>`;
 function icons(root = document) { root.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); }); }

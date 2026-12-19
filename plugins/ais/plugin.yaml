@@ -1,0 +1,25 @@
+id: ais
+name: Barcos en vivo (AIS)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: tracking
+description: >
+  Barcos en vivo sobre las aguas de España (Península, Baleares, Estrecho y Canarias) con AIS vía AISStream:
+  posición, rumbo, velocidad, tipo de buque y destino. Escucha en ventanas de 40 s cada minuto y guarda las
+  estelas. Necesita una clave gratuita de aisstream.io; sin ella el addon no hace nada.
+provides: { routes: false }
+requires:
+  network: internet
+  secrets: [aisstream_api_key]
+secrets_info:
+  aisstream_api_key:
+    label: AISStream
+    renew_url: https://aisstream.io/authenticate
+    notes: "Gratuita: se crea con una cuenta de GitHub en aisstream.io. Guárdala en secrets/aisstream_api_key."
+permissions: { allowed_hosts: [stream.aisstream.io] }
+offline: none
+attribution: "AIS: AISStream"
+freshness:
+  aisstream/positions: { fresh: 300, stale: 1800 }
+web: { entry: web/index.js }
+coverage: { scope: bbox, bbox: [-19.0, 27.0, 5.5, 44.5], label: "Península, Baleares y Canarias" }

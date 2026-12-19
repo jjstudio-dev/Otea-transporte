@@ -35,6 +35,8 @@ html, body { height: 100%; overflow: hidden; background: #0b0e12; }
 .seg button { flex: 1; border: 0; border-radius: 0; background: transparent; padding: 6px 4px; cursor: pointer; }
 .seg button.on { background: #4cc2ff; color: #002233; font-weight: 600; }
 .seg button:disabled { opacity: .45; cursor: not-allowed; }
+.use-seg { flex-wrap: wrap; gap: 3px; }
+.use-seg button { flex: 1 0 30%; border-radius: 6px; }
 #profileNote, .mnote { display: block; margin-top: 4px; color: #94a0ad; }
 #qualityNote button { font-size: 11px; padding: 1px 6px; margin-left: 4px; cursor: pointer; }
 .cov { color: #94a0ad; font-size: 11px; }
@@ -109,6 +111,8 @@ body.suite-map #timeChip { top: 92px; background: rgba(26, 43, 35, .9); color: #
 #quickBar button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; flex: none; min-width: 58px;
   padding: 7px 8px 5px; border: 1px solid transparent; border-radius: 13px; background: transparent; color: #b8c2cc; font-size: 10px;
   line-height: 1.1; cursor: pointer; transition: background .15s, color .15s; }
+#quickBar button[hidden] { display: none; }
+#quickBar button.needs-key { opacity: .45; border-style: dashed; }
 #quickBar button:hover { background: rgba(255,255,255,.09); color: #fff; }
 #quickBar button[aria-pressed="true"] { background: #4cc2ff; color: #002233; font-weight: 600; }
 #quickBar button:focus-visible { outline: 2px solid #4cc2ff; outline-offset: 2px; }

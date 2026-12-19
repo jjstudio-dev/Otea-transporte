@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recortes reales del 01-11-2026: los 54 aeropuertos grandes y medianos de España y su METAR.
+routes:
+  - { host: davidmegginson.github.io, path: /ourairports-data/airports.csv, fixture: ourairports_ES_2026-11-01_recorte.csv, content_type: text/csv }
+  - { host: aviationweather.gov, path: /api/data/metar, fixture: metar_ES_2026-11-01.json }

@@ -29,6 +29,7 @@ from .derive import NUCLEOS, SEVERITY, classify, delay_anomalies, feed_age_h, km
 from .gtfs import parse_static
 from .normalize import PRODUCTS, build_trains, in_box, parse_positions, parse_trip_updates, percentile
 from .pb import ProtobufError, decode_feed
+from .visor import add_route_hints, enrich, parse_flota_cercanias, parse_flota_ld
 
 SOURCE = "renfe"
 DERIVED = "renfe-derivado"       # avisos y eventos calculados por Otea, no publicados por Renfe
@@ -36,6 +37,11 @@ RT_URL = "https://gtfsrt.renfe.com/{kind}{suffix}.json"
 # FGC (datos abiertos, CC BY 4.0): el catálogo da la URL actual del fichero .pb de cada feed
 FGC_RECORDS = "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/{dataset}/records?limit=1"
 FGC_DATASETS = {"vehicle_positions": "vehicle-positions-gtfs_realtime", "trip_updates": "trip-updates-gtfs_realtime"}
+# Visores web de Renfe (no son datos abiertos con licencia: opt-in en Ajustes)
+VISOR_URLS = {
+    "cercanias": "https://tiempo-real.renfe.com/renfe-visor/flota.json",
+    "larga_distancia": "https://tiempo-real.largorecorrido.renfe.com/renfe-visor/flotaLD.json",
+}
 STATIC_URLS = {
     "cercanias": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
     "larga_distancia": "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
@@ -85,15 +91,17 @@ class TrenesPlugin(Plugin):
 
     async def refresh_static(self) -> None:
         today = utcnow().date()
-        merged: dict = {"updated_at": iso(utcnow()), "stops": {}, "trips": {}}
+        merged: dict = {"updated_at": iso(utcnow()), "stops": {}, "trips": {}, "shapes": {}}
         async with self.ctx.ingest(SOURCE, "static") as run:
             for product, url in STATIC_URLS.items():
                 resp = await self.ctx.http.get(url)
                 run.calls += 1
                 resp.raise_for_status()
-                parsed = parse_static(resp.content, with_trips=product == "larga_distancia", today=today)
+                parsed = parse_static(resp.content, with_trips=product == "larga_distancia", today=today,
+                                      with_shapes=product == "cercanias")
                 merged["stops"].update(parsed["stops"])
                 merged["trips"].update(parsed["trips"])
+                merged["shapes"].update(parsed["shapes"])
             run.result.read = len(merged["stops"]) + len(merged["trips"])
             await self.ctx.store.kv_set(STATIC_KV, merged)
             self._static = merged
@@ -229,6 +237,19 @@ class TrenesPlugin(Plugin):
         resp.raise_for_status()
         return resp.json()
 
+    async def _add_visor(self, trains: list[dict], static: dict, run) -> str | None:
+        """Enriquece los trenes con los visores web de Renfe. Si fallan, el mapa sigue con el GTFS-RT."""
+        try:
+            cer = await self.ctx.http.get(VISOR_URLS["cercanias"])
+            ld = await self.ctx.http.get(VISOR_URLS["larga_distancia"])
+            run.calls += 2
+            cer.raise_for_status()
+            ld.raise_for_status()
+            enrich(trains, parse_flota_cercanias(cer.json()), parse_flota_ld(ld.json()), static.get("stops") or {})
+        except (httpx.HTTPError, ValueError) as exc:
+            return f"{type(exc).__name__}: {exc}"
+        return None
+
     async def poll(self) -> None:
         now = iso(utcnow())
         static = await self._static_data()
@@ -255,9 +276,13 @@ class TrenesPlugin(Plugin):
             previous = (self.ctx.cache.get(CACHE_KEY) or {}).get("items", [])
             trains += [t for t in previous if t["product"] in errors]
             run.result.read = len(trains)
-            await self.analyze(trains, cancelled, utcnow(), await self.options())
+            opts = await self.options()
+            visor_error = await self._add_visor(trains, static, run) if opts["use_visor"] else None
+            add_route_hints(trains, static.get("stops") or {})
+            await self.analyze(trains, cancelled, utcnow(), opts)
             self.ctx.cache.set(CACHE_KEY, {"updated_at": now, "items": trains, "sources": [SOURCE],
-                                           "errors": errors}, 600)
+                                           "errors": errors, "visor": opts["use_visor"],
+                                           "visor_error": visor_error}, 600)
             run.add(await self.ctx.store.upsert_series(self._metrics(trains, cancelled, errors, now)))
 
     @staticmethod
@@ -281,6 +306,17 @@ class TrenesPlugin(Plugin):
                 points.append(SeriesPoint(SOURCE, key, at, value, region=region, unit=unit, kind="derived"))
         return points
 
+    @staticmethod
+    def _located(alert: dict, stops: dict) -> dict:
+        """El aviso con un punto para centrar el mapa: su primera parada conocida o, si no, el núcleo afectado."""
+        found = next((stops[s] for s in alert["stops"] if s in stops), None)
+        if found:
+            return {**alert, "lat": found[1], "lon": found[2], "where": found[0]}
+        if alert["nucleos"]:
+            name, lat, lon, _ = NUCLEOS[alert["nucleos"][0]]
+            return {**alert, "lat": lat, "lon": lon, "where": name}
+        return {**alert, "lat": None, "lon": None, "where": None}
+
     # ------------------------------------------------------------------ API
     def _router(self) -> APIRouter:
         router = APIRouter()
@@ -299,8 +335,23 @@ class TrenesPlugin(Plugin):
             items = [t for t in data["items"]
                      if (product is None or t["product"] == product) and (line is None or t["line"] == line)
                      and (min_delay_s is None or (t["delay_s"] or 0) >= min_delay_s)]
-            return envelope({"updated_at": data["updated_at"], "items": items, "errors": data.get("errors") or {}},
+            return envelope({"updated_at": data["updated_at"], "items": items, "errors": data.get("errors") or {},
+                             "visor": data.get("visor", False), "visor_error": data.get("visor_error")},
                             sources=[SOURCE, "fgc"], license_notices=[NOTICE, FGC_NOTICE])
+
+        @router.get("/routes", summary="Trazado de las líneas de Cercanías (GeoJSON); larga distancia no lo publica")
+        async def routes(line: str | None = Query(None, max_length=12),
+                         nucleus: str | None = Query(None, max_length=3)):
+            shapes = (await self._static_data()).get("shapes") or {}
+            features = [{"type": "Feature", "id": sid,
+                         "properties": {"id": sid, "line": sh["line"], "nucleus": sh["nucleus"], "color": sh["color"],
+                                        "product": "cercanias"},
+                         "geometry": {"type": "LineString", "coordinates": [[lon, lat] for lat, lon in sh["pts"]]}}
+                        for sid, sh in sorted(shapes.items())
+                        if (line is None or sh["line"] == line) and (nucleus is None or sh["nucleus"] == nucleus)]
+            return envelope({"type": "FeatureCollection", "features": features,
+                             "status": "ok" if shapes else "pending"},
+                            total_count=len(features), sources=[SOURCE], license_notices=[NOTICE])
 
         @router.get("/trains/{train_id}", summary="Ficha de un tren: posición, línea, retraso y próxima parada")
         async def train(train_id: str):
@@ -316,7 +367,9 @@ class TrenesPlugin(Plugin):
             if not data:
                 raise SourceUnavailable(SOURCE, "aún no hay lectura de avisos")
             rank = {"green": 0, "yellow": 1, "orange": 2, "red": 3}
-            items = [a for a in data["items"] if a["class"] and rank[a["class"]["level"]] >= rank[min_level]]
+            stops = (await self._static_data()).get("stops") or {}
+            items = [self._located(a, stops) for a in data["items"]
+                     if a["class"] and rank[a["class"]["level"]] >= rank[min_level]]
             return envelope({**data, "items": items}, sources=[SOURCE, "fgc"], license_notices=[NOTICE, FGC_NOTICE])
 
         @router.get("/status", summary="Estado de los feeds de Renfe y del GTFS estático")

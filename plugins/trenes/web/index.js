@@ -37,8 +37,13 @@ function showTrain(t, { esc, ui }) {
     <dt>Estado</dt><dd>${esc({ stopped: "parado en", arriving: "llegando a", moving: "en ruta hacia" }[t.status] || "cerca de")}
       ${esc(t.stop_name || t.stop_id || "–")}</dd>
     <dt>Siguiente parada</dt><dd>${esc(t.next_stop_name || t.next_stop_id || "–")}${t.next_stop_at ? " · " + esc(t.next_stop_at.slice(11, 16)) + " UTC" : ""}</dd>
+    ${t.visor ? `<dt>Trayecto</dt><dd>${esc(t.origin_name || t.origin_id || "–")} → ${esc(t.destination_name || t.destination_id || "–")}</dd>
+    <dt>Parada anterior</dt><dd>${esc(t.prev_stop_name || t.prev_stop_id || "–")}</dd>
+    ${t.track ? `<dt>Vía</dt><dd>${esc(t.track)}${t.next_track && t.next_track !== t.track ? " → " + esc(t.next_track) : ""}</dd>` : ""}
+    ${t.unit ? `<dt>Material</dt><dd>${esc(t.unit)}</dd>` : ""}
+    ${t.accessible != null ? `<dt>Accesible</dt><dd>${t.accessible ? "sí" : "no"}</dd>` : ""}` : ""}
     <dt>Medido</dt><dd>${esc(t.updated_at || "–")}</dd></dl>
-    <small class="muted">Datos de Renfe Operadora (CC BY 4.0). El feed no trae rumbo ni velocidad.</small>`);
+    <small class="muted">Datos de Renfe Operadora (CC BY 4.0). El feed no trae rumbo ni velocidad.${t.visor ? " Trayecto, vía y material: visores de tiempo real de Renfe (opcional, en Ajustes)." : ""}</small>`);
 }
 
 export default definePlugin({

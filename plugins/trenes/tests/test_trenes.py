@@ -290,3 +290,109 @@ def test_decode_feed_skips_unknown_fields_and_rejects_truncation():
         pass
     else:
         raise AssertionError("un campo delimitado truncado debe fallar")
+
+
+# ------------------------------------------------------------------ visores de Renfe (opcionales)
+from dt_plugins.trenes.visor import enrich, local_to_iso, parse_flota_cercanias, parse_flota_ld  # noqa: E402
+
+
+def test_visor_local_time_becomes_utc():
+    assert local_to_iso("2026-10-30T22:09:00") == "2026-10-30T21:09:00Z"
+    assert local_to_iso("2026-07-01T12:00:00") == "2026-07-01T10:00:00Z"        # horario de verano
+    assert local_to_iso(None) is None and local_to_iso("nada") is None
+
+
+def test_parse_visor_real_fixtures():
+    ld = parse_flota_ld(fixture_json("trenes/fixtures/visor_flota_LD.json"))
+    cer = parse_flota_cercanias(fixture_json("trenes/fixtures/visor_flota.json"))
+    assert len(ld) == 30 and len(cer) == 30
+    delays = [v["delay_s"] for v in ld.values() if v["delay_s"] is not None]
+    assert delays and all(isinstance(d, int) and d % 60 == 0 for d in delays)
+    assert any(v["unit"] for v in ld.values()) and any(v["track"] for v in cer.values())
+
+
+def test_enrich_does_not_override_gtfsrt_delay_and_skips_unknown():
+    stops = {"A": ["Alfa", 0, 0], "B": ["Beta", 0, 0]}
+    trains = [{"product": "larga_distancia", "commercial_number": "18014", "delay_s": 0, "next_stop_id": "A"},
+              {"product": "fgc", "commercial_number": None, "delay_s": None}]
+    larga = {"18014": {"origin_id": "A", "destination_id": "B", "prev_stop_id": "A", "next_stop_id": "B",
+                       "next_stop_at": None, "delay_s": 5340, "unit": "449039", "track": None, "next_track": None,
+                       "progress": None, "product_code": 16, "accessible": False}}
+    enrich(trains, {}, larga, stops)
+    assert trains[0]["delay_s"] == 0 and trains[0]["next_stop_id"] == "A"       # manda el GTFS-RT
+    assert trains[0]["origin_name"] == "Alfa" and trains[0]["destination_name"] == "Beta" and trains[0]["visor"]
+    assert "visor" not in trains[1]
+
+
+async def test_visor_is_off_by_default_and_opt_in(tmp_path, monkeypatch):
+    ctx = make_ctx(PLUGIN_DIR, tmp_path)
+    plugin = trenes.create_plugin()
+    plugin.register(ctx)
+    await plugin.refresh_static()
+    await plugin.poll()
+    assert ctx.cache.get(trenes.CACHE_KEY)["visor"] is False
+    assert not any(t.get("visor") for t in ctx.cache.get(trenes.CACHE_KEY)["items"])
+    real_options = plugin.options
+
+    async def with_visor():
+        return {**await real_options(), "use_visor": True}
+
+    monkeypatch.setattr(plugin, "options", with_visor)
+    await plugin.poll()
+    data = ctx.cache.get(trenes.CACHE_KEY)
+    assert data["visor"] is True and data["visor_error"] is None
+    # Las fixtures de los visores y del GTFS-RT son de días distintos: no comparten viajes, no se enriquece ninguno
+    assert data["items"] and not any(t.get("visor") for t in data["items"])
+    await ctx.http.aclose()
+    ctx.store.close()
+
+
+def test_aviso_con_punto_para_centrar_el_mapa():
+    locate = trenes.TrenesPlugin._located
+    stops = {"S1": ["Atocha", 40.40, -3.69]}
+    assert locate({"stops": ["S1"], "nucleos": ["10"]}, stops)["where"] == "Atocha"
+    nucleo = locate({"stops": [], "nucleos": ["10"]}, stops)
+    assert (nucleo["where"], nucleo["lat"]) == ("Madrid", 40.42)
+    assert locate({"stops": [], "nucleos": []}, stops)["lat"] is None
+
+
+def test_cercanias_shapes_simplified_and_colored():
+    cer = parse_static((PLUGIN_DIR / "fixtures/static_cercanias.zip").read_bytes(), with_trips=False, today=TODAY,
+                       with_shapes=True)
+    shapes = cer["shapes"]
+    assert {"10_C1", "10_C3", "30_C1", "40_C6"} <= set(shapes)
+    c1 = shapes["10_C1"]
+    assert c1["line"] == "C1" and c1["nucleus"] == "10" and c1["color"] == "75B6E0"      # color de routes.txt
+    assert len(c1["pts"]) >= 2 and all(-90 <= la <= 90 and -180 <= lo <= 180 for la, lo in c1["pts"])
+    raw = sum(1 for _ in (PLUGIN_DIR / "fixtures").glob("static_cercanias.zip"))
+    assert raw == 1 and all(len(s["pts"]) < 700 for s in shapes.values())                    # simplificados
+    # sin la opción, el GTFS de larga distancia (que no trae shapes) no devuelve trazados
+    ld = parse_static((PLUGIN_DIR / "fixtures/static_ld.zip").read_bytes(), with_trips=True, today=TODAY)
+    assert ld["shapes"] == {}
+
+
+def test_route_hints_use_known_stops_only():
+    from dt_plugins.trenes.visor import add_route_hints
+    stops = {"A": ["A", 40.0, -3.0], "B": ["B", 40.1, -3.1], "C": ["C", 40.2, -3.2]}
+    trains = [{"origin_id": "A", "prev_stop_id": "B", "next_stop_id": "C", "destination_id": "C"},
+              {"origin_id": "Z", "prev_stop_id": None, "next_stop_id": None, "destination_id": None}]
+    add_route_hints(trains, stops)
+    assert trains[0]["route_before"] == [[40.0, -3.0], [40.1, -3.1]] and trains[0]["route_after"] == [[40.2, -3.2]]
+    assert trains[1]["route_before"] == [] and trains[1]["route_after"] == []
+
+
+async def test_routes_endpoint_serves_cercanias_lines(tmp_path):
+    ctx = make_ctx(PLUGIN_DIR, tmp_path)
+    plugin = trenes.create_plugin()
+    plugin.register(ctx)
+    await plugin.refresh_static()
+    await plugin.poll()
+    route = next(r for r in ctx.routers[0].routes if r.path == "/routes")
+    body = await route.endpoint(line="C1", nucleus=None)
+    feats = body["data"]["features"]
+    assert body["data"]["status"] == "ok" and feats and all(f["properties"]["line"] == "C1" for f in feats)
+    assert feats[0]["geometry"]["type"] == "LineString" and len(feats[0]["geometry"]["coordinates"][0]) == 2
+    trains = ctx.cache.get(trenes.CACHE_KEY)["items"]
+    assert all("route_before" in t and "route_after" in t for t in trains)
+    await ctx.http.aclose()
+    ctx.store.close()

@@ -1,0 +1,16 @@
+id: meteogalicia
+name: MeteoGalicia (observación)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: weather
+description: >
+  Observación real horaria de ~155 estaciones de la red de MeteoGalicia (temperatura, humedad, lluvia, presión,
+  dirección y racha de viento, horas de sol), con su posición. Sin clave.
+provides: { connectors: [observaciones], routes: true, route_scope: read:weather }
+requires: { network: internet }
+permissions: { allowed_hosts: [servizos.meteogalicia.gal] }
+offline: cached
+attribution: "Fonte: MeteoGalicia"
+freshness:
+  observaciones: { fresh: 5400, stale: 21600 }
+coverage: { scope: bbox, bbox: [-9.4, 41.8, -6.7, 43.8], label: "Galicia" }

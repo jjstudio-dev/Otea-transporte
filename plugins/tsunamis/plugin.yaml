@@ -1,0 +1,16 @@
+id: tsunamis
+name: Tsunamis (NOAA)
+version: 0.1.0
+category: hazards
+core_api: ">=1.12,<2.0"
+description: >
+  Boletines de los centros de alerta de tsunamis de NOAA (Pacífico en Honolulu y Alaska) cada 10 minutos.
+  Los avisos, advertencias y vigilancias se publican como evento tsunami; los informativos solo dejan el
+  estado del centro. No cubre el Mediterráneo ni el Atlántico NE (ahí llegan por GDACS y EMSC).
+provides: { connectors: [boletines], routes: true, route_scope: read:events }
+requires: { network: internet }
+permissions: { allowed_hosts: [www.tsunami.gov] }
+offline: cached
+attribution: "NOAA Tsunami Warning Centers"
+freshness:
+  boletines: { fresh: 1800, stale: 10800 }

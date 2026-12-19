@@ -3744,6 +3744,62 @@
    "fase": "F2"
   },
   {
+   "fuente": "Aeropuertos de España (OurAirports) con METAR de NOAA Aviation Weather: viento, visibilidad y categoría VFR/IFR",
+   "motor": "C-REST",
+   "plugin": "aeropuertos",
+   "region": "ES",
+   "prioridad": "P1",
+   "fase": "F5"
+  },
+  {
+   "fuente": "Bicis compartidas: 16 ciudades de España (BiciMAD, Bicing, Valenbisi, Sevici…) vía CityBikes",
+   "motor": "C-REST",
+   "plugin": "bicis",
+   "region": "ES",
+   "prioridad": "P2",
+   "fase": "F5"
+  },
+  {
+   "fuente": "Barcos en vivo (AIS) vía AISStream: WebSocket con clave gratuita; ventanas de escucha cada minuto",
+   "motor": "C-STREAM",
+   "plugin": "ais",
+   "region": "ES",
+   "prioridad": "P1",
+   "fase": "F4"
+  },
+  {
+   "fuente": "Tsunamis: boletines de los centros de alerta de NOAA (Honolulu y Alaska); amenaza real como evento",
+   "motor": "C-EVENTS",
+   "plugin": "tsunamis",
+   "region": "Global",
+   "prioridad": "P1",
+   "fase": "F5"
+  },
+  {
+   "fuente": "Volcanes: informe semanal de actividad de Smithsonian GVP y USGS (RSS con posición y resumen)",
+   "motor": "C-EVENTS",
+   "plugin": "volcanes",
+   "region": "Global",
+   "prioridad": "P2",
+   "fase": "F5"
+  },
+  {
+   "fuente": "MeteoGalicia: observación horaria de ~155 estaciones de Galicia (JSON abierto, sin clave)",
+   "motor": "C-REST",
+   "plugin": "meteogalicia",
+   "region": "ES",
+   "prioridad": "P2",
+   "fase": "F5"
+  },
+  {
+   "fuente": "OpenSky Network: vectores de estado de aviones (API anónima, 400 créditos/día), complemento de adsb.lol",
+   "motor": "C-REST",
+   "plugin": "opensky",
+   "region": "ES",
+   "prioridad": "P2",
+   "fase": "F5"
+  },
+  {
    "fuente": "REE REData (demanda, mix, precios)",
    "motor": "C-REST",
    "plugin": "ree",
@@ -3787,6 +3843,14 @@
    "fuente": "API para tus apps (addon de servicio, sin fuente externa)",
    "motor": "-",
    "plugin": "app-api",
+   "region": "Local",
+   "prioridad": "P1",
+   "fase": "F7"
+  },
+  {
+   "fuente": "Perfiles de uso (addon de servicio, sin fuente externa): agrupa addons por tipo de uso",
+   "motor": "-",
+   "plugin": "perfiles",
    "region": "Local",
    "prioridad": "P1",
    "fase": "F7"
@@ -3840,12 +3904,20 @@
    "fase": "-"
   },
   {
-   "fuente": "Trenes de Renfe en vivo: posición, retrasos y cancelaciones (GTFS-RT abierto, CC BY 4.0)",
+   "fuente": "Trenes de Renfe en vivo: posición, retrasos y cancelaciones (GTFS-RT abierto, CC BY 4.0); opcional: trayecto, vía y material de los visores web de Renfe",
    "motor": "C-TRACKS",
    "plugin": "trenes",
    "region": "ES",
    "prioridad": "P2",
    "fase": "F5"
+  },
+  {
+   "fuente": "Perfiles",
+   "motor": "C-REST",
+   "plugin": "perfiles",
+   "region": "Global",
+   "prioridad": "P3",
+   "fase": "-"
   }
  ]
 }

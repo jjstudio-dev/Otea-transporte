@@ -1,0 +1,4 @@
+# AISStream solo habla por WebSocket (no pasa por el transporte HTTP): esta regla existe para que el plugin conste
+# como servido en replay; los mensajes de ejemplo (SINTETICA_*) los usan los tests con una conexión simulada.
+routes:
+  - { host: stream.aisstream.io, path: /v0/stream, fixture: SINTETICA_aisstream_mensajes.json }

@@ -1,0 +1,15 @@
+id: volcanes
+name: Volcanes (Smithsonian / USGS)
+version: 0.1.0
+category: hazards
+core_api: ">=1.12,<2.0"
+description: >
+  Volcanes con actividad en el informe semanal de Smithsonian GVP y USGS (se actualiza cada jueves): posición,
+  periodo, tipo de actividad y resumen del observatorio oficial de cada país. Se publican como eventos volcano.
+provides: { connectors: [informe], routes: false }
+requires: { network: internet }
+permissions: { allowed_hosts: [volcano.si.edu] }
+offline: cached
+attribution: "Smithsonian Institution (GVP) / USGS Volcano Hazards Program"
+freshness:
+  informe: { fresh: 691200, stale: 1296000 }

@@ -1,0 +1,18 @@
+id: opensky
+name: Aviones (OpenSky Network)
+version: 0.1.0
+core_api: ">=1.12,<2.0"
+category: tracking
+description: >
+  Aviones en vivo sobre la Península, Baleares y Canarias según OpenSky Network, otra red de receptores
+  distinta de adsb.lol. La API anónima da 400 créditos al día: el ritmo de sondeo se reparte con lo que queda
+  (cada 2 a 30 min). Sin clave ni cuenta.
+requires: { network: internet }
+provides: { routes: true, route_scope: read:tracks }
+permissions: { allowed_hosts: [opensky-network.org] }
+offline: none
+attribution: "The OpenSky Network (opensky-network.org)"
+freshness:
+  opensky/states: { fresh: 900, stale: 3600 }
+web: { entry: web/index.js }
+coverage: { scope: bbox, bbox: [-18.5, 27.0, 5.5, 44.5], label: "Península, Baleares y Canarias" }

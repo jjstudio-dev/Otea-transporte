@@ -2,9 +2,11 @@
 // Las capas de datos de los plugins (aviones, satélites…) llegan en tiempo de ejecución (plugins.js):
 // cada una devuelve "marcas" genéricas que este shell dibuja igual en los dos motores.
 // La vista (motor, cámara, capas, horas y superposiciones) va en la URL: el enlace se puede compartir.
+import "./canvas-clean.js";
 import { api, esc, fmtTime, qs, store, toast } from "./api.js";
 import { helpers, loadWebPlugins, registry } from "./plugins.js";
 import { MAP3D_DEFAULTS, makeTerrariumProvider } from "./terrain.js";
+import { EDITION_MAP, allProfiles, matching, usable } from "./profiles.js";
 import { CESIUM_PROJECT, MAPLIBRE_PROJECT, createWind, spawnRect } from "./wind.js";
 
 const $ = (id) => document.getElementById(id);
@@ -35,8 +37,7 @@ const PROFILES = {
   claro: { base: ["base.esri_light"], labels: ["base.esri_light_labels"], shade: 0.15,
     note: "Fondo neutro y claro para leer los datos que van encima." },
 };
-const VECTOR_2D = "base.esri_light";
-// Detalle de cerca (M2): en España, la ortofoto PNOA del IGN (25 cm, ortorrectificada) entra sobre la foto
+const VECTOR_2D = "base.esri_light";// Detalle de cerca (M2): en España, la ortofoto PNOA del IGN (25 cm, ortorrectificada) entra sobre la foto
 // de Esri a partir de z15 con un fundido; fuera, sigue Esri. No sustituye a Esri: lo completa donde hay cobertura.
 const DETAIL = { id: "base.pnoa", from: 14, full: 15.5, boxes: [[-9.6, 35.1, 4.6, 44.0], [-18.4, 27.5, -13.2, 29.6]],
   under: "base.esri" };
@@ -153,6 +154,7 @@ function readUrlState() {
     if (k === "v" && ["2d", "3d"].includes(v)) st.view = v;
     if (k === "l") st.layers = list;
     if (k === "o") st.overlays = list;
+    if (k === "pf") st.use = v;
     if (k === "t") st.time = Object.fromEntries(decodeURIComponent(v).split("|").map((x) => x.split("@")).filter((x) => x.length === 2));
     if (k === "p") { const [plat, plon] = list.map(Number); if (Number.isFinite(plat) && Number.isFinite(plon)) st.point = [plat, plon]; }
   }
@@ -170,7 +172,8 @@ function writeUrlState() {
     const ov = Object.entries(S.overlays).filter(([, on]) => on).map(([k]) => k);
     const point = S.sel?.kind === "point" ? `;p=${S.sel.lat.toFixed(4)},${S.sel.lon.toFixed(4)}` : "";
     const hash = `#${S.lat.toFixed(4)},${S.lon.toFixed(4)},${zoom}${turn};v=${S.view};l=${encodeURIComponent(layers.join(","))}` +
-      (times.length ? `;t=${encodeURIComponent(times.join("|"))}` : "") + `;o=${encodeURIComponent(ov.join(","))}` + point;
+      (times.length ? `;t=${encodeURIComponent(times.join("|"))}` : "") + `;o=${encodeURIComponent(ov.join(","))}` +
+      (S.use ? `;pf=${encodeURIComponent(S.use)}` : "") + point;
     // Con la ruta entera: en la V2, con <base href="/">, «#…» solo apuntaba a la raíz y el enlace abría el panel
     history.replaceState(null, "", location.pathname + location.search + hash);
     updateCoverage();
@@ -277,6 +280,69 @@ function renderProfiles() {
   E2.shade();
 }
 
+// ------------------------------------------------------------------ perfiles de uso (tiempo, trenes, aviación…)
+// Encienden solo lo que hace falta y apagan el resto (también sus temporizadores y peticiones). Lo que se toque a mano
+// después sigue funcionando: el chip activo pasa a «Mi selección» en cuanto lo encendido deja de coincidir con un perfil.
+const USE = { list: [] };
+const useProfile = () => USE.list.find((p) => p.id === S.use);
+const stateIds = () => ({ layers: new Set(S.layers.filter((l) => !PROFILE_GROUPS.has(l.group)).map((l) => l.id)),
+  overlays: new Set(Object.keys(S.overlays)), base: new Set(S.layers.filter((l) => PROFILE_GROUPS.has(l.group)).map((l) => l.id)) });
+/** Qué perfil describe lo encendido ahora (o null: selección manual) y repinta los chips. */
+function syncUse() {
+  const { layers, overlays, base } = stateIds();
+  const first = [...USE.list].sort((x, y) => (y.id === S.use) - (x.id === S.use));   // ante un empate, el perfil que ya estaba
+  S.use = matching(first, layers, overlays, S.on, S.overlays, base);
+  store.set("dt.map.use", S.use || "");
+  renderUse(layers, overlays);
+}
+function renderUse(layers, overlays) {
+  let seg = $("useSeg");
+  if (!seg) {
+    const anchor = $("profileSeg")?.previousElementSibling;   // el «Base»
+    if (!anchor) return;
+    anchor.insertAdjacentHTML("beforebegin", `<h3>Qué quiero ver</h3><div class="seg use-seg" id="useSeg" role="group"
+      aria-label="Perfil de uso"></div><small id="useNote"></small>`);
+    seg = $("useSeg");
+    seg.addEventListener("click", (e) => { const b = e.target.closest("button[data-u]"); if (b) applyUse(b.dataset.u); });
+  }
+  ({ layers, overlays } = layers ? { layers, overlays } : stateIds());
+  const isOn = (p) => (p.keep ? !S.use : p.id === S.use);
+  seg.innerHTML = USE.list.filter((p) => usable(p, layers, overlays)).map((p) => `<button data-u="${esc(p.id)}" title="${esc(p.note || "")}"
+    class="${isOn(p) ? "on" : ""}" aria-pressed="${isOn(p)}">${esc(p.label)}</button>`).join("");
+  $("useNote").textContent = useProfile()?.note || "Selección manual: puedes volver a un perfil cuando quieras.";
+  syncQuickBar();
+}
+/** Pone S.on / S.overlays según el perfil; el mapa base no se toca. «Mi selección» recupera lo que había antes. */
+async function applyUse(id) {
+  const prof = USE.list.find((p) => p.id === id);
+  if (!prof) return;
+  if (!S.use) store.set("dt.map.custom", { on: S.on, ov: S.overlays });   // lo manual se guarda para poder volver
+  const before = { ...S.overlays };
+  if (prof.keep) {
+    const c = store.get("dt.map.custom", null);
+    if (c) {
+      for (const l of S.layers) if (!PROFILE_GROUPS.has(l.group)) S.on[l.id] = !!c.on?.[l.id];
+      for (const k of Object.keys(S.overlays)) S.overlays[k] = !!c.ov?.[k];
+    }
+  } else {
+    const wantL = new Set(prof.layers || []), wantO = new Set(prof.overlays || []);
+    for (const l of S.layers) if (!PROFILE_GROUPS.has(l.group)) S.on[l.id] = wantL.has(l.id);
+    for (const k of Object.keys(S.overlays)) S.overlays[k] = wantO.has(k);
+  }
+  openGate();
+  await Promise.all(S.layers.filter((l) => S.on[l.id] && l.frames_url && !l.frames).map(loadFrames));   // fotogramas bajo demanda
+  store.set("dt.map.on", S.on); store.set("dt.map.ov", S.overlays);
+  for (const k of Object.keys(S.overlays)) {
+    if (S.overlays[k] === !!before[k]) continue;
+    if (S.overlays[k]) startOv(k); else stopOv(k);
+  }
+  if (prof.view) engine().flyTo({ lon: prof.view.lon, lat: prof.view.lat, height: zoomToHeight(prof.view.zoom, prof.view.lat), bearing: 0, pitch: 0 });
+  engine().applyLayers(); engine().drawOverlays(Object.keys(S.overlays));
+  renderLayerControls(); updateAttrib(); writeUrlState();
+  S.use = prof.keep ? null : id;   // «Mi selección» no es un perfil: el siguiente cambio vuelve a calcularlo
+  syncUse();
+}
+
 // Grupos plegables: abiertos los que tienen algo encendido (salvo la base, que llevan los perfiles), o como se dejaron
 const groupOpen = (g, ls) => store.get("dt.map.groups", {})[g] ?? (!PROFILE_GROUPS.has(g) && ls.some((l) => S.on[l.id]));
 function renderLayerControls() {
@@ -293,11 +359,14 @@ function renderLayerControls() {
   document.querySelectorAll("#layerList details").forEach((d) => d.addEventListener("toggle", () => {
     store.set("dt.map.groups", { ...store.get("dt.map.groups", {}), [d.dataset.g]: d.open });
   }));
-  document.querySelectorAll("[data-ly]").forEach((el) => el.addEventListener("change", () => {
-    openGate(); S.on[el.dataset.ly] = el.checked; store.set("dt.map.on", S.on); engine().applyLayers(); updateAttrib(); writeUrlState();
+  document.querySelectorAll("[data-ly]").forEach((el) => el.addEventListener("change", async () => {
+    openGate(); S.on[el.dataset.ly] = el.checked; store.set("dt.map.on", S.on);
+    const layer = S.layers.find((l) => l.id === el.dataset.ly);
+    if (el.checked && layer?.frames_url && !layer.frames) { await loadFrames(layer); renderLayerControls(); }   // fotogramas al encenderla
+    engine().applyLayers(); updateAttrib(); writeUrlState();
     const summary = el.closest("details")?.querySelector(".n");
     if (summary) { const all = el.closest("details").querySelectorAll("[data-ly]"); summary.textContent = `${[...all].filter((x) => x.checked).length}/${all.length}`; }
-    renderProfiles(); renderTimeline();
+    renderProfiles(); renderTimeline(); syncUse();
   }));
   document.querySelectorAll("[data-time]").forEach((el) => el.addEventListener("change", () => {
     S.time[el.dataset.time] = el.value; engine().setLayerTime(el.dataset.time); writeUrlState();
@@ -310,8 +379,8 @@ function renderLayerControls() {
     S.overlays[k] = el.checked; store.set("dt.map.ov", S.overlays);
     const ctl = document.querySelector(`[data-ovctl="${k}"]`);
     if (ctl) ctl.hidden = !el.checked;
-    if (PLUGIN_OV[k] && el.checked) loadPluginOverlay(k);
-    engine().drawOverlays([k]); updateAttrib(); writeUrlState();
+    if (el.checked) startOv(k); else stopOv(k);
+    engine().drawOverlays([k]); updateAttrib(); writeUrlState(); syncUse();
     $("ovCount").textContent = `${Object.values(S.overlays).filter(Boolean).length}/${Object.keys(S.overlays).length}`;
   }));
   document.querySelectorAll("[data-ovctl]").forEach(renderOverlayControls);
@@ -445,11 +514,20 @@ async function loadPluginOverlay(k) {
     }
   } catch (e) { status(`${o.label}: ${e.message}`); }
 }
+// Lo apagado no consume: la carga y el temporizador de una capa de plugin existen solo mientras está encendida, y no se
+// refresca con la pestaña oculta (al volver se recarga una vez).
+function startOv(k) {
+  const o = PLUGIN_OV[k];
+  if (!o) return;
+  loadPluginOverlay(k);
+  if (o.refreshMs && !timers[k]) timers[k] = setInterval(() => { if (S.overlays[k] && !document.hidden) loadPluginOverlay(k); }, o.refreshMs);
+}
+function stopOv(k) { clearInterval(timers[k]); delete timers[k]; }
 function schedulePluginOverlays() {
-  for (const [k, o] of Object.entries(PLUGIN_OV)) {
-    if (S.overlays[k]) loadPluginOverlay(k);
-    if (o.refreshMs) timers[k] = setInterval(() => S.overlays[k] && loadPluginOverlay(k), o.refreshMs);
-  }
+  for (const k of Object.keys(PLUGIN_OV)) if (S.overlays[k]) startOv(k);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) for (const k of Object.keys(timers)) if (S.overlays[k]) loadPluginOverlay(k);
+  });
 }
 const iconCache = {};
 function icon(name) {
@@ -1984,15 +2062,40 @@ const QUICK = [
   { kind: "ov", id: "quakes", label: "Terremotos", icon: '<path d="M2 12h4l2.5-7 4 14 2.5-7H22"/>' },
   { kind: "ov", id: "meteoalarm.zones", label: "Avisos oficiales",
     icon: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/>' },
+  { kind: "ov", id: "trenes.trains", label: "Trenes",
+    icon: '<rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 21l2.5-5M15 21l-2.5-5"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/>' },
+  { kind: "ov", id: "opensky.aircraft", label: "Aviones (OpenSky)", fill: true,
+    icon: '<path d="M12 2.5c.8 0 1.3.7 1.3 1.5v5.5l7.2 4.3v2l-7.2-2.2v4l2 1.6v1.6L12 20.2 9.7 21.8v-1.6l2-1.6v-4l-7.2 2.2v-2l7.2-4.3V4c0-.8.5-1.5 1.3-1.5z"/>' },
+  { kind: "ov", id: "aeropuertos.metar", label: "Aeropuertos y METAR", icon: '<circle cx="12" cy="12" r="8"/><path d="M12 6v12M6 12h12"/>' },
+  { kind: "ov", id: "ais.barcos", label: "Barcos (AIS)", icon: '<path d="M4 15l2 5h12l2-5zM12 3v9M7 12h10"/>' },
+  { kind: "ov", id: "bicis.estaciones", label: "Bicis compartidas",
+    icon: '<circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7M10 9l3 7"/>' },
+  { kind: "ov", id: "air-watch.security", label: "Seguridad aérea", icon: '<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>' },
+  { kind: "ov", id: "celestrak.sats", label: "Satélites", icon: '<path d="M8 4l4 4-4 4-4-4zM14 10l4 4-4 4-4-4zM4 20l5-5"/>' },
+  { kind: "ov", id: "events", label: "Eventos (30 d)", icon: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>' },
+  { kind: "ov", id: "nhc.storms", label: "Ciclones", icon: '<circle cx="12" cy="12" r="2"/><path d="M12 3a9 9 0 019 9M12 21a9 9 0 01-9-9"/>' },
+  { kind: "ly", id: "eumetview.fire_power", label: "Incendios", fill: true, icon: '<path d="M12 3c1 3 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>' },
 ];
+// La edición (Pages) elige cuáles se ofrecen y en qué orden; sin edición, todos los de siempre
+const EDITION = { id: null, quick: null, profiles: null, start: null };
+const QBAR = [];
+const DEFAULT_HIDDEN = new Set(["trenes.trains", "opensky.aircraft", "aeropuertos.metar", "ais.barcos", "bicis.estaciones", "air-watch.security", "celestrak.sats", "events", "nhc.storms", "eumetview.fire_power"]);
 const quickBox = (q) => document.querySelector(`[id="${q.kind === "ov" ? "ov_" : "ly_"}${q.id}"]`);
+// Addons que están pero esperan una clave (p. ej. AIS): su botón se ve apagado y explica qué falta, en vez de desaparecer
+const NEEDS_KEY = new Set();
+const quickPlugin = (q) => q.id.split(".")[0];
 const quickOn = (q) => !!(q.kind === "ov" ? S.overlays[q.id] : S.on[q.id]);
 function syncQuickBar() {
   const bar = $("quickBar");
   if (!bar) return;
   bar.querySelectorAll("button").forEach((b) => {
-    const q = QUICK[Number(b.dataset.q)];
-    b.hidden = !quickBox(q);
+    const q = QBAR[Number(b.dataset.q)];
+    const quick = useProfile()?.quick;
+    const wanted = !quick || quick.includes(q.id);
+    const waiting = !quickBox(q) && NEEDS_KEY.has(quickPlugin(q));
+    b.hidden = !wanted || (!quickBox(q) && !waiting);
+    b.classList.toggle("needs-key", waiting);
+    b.title = waiting ? `${q.label}: falta la clave del addon (Ajustes → Addons)` : q.label;
     b.setAttribute("aria-pressed", String(quickOn(q)));
   });
   bar.hidden = ![...bar.querySelectorAll("button")].some((b) => !b.hidden);
@@ -2002,30 +2105,47 @@ function renderQuickBar() {
   if (!bar) {
     bar = document.createElement("div");
     bar.id = "quickBar"; bar.setAttribute("role", "toolbar"); bar.setAttribute("aria-label", "Acceso rápido a capas");
-    bar.innerHTML = QUICK.map((q, i) => `<button type="button" data-q="${i}" title="${esc(q.label)}" aria-label="${esc(q.label)}" aria-pressed="false">
+    QBAR.length = 0;
+    QBAR.push(...(EDITION.quick ? EDITION.quick.map((id) => QUICK.find((q) => q.id === id)).filter(Boolean)
+      : QUICK.filter((q) => !DEFAULT_HIDDEN.has(q.id))));
+    bar.innerHTML = QBAR.map((q, i) => `<button type="button" data-q="${i}" title="${esc(q.label)}" aria-label="${esc(q.label)}" aria-pressed="false">
       ${SVG(q.icon, q.fill)}<span>${esc(q.label)}</span></button>`).join("");
     bar.addEventListener("click", (e) => {
       const b = e.target.closest("button[data-q]");
-      const box = b && quickBox(QUICK[Number(b.dataset.q)]);
+      const box = b && quickBox(QBAR[Number(b.dataset.q)]);
+      if (b && !box && b.classList.contains("needs-key")) { toast(`${b.getAttribute("aria-label")}: añade la clave del addon en Ajustes → Addons`); return; }
       if (!box) return;
       box.checked = !box.checked;
       box.dispatchEvent(new Event("change", { bubbles: true }));
     });
     document.body.append(bar);
     document.addEventListener("change", (e) => { if (e.target.matches?.("[data-ov], [data-ly]")) syncQuickBar(); });
+    api("/plugins").then((r) => { for (const p of r.data) if (p.status === "needs_key") NEEDS_KEY.add(p.id); syncQuickBar(); }).catch(() => {});
   }
   syncQuickBar();
 }
 
+/** La edición temática de Pages (static.json la trae); en una instalación propia no hay edición y se ve todo. */
+async function loadEdition() {
+  const boot = document.querySelector("script[data-base]");
+  if (!boot) return;
+  try {
+    const ed = (await (await fetch(boot.dataset.base + "static.json")).json()).edition;
+    const m = ed && { ...(EDITION_MAP[ed.id] || {}), ...(ed.map || {}) };
+    if (m) Object.assign(EDITION, { id: ed.id, quick: m.quick || null, profiles: m.profiles || null, start: m.start || null });
+  } catch { /* sin static.json: todo visible */ }
+}
+
 (async () => {
+  const firstVisit = store.get("dt.map.ov", null) === null;     // antes de que nada lo guarde
   try { S.layers = (await api("/layers")).data; }
   catch (e) { toast("Capas: " + e.message); }
   // Las capas de relieve (group: terrain) no son imágenes: las usa el globo 3D como TerrainProvider
   S.terrain = S.layers.filter((l) => l.group === "terrain");
   S.layers = S.layers.filter((l) => l.group !== "terrain");
-  await Promise.all(S.layers.map(loadFrames));
   for (const l of S.layers) if (!(l.id in S.on)) S.on[l.id] = l.default_on;
   if (URL_STATE.layers) for (const l of S.layers) S.on[l.id] = URL_STATE.layers.includes(l.id);
+  await Promise.all(S.layers.filter((l) => S.on[l.id] || S.time[l.id]).map(loadFrames));   // las apagadas piden sus fotogramas al encenderse
 
   const reg = await loadWebPlugins();
   for (const o of reg.overlays) PLUGIN_OV[o.id] = o;
@@ -2035,7 +2155,21 @@ function renderQuickBar() {
   for (const [k, o] of Object.entries(PLUGIN_OV)) S.overlays[k] = saved[k] ?? !!o.defaultOn;
   if (URL_STATE.overlays) for (const k of Object.keys(S.overlays)) S.overlays[k] = URL_STATE.overlays.includes(k);
 
+  await loadEdition();
+  USE.list = allProfiles(reg);
+  if (EDITION.profiles) USE.list = EDITION.profiles.map((id) => USE.list.find((p) => p.id === id)).filter(Boolean);
+  // Primera visita a una edición temática: parte de su perfil (lo guardado a mano manda después)
+  const first = EDITION.start && firstVisit && !URL_STATE.layers && !URL_STATE.overlays;
+  const wanted = URL_STATE.use || (first ? EDITION.start : null);
+  const startUse = wanted && USE.list.some((p) => p.id === wanted && !p.keep) ? wanted : null;
+  if (startUse && (first || (!URL_STATE.layers && !URL_STATE.overlays))) {   // un enlace con perfil y sin capas propias parte del perfil
+    const p = USE.list.find((x) => x.id === startUse);
+    for (const l of S.layers) if (!PROFILE_GROUPS.has(l.group)) S.on[l.id] = (p.layers || []).includes(l.id);
+    for (const k of Object.keys(S.overlays)) S.overlays[k] = (p.overlays || []).includes(k);
+    await Promise.all(S.layers.filter((l) => S.on[l.id] && !l.frames).map(loadFrames));
+  }
   renderLayerControls();
+  syncUse();
   renderQuickBar();
   setView(URL_STATE.view || "3d");
   if (store.get("dt.ionToken")) E3.set3dTiles(store.get("dt.ionToken"));

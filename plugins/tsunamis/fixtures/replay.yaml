@@ -1,0 +1,6 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Feeds reales del 01-11-2026 (un boletín informativo de cada centro).
+routes:
+  - { host: www.tsunami.gov, path: /events/xml/PHEBAtom.xml, fixture: tsunami_gov_PHEB_2026-11-01.xml, content_type: application/atom+xml }
+  - { host: www.tsunami.gov, path: /events/xml/PAAQAtom.xml, fixture: tsunami_gov_PAAQ_2026-11-01.xml, content_type: application/atom+xml }

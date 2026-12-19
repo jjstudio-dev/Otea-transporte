@@ -14,6 +14,7 @@ Resultado (se publica tal cual en GitHub Pages, bajo `site.base` de infrastructu
 """
 
 import argparse
+import asyncio
 import hashlib
 import json
 import re
@@ -40,7 +41,7 @@ GLOBAL = [
     "/events?from={d-30}&limit=3000",
     "/events?bbox=-22.25,22.13,8.82,49.46&from={d-30}&limit=1500",
     "/events?types=earthquake&from={d-30}&limit=3000",
-    "/events?types=fire,tropical_cyclone,storm,volcano,flood,drought,dust&from={d-30}&limit=3000",
+    "/events?types=fire,tropical_cyclone,storm,volcano,flood,drought,dust,tsunami&from={d-30}&limit=3000",
     "/events?sources=nhc&types=tropical_cyclone&from={d-30}",
     "/events/timeline?bucket=day&from={d-30}",
     "/events/timeline?bucket=day&bbox=-22.25,22.13,8.82,49.46&from={d-30}",
@@ -53,6 +54,11 @@ GLOBAL = [
     "/x/camaras/todas",                                                # cámaras de solo enlace (Pages: sin imágenes por proxy)
     "/x/fm-emisores/emisores?limit=5000",                              # emisores FM del Ministerio (capa del mapa)
     "/x/meshcore/nodos",                                               # nodos MeshCore de España (edición limitada)
+    "/x/bicis/puntos",                                                 # dónde hay puntos de bici (sin bicis libres: ligero)
+    "/x/aeropuertos",                                                  # aeropuertos de España con su METAR (54, ligero)
+    "/tracks?type=aircraft",                                           # aviones: última instantánea de la pasada (vista Transporte)
+    "/x/trenes/trains", "/x/trenes/alerts", "/x/trenes/status", "/x/trenes/routes",       # trenes en vivo y avisos de Renfe (vista Transporte)
+    *[f"/series/trains.{k}?from={{d-2}}" for k in ("count", "delayed")],  # puntualidad de las últimas 48 h
     "/x/ndbc/boyas",                                                   # boyas NOAA (capa del mapa; datos abiertos, sin ubicaciones)
 ]
 PER_CITY = [
@@ -102,6 +108,9 @@ class Site:
         self.index: dict[str, dict] = {}
         self.summaries: dict[str, dict] = {}
         self.alerts: list[dict] = []
+        self.events: list[dict] = []          # eventos de los últimos 30 días (GeoJSON features)
+        self.trains: dict = {}                # /x/trenes/trains
+        self.train_alerts: list[dict] = []    # /x/trenes/alerts
 
     def save(self, url: str, status: int, content_type: str, body: bytes) -> None:
         key = canonical(url)
@@ -128,6 +137,7 @@ def _rewrite_html(text: str, base: str, *, relative_prefix: str = "") -> str:
         text = re.sub(r'(href|src)="(?![#/]|[a-z]+:)([^"]+)"', lambda m: f'{m.group(1)}="{relative_prefix}{m.group(2)}"',
                       text)
     text = ABS_NAV.sub(lambda m: f'{m.group(1)}="{base}{m.group(2)}/', text)
+    text = text.replace('<base href="/">', f'<base href="{base}">')       # los recursos relativos de v2/ cuelgan de la base del sitio
     text = HTML_MODULE.sub('<script type="text/x-otea-module"', text)
     boot = (f'<script src="{base}pages/boot.js" data-base="{base}"></script>\n'
             f'  <script src="{base}pages/edition.js" defer></script>')
@@ -175,8 +185,14 @@ def _get(client, site: Site, url: str) -> dict | None:
 def export_responses(client, site: Site, cities: dict, now: datetime) -> dict:
     stats = {"global": 0, "cities": 0, "extra": 0, "errors": 0}
     for t in GLOBAL:
-        _get(client, site, fill(t, now))
+        body = _get(client, site, fill(t, now))
         stats["global"] += 1
+        if t.startswith("/events?from=") and "bbox" not in t and body and not site.events:
+            site.events = body.get("features") or []
+        elif t == "/x/trenes/trains" and body:
+            site.trains = body.get("data") or {}
+        elif t == "/x/trenes/alerts" and body:
+            site.train_alerts = (body.get("data") or {}).get("items") or []
     layers = _get(client, site, "/layers") or {}
     for layer in layers.get("data", []):
         if layer.get("frames_url"):
@@ -238,8 +254,60 @@ def resumen_json(site: Site, cities: dict, locations: list[dict]) -> None:
                           "weather_code": (cur.get("weather_code") or {}).get("value"),
                           "max": first("temperature_2m_max"), "min": first("temperature_2m_min"),
                           "emma": zone, "alert_level": level_by_zone.get(zone)}
-    (site.out / "pages" / "resumen.json").write_text(json.dumps({"cities": out}, ensure_ascii=False),
+    doc = {"cities": out, "alerts": _live_alerts(site, out), "events": _live_events(site), **_live_trains(site)}
+    (site.out / "pages" / "resumen.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")),
                                                      encoding="utf-8", newline="\n")
+
+
+def _live_alerts(site: Site, cities_out: dict) -> list[dict]:
+    """Avisos vigentes agrupados por nivel y fenómeno, con las zonas y las ciudades de la portada que afectan."""
+    groups: dict[tuple, dict] = {}
+    for a in site.alerts:
+        lv = a.get("level")
+        if lv not in LEVEL_RANK:
+            continue
+        g = groups.setdefault((lv, a.get("event")), {"level": lv, "event": a.get("event"), "hazard": a.get("hazard"),
+                                                       "zones": [], "codes": [], "expires": a.get("expires")})
+        for area in a.get("areas") or []:
+            if area.get("name") and area["name"] not in g["zones"]:
+                g["zones"].append(area["name"])
+            code = (area.get("geocodes") or {}).get("EMMA_ID")
+            if code and code not in g["codes"]:
+                g["codes"].append(code)
+        if a.get("expires") and (not g["expires"] or a["expires"] > g["expires"]):
+            g["expires"] = a["expires"]
+    rows = sorted(groups.values(), key=lambda g: (-LEVEL_RANK[g["level"]], -len(g["codes"])))
+    for g in rows:
+        g["cities"] = [slug for slug, c in cities_out.items() if c.get("emma") in g["codes"]]
+        g["zones"] = g["zones"][:6]
+        del g["codes"]
+    return rows[:60]
+
+
+def _live_events(site: Site) -> list[dict]:
+    """Eventos de los últimos 30 días, sin la carga de cada uno: lo justo para pintarlos y listarlos."""
+    out = []
+    for f in site.events:
+        pr, geo = f.get("properties") or {}, f.get("geometry") or {}
+        if geo.get("type") != "Point":
+            continue
+        out.append({"id": f.get("id"), "type": pr.get("type"), "lon": round(geo["coordinates"][0], 3),
+                    "lat": round(geo["coordinates"][1], 3), "mag": pr.get("magnitude"),
+                    "title": (pr.get("title") or "")[:120], "at": pr.get("started_at"), "src": pr.get("source")})
+    # Los sismos fuertes y lo más reciente primero; la portada pinta como mucho unos cientos
+    out.sort(key=lambda e: (e["at"] or ""), reverse=True)
+    return out[:600]
+
+
+def _live_trains(site: Site) -> dict:
+    items = (site.trains or {}).get("items") or []
+    late = [t for t in items if t.get("lat") is not None and (t.get("cancelled") or (t.get("delay_s") or 0) >= 300)]
+    return {"trains": {"total": len(items), "late": len(late), "cancelled": sum(1 for t in items if t.get("cancelled")),
+                       "at": (site.trains or {}).get("updated_at"),
+                       "items": [{"lat": round(t["lat"], 3), "lon": round(t["lon"], 3), "d": t.get("delay_s"),
+                                  "x": bool(t.get("cancelled")), "n": t.get("line") or t.get("label")} for t in late[:300]]},
+            "train_alerts": [{"level": (a.get("class") or {}).get("level"), "where": a.get("where"), "text": str(a.get("text", ""))[:200],
+                              "lat": a.get("lat"), "lon": a.get("lon")} for a in site.train_alerts if a.get("class")][:40]}
 
 
 def city_pages(site: Site, cities: dict, locations: list[dict]) -> None:
@@ -312,6 +380,20 @@ def static_json(site: Site, cities: dict, locations: list[dict], cfg: dict, gene
     (site.out / "static.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8",
                                           newline="\n")
     shutil.copyfile(PAGES_DIR / "provincias.geojson", site.out / "pages" / "provincias.geojson")
+    world = WEB / "vendor" / "cesium-1.120.0" / "Assets" / "Textures" / "NaturalEarthII" / "1"
+    if world.is_dir():                      # nivel 1: 4×2 teselas de 256 px (1024×512) para el modo Mundo
+        shutil.copytree(world, site.out / "pages" / "world", dirs_exist_ok=True)
+
+
+async def live_tasks(app) -> None:
+    """Los trenes, sus avisos y los aviones viven en la caché del proceso (no en la base): se leen aquí, en el mismo proceso que exporta."""
+    skip = set(load_config().get("skip_tasks", []))
+    for task in app.state.registry.tasks():
+        if task.name in ("trenes.poll", "trenes.alerts", "adsb-lol.poll") and task.name not in skip:
+            try:
+                await asyncio.wait_for(task.fn(), 120)
+            except Exception as exc:  # noqa: BLE001 - sin trenes, la vista de Transporte queda vacía pero el sitio sale
+                print(f"aviso: {task.name}: {type(exc).__name__}: {str(exc)[:120]}")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -332,6 +414,7 @@ def main(argv: list[str] | None = None) -> int:
     with TestClient(app) as client:
         build_web(args.out, base, app.state.registry)
         site = Site(args.out, base)
+        client.portal.call(live_tasks, app)
         stats = export_responses(client, site, load_cities(), now)
         stats["layers"] = len(client.portal.call(tiles_json, app, args.out)["layers"])
         site.write_index(generated_at)

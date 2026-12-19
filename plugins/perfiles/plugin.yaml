@@ -1,0 +1,14 @@
+id: perfiles
+name: Perfiles de uso
+version: 0.1.0
+core_api: ">=1.8,<2.0"
+category: service
+description: >
+  Perfiles visuales del mapa: accesos rápidos (Stock, Tiempo, Mapa Real, Trenes y aviación, Mar, Radio y servicios,
+  Sismos y eventos) que dejan encendidas solo unas capas para no saturar la vista. No tocan los addons: todos siguen
+  activos y recogiendo datos y su historial aunque su capa esté apagada. Sin fuente externa.
+provides: { routes: true, route_scope: read:weather }
+requires: { network: none }
+permissions: { allowed_hosts: [], store: none }
+offline: full
+attribution: null

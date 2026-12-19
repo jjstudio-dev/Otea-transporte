@@ -32,6 +32,19 @@ open-data.yml   (cada día)      open_data.py → privacy_check → rama data ·
 - **Datos abiertos:** CSV.gz por ciudad y año (histórico) y por día (reciente), con `datapackage.json`, `README.md`
   y `LICENCIAS.md`. Las predicciones van en Releases porque crecen demasiado para git.
 
+## Portada y menús por edición
+
+- **Portada:** un mapa 2D en vivo a la izquierda y las alertas a la derecha. Según la edición se pinta lo que importa:
+  avisos y temperatura (Tiempo), avisos y eventos (Alertas), trenes y avisos de la red (Transporte). El botón *Mundo*
+  cambia a una imagen del mundo con los eventos recientes. Los datos van en `pages/resumen.json` (avisos agrupados,
+  eventos de 30 días y trenes con retraso), que escribe `tools/export_static.py`.
+- **Menú:** `pages/edition.js` deja en la barra lateral y en las cabeceras solo las secciones de la edición y en su orden.
+  Se puede sustituir con `edition.nav` (lista de claves de sección, o `{key, label}`) en `static.json`.
+- **Capas rápidas del mapa:** cada edición ofrece sus perfiles y su barra de botones (`EDITION_MAP` en `js/profiles.js`;
+  `edition.map` en `static.json` lo sustituye). Sin edición, el mapa conserva todo.
+- **Vistas propias:** `v2/transporte.html` (cifras de la red, retrasos, alertas y tabla de trenes) y `v2/alertas.html`
+  (avisos por zona y eventos), que se exportan con el resto de la web.
+
 ## Privacidad y keys
 
 - Las keys solo están en los **secretos del repositorio** (`AEMET_API_KEY`, opcional) y llegan a la ingesta como

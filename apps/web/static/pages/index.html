@@ -18,6 +18,8 @@
     <a class="brand" href="./" aria-label="Otea, inicio"><img src="v2/assets/mark.svg" alt="" width="34" height="34"><span>otea<span class="dot">.</span></span></a>
     <nav class="top-links" aria-label="Otras vistas">
       <a href="v2/">Panel</a>
+      <a href="v2/alertas.html">Alertas</a>
+      <a href="v2/transporte.html">Transporte</a>
       <a href="v2/mapa.html">Mapa</a>
       <a href="clasica/">Vista clásica</a>
       <a id="dataLink" href="#datos">Datos abiertos</a>
@@ -42,12 +44,25 @@
       <p id="status" class="status" role="status"></p>
     </section>
 
-    <section class="spain" aria-labelledby="mapTitle">
+    <section class="live" aria-labelledby="mapTitle">
       <div class="map-card">
-        <h2 id="mapTitle">Comunidades</h2>
-        <svg id="map" viewBox="0 0 1000 760" role="img" aria-label="Mapa de España por comunidades"></svg>
-        <p class="legend"><span class="lv yellow"></span>amarillo <span class="lv orange"></span>naranja <span class="lv red"></span>rojo · avisos vigentes</p>
+        <div class="map-head">
+          <h2 id="mapTitle">En vivo</h2>
+          <div class="seg" id="scope" role="group" aria-label="Ámbito"><button data-s="es" aria-pressed="true">España</button><button data-s="mundo" aria-pressed="false">Mundo</button></div>
+          <div class="seg" id="modes" role="group" aria-label="Qué pintar en el mapa"></div>
+        </div>
+        <svg id="map" viewBox="0 0 1000 760" role="img" aria-label="Mapa en vivo"></svg>
+        <p class="legend" id="legend"></p>
       </div>
+      <aside class="alerts-card" aria-labelledby="alertsTitle">
+        <div class="alerts-head"><h2 id="alertsTitle">Alertas ahora</h2><span class="count" id="alertsCount">–</span></div>
+        <p class="stamp" id="stamp"></p>
+        <ul id="alerts" class="alerts" aria-live="polite"></ul>
+        <a class="more" id="openMap" href="v2/alertas.html">Ver todas las alertas ›</a>
+      </aside>
+    </section>
+
+    <section class="places" id="places" aria-labelledby="listTitle">
       <div class="list-card">
         <h2 id="listTitle">Elige una comunidad</h2>
         <ul id="communities" class="communities"></ul>

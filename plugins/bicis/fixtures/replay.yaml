@@ -1,0 +1,7 @@
+# Respuestas que sustituyen a la red en los tests y en el modo replay (DT_HTTP_REPLAY=fixtures).
+# Formato: docstring de dash_core/testing.py. Gana la primera regla que coincide.
+# Recortes reales del 01-11-2026 (40 estaciones de cada red). Las demás redes reciben 404 y el plugin las salta.
+routes:
+  - { host: api.citybik.es, path: /v2/networks/valenbisi, fixture: citybikes_valenbisi_2026-11-01_recorte.json }
+  - { host: api.citybik.es, path: /v2/networks/bicimad, fixture: citybikes_bicimad_2026-11-01_recorte.json }
+  - { host: api.citybik.es, status: 404, json: { message: "red no incluida en el recorte" } }

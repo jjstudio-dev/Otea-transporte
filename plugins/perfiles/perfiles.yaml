@@ -1,0 +1,42 @@
+# Perfiles VISUALES del mapa: accesos rápidos que dejan encendidas solo unas capas para no saturar la vista.
+# No tocan los addons: todos siguen activos y recogiendo datos y su historial aunque su capa esté apagada.
+# `ly` son capas de teselas (ids de /v1/layers); `ov` son superposiciones (core o `<plugin>.<id>` de las webs de plugin).
+# Aplicar un perfil enciende exactamente esas capas y apaga las demás; un id sin su addon instalado se ignora.
+default: stock
+perfiles:
+  - id: stock
+    nombre: Stock
+    descripcion: "Lo esencial de siempre, ligero: imagen, nombres, tus ubicaciones, zona, avisos y ciclones."
+    ly: [base.esri, base.esri_labels]
+    ov: [locations, regions, meteoalarm.zones, nhc.storms]
+  - id: tiempo
+    nombre: Tiempo
+    descripcion: "Radar, nubes, rayos, viento y avisos."
+    ly: [base.esri, base.esri_labels, rainviewer.radar, eumetview.geocolour, eumetview.lightning]
+    ov: [locations, modelos.flechas, meteoalarm.zones]
+  - id: mapa-real
+    nombre: Mapa Real
+    descripcion: "Satélite nítido y fluido, con el caudal de los ríos."
+    ly: [base.esri, base.esri_labels]
+    ov: [locations, saih.estaciones]
+  - id: movilidad
+    nombre: Trenes y aviación
+    descripcion: "Trenes y aviones en directo."
+    ly: [base.esri_light, base.esri_light_labels]
+    ov: [locations, trenes.trains, adsb-lol.aircraft]
+  - id: mar
+    nombre: Mar
+    descripcion: "Oleaje, corrientes, boyas y nivel del mar."
+    ly: [base.esri, base.esri_labels]
+    ov: [locations, mar.oleaje, mar.corrientes, ndbc.boyas, emodnet-physics.mareografos, nhc.storms]
+  - id: radio
+    nombre: Radio y servicios
+    descripcion: "Mallas MeshCore, emisoras FM, repetidores y cámaras."
+    ly: [base.esri_light, base.esri_light_labels]
+    ov: [locations, meshcore.nodos, fm-emisores.emisores, camaras.camaras, repetidores-ham.repetidores]
+    solo_local: [repetidores-ham.repetidores]
+  - id: sismos
+    nombre: Sismos y eventos
+    descripcion: "Terremotos, incendios, volcanes y avisos oficiales."
+    ly: [base.esri_light, base.esri_light_labels]
+    ov: [locations, quakes, events, meteoalarm.zones]

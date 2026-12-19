@@ -21,7 +21,7 @@ Ceuta, Melilla, Mérida y Santiago; «Mi ubicación» y los lugares que busques 
 
 ## Qué no está aquí
 
-Aviones en vivo (ADS-B) y su análisis, posiciones cada minuto, claves propias y API para tus apps. Para eso está **Otea Global**: [https://github.com/jjstudio-dev/Otea-global](https://github.com/jjstudio-dev/Otea-global#instalar).
+Barcos en vivo (datos cada minuto y claves propias), aviones en directo (en Pages, una instantánea cada 30 min), bicis libres por estación, API para tus apps. Para eso está **Otea Global**: [https://github.com/jjstudio-dev/Otea-global](https://github.com/jjstudio-dev/Otea-global#instalar).
 
 ## Familia Otea
 
@@ -42,6 +42,12 @@ web estática y la publica en GitHub Pages; otro (`open-data.yml`) publica cada 
 | Trenes (Renfe) | `trenes` | Trenes de Renfe y FGC en vivo sobre el mapa: Cercanías, Rodalies y Feve, y Alta Velocidad, Larga y Media distancia. Posición, línea, retraso y cancela… |
 | Carreteras (DGT) | `carreteras` | Incidencias en las carreteras de España de la DGT (DATEX II v3, cada 10 minutos): carreteras cortadas, inundaciones, desprendimientos, accidentes y fi… |
 | Cámaras | `camaras` | Cámaras públicas por proveedor (DGT ~1970, Madrid, Málaga; MeteoGalicia, Sierra Nevada, IAC/GTC, Servei Català de Trànsit y Valencia (solo enlace) y E… |
+| Aeropuertos y METAR | `aeropuertos` | Aeropuertos grandes y medianos de España (OurAirports, dominio público) con el último METAR de cada uno (aviationweather.gov, NOAA): viento, visibilid… |
+| Bicis compartidas | `bicis` | Estaciones de bici compartida de 16 ciudades españolas (BiciMAD, Bicing, Valenbisi, Sevici, Bizi, Bilbaobizi, dBizi, Nbici…) con bicis y huecos libres… |
+| Aviones (adsb.lol) | `adsb-lol` | Aviones en vivo sobre la Península, Baleares, Estrecho y Canarias, con el ritmo que permite el cupo de api.adsb.lol (500 peticiones al día por IP el 2… |
+| Vigilancia aérea (emergencias, GPS, militares y vuelos bajos) | `air-watch` | Analiza los aviones en vivo de las fuentes ADS-B (adsb.lol; airplanes.live o un receptor propio cuando los haya) tras cada ingesta. Detecta squawks de… |
+| Aviones (OpenSky Network) | `opensky` | Aviones en vivo sobre la Península, Baleares y Canarias según OpenSky Network, otra red de receptores distinta de adsb.lol. La API anónima da 400 créd… |
+| Barcos en vivo (AIS) | `ais` | Barcos en vivo sobre las aguas de España (Península, Baleares, Estrecho y Canarias) con AIS vía AISStream: posición, rumbo, velocidad, tipo de buque y… |
 | Meteoalarm (avisos oficiales de AEMET y Europa) | `meteoalarm` | Avisos meteorológicos oficiales vigentes y próximos (lluvia, viento, tormentas, nieve, calor, frío, costeros, aludes…) con su nivel amarillo, naranja… |
 | Nieve (estaciones de esquí) | `nieve` | Estaciones de esquí del Pirineo y Andorra, Sierra Nevada y el centro, el norte y la cordillera Cantábrica, y los Alpes (catálogo de 48 en estaciones.y… |
 | Incendios (NASA FIRMS, VIIRS NOAA-20/21) | `firms` | Focos de calor activos detectados por VIIRS a bordo de NOAA-20 y NOAA-21 (S-NPP NRT deja de distribuirse el 01-11-2026). Ficheros públicos de 24 h de… |

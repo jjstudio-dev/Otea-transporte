@@ -1,0 +1,55 @@
+id,ident,type,name,latitude_deg,longitude_deg,elevation_ft,iso_country,municipality,scheduled_service,gps_code,iata_code
+3077,GCFV,large_airport,Fuerteventura Airport,28.4527,-13.8638,85,ES,El Matorral,yes,GCFV,FUE
+3079,GCHI,medium_airport,El Hierro Airport,27.8148,-17.8871,103,ES,El Hierro Island,yes,GCHI,VDE
+3080,GCLA,medium_airport,La Palma Airport,28.626499,-17.7556,107,ES,"Sta Cruz de la Palma, La Palma Island",yes,GCLA,SPC
+3081,GCLP,large_airport,Gran Canaria Airport,27.9319,-15.3866,78,ES,Gran Canaria Island,yes,GCLP,LPA
+3082,GCRR,large_airport,César Manrique-Lanzarote Airport,28.945499,-13.6052,46,ES,San Bartolomé,yes,GCRR,ACE
+3083,GCTS,large_airport,Tenerife Sur Airport,28.0445,-16.5725,209,ES,Tenerife,yes,GCTS,TFS
+3084,GCXO,large_airport,Tenerife Norte-Ciudad de La Laguna Airport,28.482752,-16.341707,2076,ES,Tenerife,yes,GCXO,TFN
+3093,GEML,medium_airport,Melilla Airport,35.2798,-2.95626,156,ES,Melilla,yes,GEML,MLN
+3996,LEAB,medium_airport,Albacete Airport / Los Llanos Air Base,38.948502,-1.86352,2302,ES,Albacete,no,LEAB,ABC
+3997,LEAL,large_airport,Alicante-Elche Miguel Hernández Airport,38.2822,-0.558156,142,ES,Alicante,yes,LEAL,ALC
+3998,LEAM,medium_airport,Almería Airport,36.843899,-2.3701,70,ES,Almería,yes,LEAM,LEI
+3999,LEAS,large_airport,Asturias Airport,43.563599,-6.03462,416,ES,Ranón,yes,LEAS,OVD
+4000,LEBA,medium_airport,Córdoba Airport,37.841999,-4.84888,297,ES,Córdoba,yes,LEBA,ODB
+4001,LEBB,large_airport,Bilbao Airport,43.301102,-2.91061,138,ES,Bilbao,yes,LEBB,BIO
+4003,LEBG,medium_airport,Burgos Airport,42.357601,-3.62076,2962,ES,Burgos,no,LEBG,RGS
+4004,LEBL,large_airport,Josep Tarradellas Barcelona-El Prat Airport,41.2971,2.07846,12,ES,Barcelona,yes,LEBL,BCN
+4005,LEBZ,medium_airport,Badajoz Airport,38.8913,-6.82133,609,ES,Badajoz,yes,LEBZ,BJZ
+300859,LECH,medium_airport,Castellón-Costa Azahar Airport,40.213889,0.073333,1182,ES,Castellón de la Plana,yes,LECH,CDT
+4007,LECO,medium_airport,A Coruña Airport,43.302101,-8.37726,326,ES,Culleredo,yes,LECO,LCG
+4044,LECU,medium_airport,Madrid-Cuatro Vientos Airport,40.370701,-3.78514,2269,ES,Madrid,no,LECU,
+308328,LEDA,medium_airport,Lleida-Alguaire Airport,41.728185,0.535023,1152,ES,Lleida,yes,LEDA,ILD
+4009,LEGA,medium_airport,Armilla Air Base,37.133202,-3.63569,2297,ES,Armilla,no,LEGA,
+4010,LEGE,large_airport,Girona-Costa Brava Airport,41.904639,2.761774,468,ES,Girona,yes,LEGE,GRO
+4011,LEGR,medium_airport,F.G.L. Airport Granada-Jaén Airport,37.188702,-3.77736,1860,ES,Granada,yes,LEGR,GRX
+4012,LEGT,medium_airport,Getafe Air Base,40.294102,-3.72383,2034,ES,Getafe,no,LEGT,
+4013,LEIB,large_airport,Ibiza Airport,38.872898,1.37312,24,ES,Ibiza (Eivissa),yes,LEIB,IBZ
+4015,LEJR,medium_airport,Jerez Airport,36.744598,-6.06011,93,ES,Jerez de la Frontera,yes,LEJR,XRY
+4017,LELC,medium_airport,San Javier Airport,37.775002,-0.812389,11,ES,San Javier,no,LELC,
+4018,LELN,medium_airport,León Airport,42.590709,-5.653406,3006,ES,La Virgen del Camino,yes,LELN,LEN
+30083,LELO,medium_airport,Logroño-Agoncillo Airport,42.460953,-2.322235,1161,ES,Logroño,yes,LERJ,RJL
+4019,LEMD,large_airport,Adolfo Suárez Madrid–Barajas Airport,40.493407,-3.572249,1998,ES,Madrid,yes,LEMD,MAD
+4020,LEMG,large_airport,Málaga-Costa del Sol Airport,36.678234,-4.500208,53,ES,Málaga,yes,LEMG,AGP
+4021,LEMH,large_airport,Menorca Airport,39.862598,4.21865,302,ES,Mahón (Maó),yes,LEMH,MAH
+308134,LEMI,large_airport,Region of Murcia International Airport,37.802852,-1.124884,644,ES,Corvera,yes,LEMI,RMU
+4022,LEMO,medium_airport,Moron Air Base,37.17490005493164,-5.615940093994141,285,ES,Morón,no,LEMO,OZP
+4035,LEPA,large_airport,Palma de Mallorca Airport,39.551701,2.73881,27,ES,Palma de Mallorca,yes,LEPA,PMI
+4025,LEPP,medium_airport,Pamplona Airport,42.77,-1.64633,1504,ES,Pamplona,yes,LEPP,PNA
+4027,LERI,medium_airport,Alcantarilla Air Base,37.951099,-1.23032,250,ES,Alcantarilla,no,LERI,
+46583,LERL,medium_airport,Ciudad Real International Airport,38.856479,-3.969944,2120,ES,Ciudad Real,no,LERL,CQM
+4031,LERS,large_airport,Reus Airport,41.147509,1.168354,233,ES,Reus,yes,LERS,REU
+4032,LERT,medium_airport,Rota Naval Station Airport,36.645198822,-6.34946012497,86,ES,Rota,no,LERT,ROZ
+4033,LESA,medium_airport,Salamanca Airport,40.952099,-5.50199,2595,ES,Salamanca,yes,LESA,SLM
+4037,LESO,medium_airport,San Sebastián Airport,43.356499,-1.79061,16,ES,Hondarribia,yes,LESO,EAS
+4038,LEST,large_airport,Santiago-Rosalía de Castro Airport,42.896301,-8.41514,1213,ES,Santiago de Compostela,yes,LEST,SCQ
+4039,LESU,medium_airport,Pirineus - la Seu d'Urgel Airport,42.3386,1.40917,2625,ES,La Seu d'Urgell Pyrenees and Andorra,yes,LESU,LEU
+316427,LETL,medium_airport,Teruel Airport,40.410269,-1.217366,3380,ES,Teruel,no,LETL,TEV
+4041,LETO,medium_airport,Madrid–Torrejón Airport / Torrejón Air Base,40.487875,-3.456808,2026,ES,Madrid,no,LETO,TOJ
+4042,LEVC,large_airport,Valencia Airport,39.489162,-0.480961,240,ES,Valencia,yes,LEVC,VLC
+4043,LEVD,medium_airport,Valladolid Airport,41.7061,-4.85194,2776,ES,Valladolid,yes,LEVD,VLL
+4045,LEVT,medium_airport,Vitoria Airport,42.882801,-2.72447,1682,ES,Alava,yes,LEVT,VIT
+4046,LEVX,medium_airport,Vigo Airport,42.2318,-8.62677,856,ES,Vigo,yes,LEVX,VGO
+4047,LEXJ,medium_airport,Seve Ballesteros-Santander Airport,43.427101,-3.82001,16,ES,Santander,yes,LEXJ,SDR
+4048,LEZG,large_airport,Zaragoza Airport,41.666199,-1.04155,863,ES,Zaragoza,yes,LEZG,ZAZ
+4049,LEZL,large_airport,Seville Airport,37.417999,-5.89311,112,ES,Seville,yes,LEZL,SVQ

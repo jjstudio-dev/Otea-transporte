@@ -1,0 +1,10 @@
+[
+ {"MessageType":"PositionReport","MetaData":{"MMSI":224123456,"ShipName":"MAR DE LEVANTE  ","latitude":39.4421,"longitude":-0.3117,"time_utc":"2026-11-01 17:50:12.318353 +0000 UTC"},
+  "Message":{"PositionReport":{"Cog":88.4,"Latitude":39.4421,"Longitude":-0.3117,"MessageID":1,"NavigationalStatus":0,"Sog":12.3,"TrueHeading":90,"UserID":224123456,"Valid":true}}},
+ {"MessageType":"ShipStaticData","MetaData":{"MMSI":224123456,"ShipName":"MAR DE LEVANTE  ","latitude":39.4421,"longitude":-0.3117,"time_utc":"2026-11-01 17:50:30.100000 +0000 UTC"},
+  "Message":{"ShipStaticData":{"Destination":"BARCELONA       ","Type":70,"UserID":224123456,"Name":"MAR DE LEVANTE  ","CallSign":"EAAA   "}}},
+ {"MessageType":"StandardClassBPositionReport","MetaData":{"MMSI":225987654,"ShipName":"BRISA","latitude":39.4600,"longitude":-0.3200,"time_utc":"2026-11-01 17:51:02.000000 +0000 UTC"},
+  "Message":{"StandardClassBPositionReport":{"Cog":360,"Latitude":39.4600,"Longitude":-0.3200,"MessageID":18,"Sog":0.1,"TrueHeading":511,"UserID":225987654,"Valid":true}}},
+ {"MessageType":"PositionReport","MetaData":{"MMSI":999999999,"ShipName":"","latitude":91,"longitude":181,"time_utc":"2026-11-01 17:51:10.000000 +0000 UTC"},
+  "Message":{"PositionReport":{"Cog":0,"Latitude":91,"Longitude":181,"MessageID":1,"Sog":102.3,"TrueHeading":511,"UserID":999999999,"Valid":false}}}
+]
