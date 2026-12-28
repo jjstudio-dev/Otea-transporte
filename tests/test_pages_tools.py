@@ -85,7 +85,7 @@ def test_edition_block_links_the_family():
     repo = ed["self"]["url"].split("/")[3]
     assert ed["self"]["url"].startswith("https://") and cfg["site"]["base"] == f"/{repo}/"
     links = [ed["self"], *ed["siblings"], *([ed["parent"]] if "parent" in ed else [])]
-    assert len({s["id"] for s in links}) == len(links) == 4         # las cuatro ediciones, una vez cada una
+    assert len({s["id"] for s in links}) == len(links) >= 3         # las ediciones publicadas, una vez cada una
     assert all(s["name"] and s["summary"] and s["url"].endswith("/") for s in links)
     assert ("parent" in ed) == (ed["id"] != "global")               # solo el Global es el proyecto completo
     assert ed["landing"].startswith("v2/") and ed["headline"] and ed["lead"] and ed["covers"]
@@ -265,3 +265,12 @@ def test_workflows_publish_only_after_privacy_check():
         for publish in ("upload-pages-artifact", "git push", "gh release upload"):
             if publish in text:
                 assert text.index("privacy_check.py") < text.index(publish), (name, publish)
+
+
+def test_changelog_has_notes_for_the_current_version():
+    """release.yml saca las notas de la versión de CHANGELOG.md: sin su sección, la release no sale."""
+    import re
+    version = re.search(r'(?m)^version = "([^"]+)"', (ROOT / "pyproject.toml").read_text(encoding="utf-8")).group(1)
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    section = re.search(rf"(?ms)^## {re.escape(version)}$(.*?)(?=^## |\Z)", changelog)
+    assert section and section.group(1).strip()

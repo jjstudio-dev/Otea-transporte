@@ -21,16 +21,16 @@ Ceuta, Melilla, Mérida y Santiago; «Mi ubicación» y los lugares que busques 
 
 ## Qué no está aquí
 
-Barcos en vivo (datos cada minuto y claves propias), aviones en directo (en Pages, una instantánea cada 30 min), bicis libres por estación, API para tus apps. Para eso está **Otea Global**: [https://github.com/jjstudio-dev/Otea-global](https://github.com/jjstudio-dev/Otea-global#instalar).
+Barcos en vivo (datos cada minuto y claves propias), aviones en directo (en Pages, una instantánea cada 30 min), bicis libres por estación, API para tus apps. Para eso está **Otea Global**: [https://github.com/jjstudio-dev/otea](https://github.com/jjstudio-dev/otea#instalar).
 
 ## Familia Otea
 
 | Edición | Qué es | Web | Repositorio |
 |---|---|---|---|
-| Otea Global | Todo Otea: tiempo, transporte, alertas y entorno. Instalable en tu servidor con todas las capas. | [jjstudio-dev.github.io/Otea-global/](https://jjstudio-dev.github.io/Otea-global/) | [Otea-global](https://github.com/jjstudio-dev/Otea-global) |
+| Otea Global | Todo Otea: tiempo, transporte, alertas y entorno. Instalable en tu servidor con todas las capas. | Se instala en tu equipo | [otea](https://github.com/jjstudio-dev/otea) |
 | Otea Tiempo | Previsión de varios modelos, observaciones, aire, nieve, mar y satélite de 54 ciudades de España. | [jjstudio-dev.github.io/Otea-tiempo/](https://jjstudio-dev.github.io/Otea-tiempo/) | [Otea-tiempo](https://github.com/jjstudio-dev/Otea-tiempo) |
 | **Otea Transporte** | Trenes de Renfe y FGC en vivo, incidencias de carretera, cámaras de tráfico y las alertas que afectan a la red. | [jjstudio-dev.github.io/Otea-transporte/](https://jjstudio-dev.github.io/Otea-transporte/) | [Otea-transporte](https://github.com/jjstudio-dev/Otea-transporte) |
-| Otea Alertas | Terremotos, incendios, inundaciones, ríos y embalses, nieve, espacio, apagones y radio, cerca de cada ciudad. | [jjstudio-dev.github.io/Otea-alertas/](https://jjstudio-dev.github.io/Otea-alertas/) | [Otea-alertas](https://github.com/jjstudio-dev/Otea-alertas) |
+| Otea Alertas | Terremotos, incendios, inundaciones, ríos y embalses, nieve, espacio, apagones y radio, cerca de cada ciudad. | Próximamente | Próximamente |
 
 ## Cómo se actualiza
 
@@ -72,7 +72,7 @@ Guía completa de la edición web: [docs/ops/pages.md](docs/ops/pages.md). Prueb
 
 ## Publicarlo tú
 
-1. Crea el repositorio **público** `Otea-transporte` y sube `main` (y la etiqueta `v1.0.0`).
+1. Crea el repositorio **público** `Otea-transporte` y sube `main` (y la etiqueta `v1.0.2`).
 2. *Settings → Pages → Source:* **GitHub Actions**. *Code security:* activa *Secret scanning* y *Push protection*.
 3. Secretos opcionales: `AEMET_API_KEY` (solo Tiempo) y `OTEA_PRIVACY` (lugares personales a vigilar).
 4. *Actions → Pages → Run workflow* y, después, *Datos abiertos → Run workflow*.

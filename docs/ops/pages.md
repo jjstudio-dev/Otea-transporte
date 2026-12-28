@@ -56,12 +56,16 @@ open-data.yml   (cada día)      open_data.py → privacy_check → rama data ·
 
 ## Puesta en marcha
 
-1. Crea el repositorio **público** `Otea` en GitHub y sube `main` y `data`.
+1. Crea el repositorio **público** en GitHub, con el mismo nombre que `site.base` en `pages.yaml`, y sube `main`. La rama
+   `data` nace sola con el primer *Datos abiertos*.
 2. *Settings → Pages → Source:* **GitHub Actions**.
 3. *Settings → Secrets and variables → Actions:* `AEMET_API_KEY` (opcional).
 4. *Settings → Code security:* comprueba que *Secret scanning* y *Push protection* están activos.
-5. *Actions → Pages → Run workflow*. Al acabar, la web está en `https://<usuario>.github.io/Otea/`.
-6. *Actions → Datos abiertos → Run workflow* (o espera a las 00:40 UTC).
+5. *Actions → Pages → Run workflow*. Al acabar, la web está en `https://<usuario>.github.io/<repositorio>/`.
+6. *Actions → Datos abiertos → Run workflow* (o espera a su hora programada).
+
+Otea Global está pensado para instalarse en local, así que allí los dos flujos solo se lanzan a mano. Para que publique
+solo, añade a cada uno un `schedule` como el de las ediciones temáticas.
 
 Con otro nombre de repositorio o un dominio propio, cambia `site.base` en `pages.yaml`.
 

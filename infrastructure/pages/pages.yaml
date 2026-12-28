@@ -40,8 +40,7 @@ edition:
     - a.nav-item[href="#clima"]
   local_only:
   - barcos en vivo (datos cada minuto y claves propias)
-  - aviones en directo (en Pages
-  - una instantánea cada 30 min)
+  - aviones en directo (en Pages, una instantánea cada 30 min)
   - bicis libres por estación
   - API para tus apps
   repo: https://github.com/jjstudio-dev/Otea-transporte
@@ -56,18 +55,13 @@ edition:
     name: Tiempo
     url: https://jjstudio-dev.github.io/Otea-tiempo/
     summary: Previsión de varios modelos, observaciones, aire, nieve, mar y satélite de 54 ciudades de España.
-  - id: alertas
-    name: Alertas
-    url: https://jjstudio-dev.github.io/Otea-alertas/
-    summary: Terremotos, incendios, inundaciones, ríos y embalses, nieve, espacio, apagones y radio, cerca de cada
-      ciudad.
   parent:
     id: global
     name: Global
-    url: https://jjstudio-dev.github.io/Otea-global/
+    url: https://github.com/jjstudio-dev/otea/
     summary: Todas las capas, tus propias ubicaciones y tus claves, en tu servidor. Es el proyecto original, del
       que cuelgan las ediciones temáticas.
-    install: https://github.com/jjstudio-dev/Otea-global#instalar
+    install: https://github.com/jjstudio-dev/otea#instalar
 
 # Plugins que no se ingieren en esta edición (se añaden a DT_DISABLED_PLUGINS). Los de otro tema siguen
 # en el código: activarlos aquí o instalar el proyecto completo (Otea Global) es solo cambiar esta lista.

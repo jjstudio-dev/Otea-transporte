@@ -202,7 +202,7 @@ async function load() {
   results.forEach((result,i)=>{if(result.status==='fulfilled'){state.envelopes.push(result.value);if(i===0)state.weather=result.value.data;else state.nearby=result.value.data;}else state.error=true;});
   renderWeather();renderRisks();
   const stale=state.envelopes.some(e=>Object.values(e.meta?.freshness || {}).some(f=>f.stale));
-  setConnection(state.error?'Datos parciales':stale?'Datos pendientes':'Servidor conectado',state.error || stale);
+  setConnection(state.error?'Datos parciales':stale?'Datos pendientes':document.querySelector('script[data-base]')?'Datos al día':'Servidor conectado',state.error || stale);
   if(state.error) setNotice('Algunas fuentes no han respondido. Los bloques sin datos muestran su estado; puedes reintentar con Actualizar.');
   else if(stale) setNotice('Hay fuentes con datos anteriores. Comprueba las fechas antes de interpretar la previsión.');
   const stamps=state.envelopes.map(e=>e.meta?.generated_at).filter(Boolean).sort();

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "otea"
-version = "1.0.0"
+version = "1.0.2"
 description = "Otea — Tu observatorio del entorno: core extensible por plugins para datos meteorológicos y del entorno"
 requires-python = ">=3.12"
 dependencies = [
@@ -29,6 +29,8 @@ dash-tiempo = "dash_api.cli:main"  # nombre anterior, se mantiene como alias
 postgres = ["psycopg[binary,pool]>=3.2"]
 redis = ["redis>=5.0", "arq>=0.26"]
 dev = [
+  "otea[embalses,modelos,tools]",  # los tests recorren todos los plugins
+  "redis>=5.0",      # los tests del bus lo importan, aunque no se conecten
   "pytest>=8.0",
   "pytest-asyncio>=0.24",
   "ruff>=0.6",

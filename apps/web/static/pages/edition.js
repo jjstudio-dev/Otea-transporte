@@ -58,7 +58,7 @@
   .fam-tag{font-size:11px;letter-spacing:.1em;opacity:.65}
   .covers{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
   .covers li{padding:4px 12px;border-radius:999px;font-size:13px;background:rgba(95,208,165,.16)}
-  .ed-local{font-size:13px;opacity:.7;margin:10px 0 0}
+  .ed-local{font-size:13px;opacity:.7;margin:12px 0 16px}
   .fam-menu{position:relative;font:13px system-ui,sans-serif;margin-left:auto;flex:none}
   .top-actions .fam-menu{margin:0 6px 0 0}
   .fam-menu summary{cursor:pointer;list-style:none;padding:7px 14px;border-radius:999px;border:1px solid rgba(127,127,127,.35);white-space:nowrap}
@@ -164,6 +164,8 @@
       if (ed.local_only?.length) document.querySelector(".hero .actions")?.insertAdjacentHTML("beforebegin",
         `<p class="ed-local">Solo en la instalación completa: ${ed.local_only.map(esc).join(" · ")}.</p>`);
     }
+    // En Pages no hay servidor propio: lo personal vive en el navegador del visitante
+    set(".local-card p", "Tus lugares se guardan solo en este navegador.");
     const v2 = ed.v2 || {};
     // workspace.js reescribe el título al cambiar de sección; solo se sustituye el de la vista general
     const heading = document.querySelector(".page-heading");
