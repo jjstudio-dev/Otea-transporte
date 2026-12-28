@@ -1,0 +1,13 @@
+{
+ "rows": {
+  "alerts": 262,
+  "events": 925,
+  "locations": 54,
+  "observations": 0,
+  "series_points": 900,
+  "snapshots": 109,
+  "track_points": 337,
+  "tracks": 337
+ },
+ "since": "2026-12-28T17:36:10.718Z"
+}

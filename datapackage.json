@@ -1,0 +1,594 @@
+{
+ "name": "otea-datos",
+ "title": "Otea — datos abiertos",
+ "description": "Tiempo, avisos, riesgos y entorno de las capitales de provincia de España, recogidos por la edición Pages de Otea. Instantes en UTC (ISO 8601 con Z), unidades SI.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "title": "Cada fuente conserva su licencia: ver LICENCIAS.md"
+  }
+ ],
+ "resources": [
+  {
+   "name": "locations",
+   "path": "datos/locations/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "admin1",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "type": "number"
+     },
+     {
+      "name": "elevation_m",
+      "type": "number"
+     },
+     {
+      "name": "timezone",
+      "type": "string"
+     },
+     {
+      "name": "site_key",
+      "type": "string"
+     },
+     {
+      "name": "watch_radius_km",
+      "type": "integer"
+     },
+     {
+      "name": "sort_order",
+      "type": "integer"
+     },
+     {
+      "name": "created_at",
+      "type": "string"
+     },
+     {
+      "name": "extra",
+      "type": "object"
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "observations",
+   "path": "datos/observations/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "site_key",
+      "type": "string"
+     },
+     {
+      "name": "variable",
+      "type": "string"
+     },
+     {
+      "name": "observed_at",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "quality",
+      "type": "string"
+     },
+     {
+      "name": "ingested_at",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "kind",
+     "site_key",
+     "variable",
+     "observed_at"
+    ]
+   }
+  },
+  {
+   "name": "events",
+   "path": "datos/events/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "external_id",
+      "type": "string"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "origin",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "magnitude",
+      "type": "number"
+     },
+     {
+      "name": "magnitude_unit",
+      "type": "string"
+     },
+     {
+      "name": "depth_km",
+      "type": "number"
+     },
+     {
+      "name": "lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "type": "number"
+     },
+     {
+      "name": "geometry",
+      "type": "object"
+     },
+     {
+      "name": "started_at",
+      "type": "string"
+     },
+     {
+      "name": "updated_at",
+      "type": "string"
+     },
+     {
+      "name": "ended_at",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "properties",
+      "type": "object"
+     },
+     {
+      "name": "ingested_at",
+      "type": "string"
+     },
+     {
+      "name": "changed_at",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "external_id"
+    ]
+   }
+  },
+  {
+   "name": "series_points",
+   "path": "datos/series_points/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "series_key",
+      "type": "string"
+     },
+     {
+      "name": "region",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "at",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "ingested_at",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "series_key",
+     "region",
+     "kind",
+     "at"
+    ]
+   }
+  },
+  {
+   "name": "tracks",
+   "path": "datos/tracks/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "object_type",
+      "type": "string"
+     },
+     {
+      "name": "object_id",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "properties",
+      "type": "object"
+     },
+     {
+      "name": "first_seen",
+      "type": "string"
+     },
+     {
+      "name": "last_seen",
+      "type": "string"
+     },
+     {
+      "name": "last_source",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "object_type",
+     "object_id"
+    ]
+   }
+  },
+  {
+   "name": "track_points",
+   "path": "datos/track_points/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "object_type",
+      "type": "string"
+     },
+     {
+      "name": "object_id",
+      "type": "string"
+     },
+     {
+      "name": "at",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "type": "number"
+     },
+     {
+      "name": "alt_m",
+      "type": "number"
+     },
+     {
+      "name": "heading_deg",
+      "type": "number"
+     },
+     {
+      "name": "speed_ms",
+      "type": "number"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "object_type",
+     "object_id",
+     "at"
+    ]
+   }
+  },
+  {
+   "name": "snapshots",
+   "path": "datos/snapshots/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "data",
+      "type": "object"
+     },
+     {
+      "name": "fetched_at",
+      "type": "string"
+     },
+     {
+      "name": "expires_at",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "key"
+    ]
+   }
+  },
+  {
+   "name": "alerts",
+   "path": "datos/alerts/",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "external_id",
+      "type": "string"
+     },
+     {
+      "name": "event",
+      "type": "string"
+     },
+     {
+      "name": "severity",
+      "type": "string"
+     },
+     {
+      "name": "sent",
+      "type": "string"
+     },
+     {
+      "name": "expires",
+      "type": "string"
+     },
+     {
+      "name": "onset",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "msg_type",
+      "type": "string"
+     },
+     {
+      "name": "certainty",
+      "type": "string"
+     },
+     {
+      "name": "urgency",
+      "type": "string"
+     },
+     {
+      "name": "level",
+      "type": "string"
+     },
+     {
+      "name": "hazard",
+      "type": "string"
+     },
+     {
+      "name": "headline",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "instruction",
+      "type": "string"
+     },
+     {
+      "name": "language",
+      "type": "string"
+     },
+     {
+      "name": "sender",
+      "type": "string"
+     },
+     {
+      "name": "web",
+      "type": "string"
+     },
+     {
+      "name": "areas",
+      "type": "object"
+     },
+     {
+      "name": "geometry",
+      "type": "object"
+     },
+     {
+      "name": "properties",
+      "type": "object"
+     },
+     {
+      "name": "ingested_at",
+      "type": "string"
+     },
+     {
+      "name": "changed_at",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "external_id"
+    ]
+   }
+  },
+  {
+   "name": "forecasts",
+   "path": "Releases «predicciones-AAAA-MM»",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "model",
+      "type": "string"
+     },
+     {
+      "name": "site_key",
+      "type": "string"
+     },
+     {
+      "name": "variable",
+      "type": "string"
+     },
+     {
+      "name": "resolution",
+      "type": "string"
+     },
+     {
+      "name": "issued_at",
+      "type": "string"
+     },
+     {
+      "name": "valid_at",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "model",
+     "site_key",
+     "variable",
+     "resolution",
+     "issued_at",
+     "valid_at"
+    ]
+   }
+  },
+  {
+   "name": "forecast_issues",
+   "path": "Releases «predicciones-AAAA-MM»",
+   "format": "csv",
+   "compression": "gz",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "model",
+      "type": "string"
+     },
+     {
+      "name": "site_key",
+      "type": "string"
+     },
+     {
+      "name": "resolution",
+      "type": "string"
+     },
+     {
+      "name": "issued_at",
+      "type": "string"
+     },
+     {
+      "name": "digest",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     }
+    ],
+    "primaryKey": [
+     "source",
+     "model",
+     "site_key",
+     "resolution",
+     "issued_at"
+    ]
+   }
+  }
+ ]
+}
