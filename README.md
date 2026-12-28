@@ -5,6 +5,16 @@ que el resto, y guarda su propio historial de datos abiertos.
 
 **Web:** <https://jjstudio-dev.github.io/Otea-transporte/> · **Datos abiertos:** rama `data` y Releases de este repositorio
 
+## Así se ve
+
+Pulsa una imagen para ampliarla.
+
+<table>
+<tr><td width="50%"><a href="capturas/transporte.jpg"><img src="capturas/transporte.jpg" alt="Trenes en vivo: Retrasos, cancelaciones e incidencias"></a><br><b>Trenes en vivo</b><br>Retrasos, cancelaciones e incidencias</td><td width="50%"><a href="capturas/alertas.jpg"><img src="capturas/alertas.jpg" alt="Alertas de la red: Avisos, carreteras e incendios"></a><br><b>Alertas de la red</b><br>Avisos, carreteras e incendios</td></tr>
+<tr><td width="50%"><a href="capturas/trenes.jpg"><img src="capturas/trenes.jpg" alt="Mapa de trenes: Posición de cada tren y su retraso"></a><br><b>Mapa de trenes</b><br>Posición de cada tren y su retraso</td><td width="50%"><a href="capturas/aviacion.jpg"><img src="capturas/aviacion.jpg" alt="Aviación: Aviones y aeropuertos"></a><br><b>Aviación</b><br>Aviones y aeropuertos</td></tr>
+<tr><td width="50%"><a href="capturas/ciudad.jpg"><img src="capturas/ciudad.jpg" alt="Ciudad: Estaciones de bicis compartidas y Cercanías"></a><br><b>Ciudad</b><br>Estaciones de bicis compartidas y Cercanías</td></tr>
+</table>
+
 ## Qué encontrarás
 
 - Trenes en vivo y puntualidad
