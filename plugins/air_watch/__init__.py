@@ -28,16 +28,14 @@ class AirWatchPlugin(Plugin):
         self.ctx = ctx
         self.history = History()
         self.state: dict = {"updated_at": None, "emergencies": [], "gnss": [], "loitering": [], "military": {}}
-        self._locs: tuple[float, list[dict]] = (0.0, [])
+        self._locs: tuple[float, list[dict]] | None = None     # None = aún sin leer
         ctx.subscribe("ingest.finished", self.on_ingest)
         ctx.add_router(self._router())
 
     async def _locations(self) -> list[dict]:
-        at, locs = self._locs
-        if time.monotonic() - at > LOCATIONS_TTL_S:
-            locs = await self.ctx.store.list_locations()
-            self._locs = (time.monotonic(), locs)
-        return locs
+        if self._locs is None or time.monotonic() - self._locs[0] > LOCATIONS_TTL_S:
+            self._locs = (time.monotonic(), await self.ctx.store.list_locations())
+        return self._locs[1]
 
     async def on_ingest(self, payload: dict) -> None:
         if payload.get("source") not in AIR_SOURCES or payload.get("status") == "failed":

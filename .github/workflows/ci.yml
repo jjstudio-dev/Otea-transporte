@@ -19,6 +19,7 @@ jobs:
   # Prueba de instalación: wheel en un venv limpio, init y serve en modo replay (sin red) y smoke
   install:
     strategy:
+      fail-fast: false
       matrix: { os: [ubuntu-latest, windows-latest] }
     runs-on: ${{ matrix.os }}
     defaults: { run: { shell: bash } }
@@ -34,7 +35,7 @@ jobs:
       - run: python -m venv ../clean && ../clean/${{ matrix.os == 'windows-latest' && 'Scripts' || 'bin' }}/pip install dist/*.whl
       - name: init, doctor y serve
         run: |
-          BIN=../clean/${{ matrix.os == 'windows-latest' && 'Scripts' || 'bin' }}
+          BIN=clean/${{ matrix.os == 'windows-latest' && 'Scripts' || 'bin' }}
           cd ..
           $BIN/dash-tiempo init
           $BIN/dash-tiempo doctor --offline
@@ -50,6 +51,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: docker-compose.yml válido
+        run: docker compose -f docker-compose.yml config -q
       - run: mkdir -p secrets && printf dash > secrets/db_password.txt && cp .env.example .env
       - run: docker compose -f infrastructure/compose.yaml --env-file .env up -d --build
       - name: healthy en menos de 2 minutos

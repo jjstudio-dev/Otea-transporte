@@ -1,6 +1,7 @@
 import hashlib
 import logging
 import re
+import time
 import uuid
 from contextlib import asynccontextmanager
 
@@ -20,6 +21,8 @@ from dash_core.errors import ApiError
 from dash_core.plugins import PluginRegistry
 from dash_core.scheduler import InProcessScheduler
 from dash_core.store import create_store
+
+from .security import ensure_initial_password
 
 log = logging.getLogger("dash_api")
 
@@ -72,6 +75,8 @@ def create_app(settings: Settings | None = None, registry: PluginRegistry | None
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
+        app.state.started_at = time.monotonic()
+        await ensure_initial_password(store, settings.password)
         await registry.startup()
         if isinstance(bus, RedisStreamsBus):  # API y worker separados: lo que publica el worker llega aquí
             bus.start_reader()

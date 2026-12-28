@@ -662,7 +662,10 @@ class PostgresStore:
     async def export_rows(self, table: str, after: tuple | None = None, limit: int = 5000) -> list[dict]:
         keys = copy_table(table)
         where, params = self._copy_where(table, after)
-        return await self._rows(f"SELECT * FROM {table}{where} ORDER BY {', '.join(keys)} LIMIT %s", (*params, limit))
+        rows = await self._rows(f"SELECT * FROM {table}{where} ORDER BY {', '.join(keys)} LIMIT %s", (*params, limit))
+        for r in rows:
+            r.pop("geom", None)     # columna generada de PostGIS: la calcula cada almacén
+        return rows
 
     async def import_rows(self, table: str, rows: list[dict]) -> int:
         keys = copy_table(table)

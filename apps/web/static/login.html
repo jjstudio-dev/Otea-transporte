@@ -12,7 +12,11 @@
   <form id="loginForm">
     <label for="password">Contraseña del dueño</label>
     <input id="password" type="password" autocomplete="current-password" required autofocus>
-    <button type="submit" class="primary">Entrar</button>
+    <div id="repeatBox" style="margin-top:.6rem" hidden>
+      <label for="repeat">Repite la contraseña</label>
+      <input id="repeat" type="password" autocomplete="new-password">
+    </div>
+    <button id="submit" type="submit" class="primary">Entrar</button>
     <p id="loginMsg" class="muted"></p>
   </form>
 </main>

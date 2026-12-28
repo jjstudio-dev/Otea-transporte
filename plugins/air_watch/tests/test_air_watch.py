@@ -104,6 +104,18 @@ async def test_analyze_stores_events_and_alerts(tmp_path):
     ctx.store.close()
 
 
+async def test_locations_are_read_right_after_boot(tmp_path, monkeypatch):
+    """time.monotonic() puede contar desde el arranque del equipo: con menos de 5 min no debe parecer caché vigente."""
+    ctx = make_ctx(PLUGIN_DIR, tmp_path)
+    plugin = create_plugin()
+    plugin.register(ctx)
+    await ctx.store.add_location(name="Madrid", lat=40.42, lon=-3.70)
+    monkeypatch.setattr("dt_plugins.air_watch.time.monotonic", lambda: 10.0)
+    assert [loc["name"] for loc in await plugin._locations()] == ["Madrid"]
+    await ctx.http.aclose()
+    ctx.store.close()
+
+
 def test_flights_route_counts_per_day_with_rain(tmp_path):
     from functools import partial
 

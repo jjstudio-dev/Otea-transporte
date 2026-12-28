@@ -72,7 +72,7 @@ Guía completa de la edición web: [docs/ops/pages.md](docs/ops/pages.md). Prueb
 
 ## Publicarlo tú
 
-1. Crea el repositorio **público** `Otea-transporte` y sube `main` (y la etiqueta `v1.0.2`).
+1. Crea el repositorio **público** `Otea-transporte` y sube `main` (y la etiqueta `v1.1.1`).
 2. *Settings → Pages → Source:* **GitHub Actions**. *Code security:* activa *Secret scanning* y *Push protection*.
 3. Secretos opcionales: `AEMET_API_KEY` (solo Tiempo) y `OTEA_PRIVACY` (lugares personales a vigilar).
 4. *Actions → Pages → Run workflow* y, después, *Datos abiertos → Run workflow*.

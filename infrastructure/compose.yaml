@@ -7,6 +7,8 @@ name: dash-tiempo
 x-python-env: &python-env
   DT_ENV: ${DT_ENV:-dev}
   DT_DATA_DIR: /app/data
+  DT_SECRETS_DIR: /run/secrets
+  DT_USER_PLUGINS_DIR: /app/plugins-user
   DT_STORAGE_BACKEND: ${DT_STORAGE_BACKEND:-sqlite}
   DT_SCHEDULER: ${DT_SCHEDULER:-inprocess}
   DT_DB_HOST: db
@@ -15,7 +17,8 @@ x-python-env: &python-env
   DT_CONTACT: ${DT_CONTACT:-admin@localhost}
   DT_DISABLED_PLUGINS: ${DT_DISABLED_PLUGINS:-[]}
   # Seguridad: dentro del contenedor se escucha en 0.0.0.0, así que la autenticación es obligatoria.
-  # Primera vez: docker compose exec api dash-tiempo user set-password
+  # Primera vez: la contraseña se crea en la web (o con DT_PASSWORD en .env)
+  DT_PASSWORD: ${DT_PASSWORD:-}
   DT_BIND: 0.0.0.0
   DT_AUTH: ${DT_AUTH:-auto}
   DT_CORS_ORIGINS: ${DT_CORS_ORIGINS:-[]}
@@ -33,6 +36,7 @@ services:
     tmpfs: [/tmp]
     security_opt: ["no-new-privileges:true"]
     cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, SETGID, SETUID]   # solo para el arranque: después corre como PUID:PGID
     networks: [edge]                   # salida a Internet para las fuentes
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v1/health', timeout=3)"]

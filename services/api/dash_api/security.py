@@ -63,6 +63,22 @@ async def set_owner_password(store: Store, password: str) -> None:
                                   "session_epoch": secrets.token_hex(8)})
 
 
+async def ensure_initial_password(store: Store, password: str | None) -> bool:
+    """DT_PASSWORD (Docker): fija la primera contraseña. Si ya hay una, no la toca. ValueError si es corta."""
+    if not password or await get_owner(store) is not None:
+        return False
+    await set_owner_password(store, password)
+    return True
+
+
+def setup_open(app_state) -> bool:
+    """¿Se puede crear aún la primera contraseña desde la web? Solo durante un rato tras arrancar, para que una
+    instalación olvidada sin contraseña no quede a merced del primero que la encuentre."""
+    started = getattr(app_state, "started_at", None)
+    window = app_state.settings.setup_window_min * 60
+    return started is not None and time.monotonic() - started < window
+
+
 async def session_secret(store: Store) -> bytes:
     value = await store.kv_get(SECRET_KV)
     if not value:

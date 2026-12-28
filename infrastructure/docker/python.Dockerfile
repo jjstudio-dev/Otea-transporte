@@ -12,28 +12,41 @@ COPY packages ./packages
 COPY services ./services
 COPY plugins ./plugins
 COPY apps/web/static ./apps/web/static
+# numpy<2.4: desde la 2.4 exige x86-64-v2 y no arranca en CPU antiguas ni en la CPU por defecto de Proxmox (kvm64)
 RUN python -m venv /opt/venv \
- && /opt/venv/bin/pip install ".[postgres,redis]" \
+ && /opt/venv/bin/pip install ".[postgres,redis,embalses,modelos,tools]" "numpy<2.4" \
  && find /opt/venv -name "__pycache__" -prune -o -name "*.pyc" -print -quit >/dev/null
 
 FROM python:3.12-slim-bookworm AS runtime
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PATH=/opt/venv/bin:$PATH \
-    DT_DATA_DIR=/app/data \
-    DT_SECRETS_DIR=/run/secrets \
-    DT_USER_PLUGINS_DIR=/app/plugins-user \
+    HOME=/tmp \
+    PUID=1000 \
+    PGID=1000 \
+    TZ=Etc/UTC \
+    DT_ENV=prod \
+    DT_DATA_DIR=/data \
+    DT_SECRETS_DIR=/config/secrets \
+    DT_USER_PLUGINS_DIR=/config/plugins \
+    DT_DISABLED_PLUGINS='["modelos"]' \
     DT_BIND=0.0.0.0 \
     DT_LOG_FORMAT=json
+LABEL org.opencontainers.image.title="Otea" \
+      org.opencontainers.image.description="Tu observatorio del entorno: tiempo, transporte, alertas y mapas" \
+      org.opencontainers.image.source="https://github.com/jjstudio-dev/otea" \
+      org.opencontainers.image.licenses="PolyForm-Noncommercial-1.0.0"
 COPY --from=build /opt/venv /opt/venv
+COPY infrastructure/docker/entrypoint.py /usr/local/bin/otea-entrypoint
 WORKDIR /app
-# Usuario sin privilegios; /app/data es lo único escribible (el contenedor puede ir con read_only: true)
-RUN useradd --system --uid 10001 --home-dir /app dash \
- && mkdir -p /app/data /app/plugins-user \
- && chown -R dash /app/data /app/plugins-user
-USER dash
+# /data (historial, copias y caché) y /config (claves y plugins propios) es lo único escribible.
+# Arranca como root solo para dar esas carpetas a PUID:PGID y suelta los privilegios antes de abrir Otea.
+# Con `user: "1000:1000"` tampoco pasa por root: entonces las carpetas ya deben ser de ese usuario.
+RUN mkdir -p /data /config && chown 1000:1000 /data /config
+VOLUME ["/data", "/config"]
 EXPOSE 8000
+ENTRYPOINT ["python", "/usr/local/bin/otea-entrypoint"]
 HEALTHCHECK --interval=15s --timeout=5s --start-period=30s --retries=5 \
   CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v1/health', timeout=3)"
-# Fuera de loopback la autenticación es obligatoria: dash-tiempo user set-password / apikey create
+# La contraseña se crea en la web la primera vez, o se indica con DT_PASSWORD
 CMD ["dash-tiempo", "serve"]

@@ -202,6 +202,7 @@ class AuthStatus(_Open):
     auth_enabled: bool
     owner_configured: bool
     authenticated: bool
+    setup_open: bool
 
 
 class AuthResult(_Open):

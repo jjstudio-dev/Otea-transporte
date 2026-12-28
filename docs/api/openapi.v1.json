@@ -490,12 +490,17 @@
      "owner_configured": {
       "title": "Owner Configured",
       "type": "boolean"
+     },
+     "setup_open": {
+      "title": "Setup Open",
+      "type": "boolean"
      }
     },
     "required": [
      "auth_enabled",
      "owner_configured",
-     "authenticated"
+     "authenticated",
+     "setup_open"
     ],
     "title": "AuthStatus",
     "type": "object"
@@ -3716,6 +3721,21 @@
     "title": "SeriesInfo",
     "type": "object"
    },
+   "SetupIn": {
+    "properties": {
+     "password": {
+      "maxLength": 1024,
+      "minLength": 10,
+      "title": "Password",
+      "type": "string"
+     }
+    },
+    "required": [
+     "password"
+    ],
+    "title": "SetupIn",
+    "type": "object"
+   },
    "SourceSummary": {
     "additionalProperties": true,
     "properties": {
@@ -4223,7 +4243,7 @@
  },
  "info": {
   "title": "Otea API",
-  "version": "0.11.0"
+  "version": "1.1.1"
  },
  "openapi": "3.1.0",
  "paths": {
@@ -5436,6 +5456,108 @@
      }
     },
     "summary": "Logout",
+    "tags": [
+     "auth"
+    ]
+   }
+  },
+  "/v1/auth/setup": {
+   "post": {
+    "description": "Primera contraseña del dueño, desde la web. Solo si no hay ninguna y durante un rato tras arrancar.",
+    "operationId": "setup_v1_auth_setup_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/SetupIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Envelope_AuthResult_"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "Parámetro inválido"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "Sin autenticar"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "Falta el scope"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "No encontrado"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "Límite de peticiones"
+     },
+     "503": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorBody"
+        }
+       }
+      },
+      "description": "Fuente o almacén no disponible"
+     }
+    },
+    "summary": "Setup",
     "tags": [
      "auth"
     ]

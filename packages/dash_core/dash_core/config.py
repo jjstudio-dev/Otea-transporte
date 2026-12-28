@@ -60,6 +60,10 @@ class Settings(BaseSettings):
     auth: Literal["auto", "on", "off"] = "auto"
     # Peticiones por minuto de cada API key salvo que la key tenga su propio límite (0 = sin límite)
     rate_limit_per_min: int = 600
+    # Contraseña inicial del dueño: solo se usa si todavía no hay ninguna (después manda la guardada)
+    password: str | None = Field(default=None, repr=False)
+    # Minutos desde el arranque en los que la web deja crear la primera contraseña (0 = nunca)
+    setup_window_min: int = 30
     session_hours: int = 720
     # Orígenes web propios que pueden llamar a la API desde el navegador (CORS); vacío = ninguno
     cors_origins: list[str] = []

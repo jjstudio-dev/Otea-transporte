@@ -108,7 +108,7 @@ def test_without_credentials_everything_but_health_is_401(secured):
     client, app, _ = secured
     assert client.get("/v1/health").status_code == 200
     assert client.get("/v1/auth/status").json()["data"] == {"auth_enabled": True, "owner_configured": True,
-                                                              "authenticated": False}
+                                                              "authenticated": False, "setup_open": False}
     paths = [p for p in app.openapi()["paths"] if "{" not in p and not p.startswith(("/v1/health", "/v1/auth/"))]
     assert len(paths) > 15
     for path in paths:
@@ -172,6 +172,34 @@ def test_owner_session_and_password_change(make_settings):
         assert client.get("/v1/auth/status").json()["data"]["authenticated"] is True
         client.portal.call(set_owner_password, app.state.store, PASSWORD + "-nueva")
         assert client.get("/v1/sources").status_code == 401               # sesiones anteriores invalidadas
+
+
+def test_first_password_is_created_once_from_the_web(make_settings):
+    app = make_app(make_settings(auth="on"))
+    with TestClient(app) as client:
+        assert client.get("/v1/auth/status").json()["data"]["setup_open"] is True
+        assert client.post("/v1/auth/setup", json={"password": "corta"}).status_code in (400, 422)
+        assert client.post("/v1/auth/setup", json={"password": PASSWORD}).status_code == 200
+        assert client.get("/v1/sources").status_code == 200                 # queda dentro
+        assert client.get("/v1/auth/status").json()["data"]["setup_open"] is False
+        again = client.post("/v1/auth/setup", json={"password": PASSWORD + "-otra"})
+        assert again.json()["error"]["code"] == "OWNER_EXISTS"
+        assert client.post("/v1/auth/login", json={"password": PASSWORD}).status_code == 200
+
+
+def test_first_password_window_closes(make_settings):
+    app = make_app(make_settings(auth="on", setup_window_min=0))
+    with TestClient(app) as client:
+        assert client.get("/v1/auth/status").json()["data"]["setup_open"] is False
+        assert client.post("/v1/auth/setup", json={"password": PASSWORD}).json()["error"]["code"] == "SETUP_CLOSED"
+        assert client.post("/v1/auth/login", json={"password": PASSWORD}).json()["error"]["code"] == "NO_OWNER"
+
+
+def test_initial_password_from_settings_never_overwrites(make_settings):
+    with TestClient(make_app(make_settings(auth="on", password=PASSWORD))) as client:
+        assert client.post("/v1/auth/login", json={"password": PASSWORD}).status_code == 200
+    with TestClient(make_app(make_settings(auth="on", password=PASSWORD + "-otra"))) as client:
+        assert client.post("/v1/auth/login", json={"password": PASSWORD}).status_code == 200
 
 
 def test_login_is_rate_limited(make_settings):

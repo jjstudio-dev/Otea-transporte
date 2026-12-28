@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.1.1
+
+- Una sola imagen de Docker y un solo `docker-compose.yml`, válidos para cualquier equipo con Docker. Se retiran los ficheros específicos por plataforma de la 1.1.0.
+- Vigilancia aérea: los vuelos bajos y avisos cerca de tus ubicaciones ya no se pierden durante los primeros minutos tras encender el equipo.
+- La copia desde PostgreSQL con PostGIS ya no incluye una columna interna calculada.
+
+## 1.1.0
+
+- Otea se instala con un solo fichero en Docker, Portainer, Proxmox, Synology, TrueNAS, CasaOS, ZimaOS y Unraid. Ver `deploy/README.md`.
+- La primera contraseña se crea desde la propia web, sin terminal, durante los 30 minutos siguientes al arranque. También se puede fijar con `DT_PASSWORD`.
+- La imagen de Docker admite `PUID`, `PGID` y `TZ`, y guarda todo en `/data` y `/config`. La predicción en malla va incluida, apagada por defecto.
+- Las etiquetas de la imagen pasan a ser `X.Y.Z`, sin la «v», además de `latest`.
+
 ## 1.0.2
 
 - El visor de Transporte con aviones y aeropuertos llega también a Otea Global.

@@ -97,9 +97,11 @@ def test_init_doctor_backup_restore_cycle(env, tmp_path, monkeypatch, capsys):
     s.close()
     assert {k: after[k] for k in after if k != "bytes"} == {k: before[k] for k in before if k != "bytes"}
 
-    for _ in range(3):                                # rotación: se conservan 2
-        assert cli.main(["backup", "--keep", "2"]) == 0
-    assert len(list((env.parent / "backups").glob("dash-*.sqlite3"))) == 2
+    for n in range(3):                                # rotación: se conservan las 2 más recientes
+        backups[0].with_name(f"dash-20200101T00000{n}Z.sqlite3").write_bytes(backups[0].read_bytes())
+    assert cli.main(["backup", "--keep", "2"]) == 0
+    left = sorted(f.name for f in (env.parent / "backups").glob("dash-*.sqlite3"))
+    assert len(left) == 2 and not {"dash-20200101T000000Z.sqlite3", "dash-20200101T000001Z.sqlite3"} & set(left)
 
 
 def test_doctor_notes_synced_data_folder_without_error(tmp_path, monkeypatch, capsys):

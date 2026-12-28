@@ -18,10 +18,12 @@ Uso: python tasks.py <tarea>
   lint     ruff
   openapi  regenera docs/api/openapi.v1.json (contrato de /v1; avisa si hay cambios incompatibles)
   schemas  regenera packages/schemas/*.schema.json (esquemas canónicos de /v1/ingest)
+  version <X.Y.Z>  cambia la versión en pyproject.toml (va antes de etiquetar)
   new-plugin <id> [--declarative] [--host H]   esqueleto de plugin conforme (fixture, replay, tests, catálogo)
 """
 
 import os
+import re
 import secrets
 import shutil
 import subprocess
@@ -63,6 +65,22 @@ def init() -> int:
     return 0
 
 
+def version() -> int:
+    """Cambia la versión del paquete; la etiqueta `vX.Y.Z` debe coincidir."""
+    new = sys.argv[2] if len(sys.argv) > 2 else ""
+    if not re.fullmatch(r"\d+\.\d+\.\d+", new):
+        print("uso: python tasks.py version X.Y.Z")
+        return 2
+    path = ROOT / "pyproject.toml"
+    text, n = re.subn(r'(?m)^(version = ")[^"]+', rf"\g<1>{new}", path.read_text(encoding="utf-8"), count=1)
+    if not n:
+        print("no encuentro la versión en pyproject.toml")
+        return 1
+    path.write_text(text, encoding="utf-8", newline="\n")
+    print(f"pyproject.toml: {new}")
+    return 0
+
+
 TASKS = {
     "init": init,
     "up": lambda: init() or run([*COMPOSE, "up", "-d", "--build"]),
@@ -84,9 +102,10 @@ TASKS = {
     "lint": lambda: run([PY, "-m", "ruff", "check", "."]),
     "openapi": lambda: run([PY, str(ROOT / "tools" / "openapi_snapshot.py"), *sys.argv[2:]]),
     "new-plugin": lambda: run([PY, str(ROOT / "tools" / "new_plugin.py"), *sys.argv[2:]]),
+    "version": version,
     "schemas": lambda: run([PY, str(ROOT / "tools" / "gen_schemas.py")]),
 }
-TAKES_ARGS = {"openapi", "new-plugin", "doctor"}
+TAKES_ARGS = {"openapi", "new-plugin", "doctor", "version"}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in TASKS or (len(sys.argv) > 2 and sys.argv[1] not in TAKES_ARGS):
